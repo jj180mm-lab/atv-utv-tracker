@@ -1,4 +1,5 @@
 import difflib, html, argparse, concurrent.futures, csv, datetime as dt, email.utils, hashlib, json, pathlib, re, unicodedata, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+from intelligence import enrich, extract_facts, role_scores, market_fields, parse_date, google
 ROOT=pathlib.Path(__file__).resolve().parent
 UTC=dt.timezone.utc
 CONFIG=json.loads((ROOT/'config.json').read_text(encoding='utf-8'))
@@ -18,7 +19,7 @@ def parse_feed(raw,feed):
         title=(x.findtext('title') or '').strip(); source=x.findtext('source') or feed.get('domain',''); srcnode=x.find('source'); source_url=srcnode.get('url','') if srcnode is not None else ''; source_domain=urllib.parse.urlsplit(source_url).hostname or (feed.get('domain','') if feed.get('kind')=='direct_rss' else ''); url=(x.findtext('link') or '').strip()
         if source and title.endswith(' - '+source): title=title[:-len(source)-3]
         if not title or urllib.parse.urlsplit(url).scheme not in ('https','http'): continue
-        try: published=email.utils.parsedate_to_datetime(x.findtext('pubDate')).astimezone(UTC).isoformat(timespec='seconds')
+        try: published=parse_date(x.findtext('pubDate'))
         except (ValueError,TypeError,AttributeError): published=None
         result.append({'id':hashlib.sha256((norm(title)+'|'+(source_domain or source).casefold()).encode()).hexdigest()[:24],'title':title,'lang':feed['lang'],'url':url,'source':source,'published':published,'first_seen':now(),'regions':[],'editions':[feed['country']], 'source_domain':source_domain, 'query_regions':[feed['region']], 'query_kinds':[feed.get('kind','discovery')],'translations':{feed['lang']:title}})
     return result
@@ -36,13 +37,19 @@ def merge(old,fresh):
             for k in ['editions','query_regions','query_kinds']:
                 prev[k]=sorted(set(prev.get(k,[])+i.get(k,[])))
             if not prev.get('source_domain'): prev['source_domain']=i.get('source_domain','')
+            # Keep the original search link for provenance and prefer a matching publisher RSS link.
+            if google(prev['url']) and not google(i['url']) and 'direct_rss' in i.get('query_kinds',[]):
+                prev['discovery_url']=prev['url'];prev['url']=i['url'];byurl[i['url']]=prev
+                if i.get('published'):prev['published']=i['published']
+                prev.pop('enrichment',None)
         else: byid[i['id']]=i; byurl[i['url']]=i
     return sorted(byid.values(),key=lambda i:i['published'] or i['first_seen'],reverse=True)
 # Translation v3: never publish unchecked legacy machine translations.
-TRANSLATION_REV=3
+TRANSLATION_REV=4
 GLOSSARY={
  'zh':{'Honda':'本田','Yamaha':'雅马哈','Suzuki':'铃木','Kawasaki':'川崎','Polaris':'Polaris','Can-Am':'Can-Am','CFMOTO':'CFMOTO','Massimo':'Massimo','KYMCO':'KYMCO','Arctic Cat':'Arctic Cat','John Deere':'John Deere','Segway':'Segway','ATV':'ATV','UTV':'UTV','SSV':'SSV','SxS':'SxS','RZR':'RZR','Outlander':'Outlander','Pioneer':'Pioneer','Defender':'Defender','Ranger':'Ranger','CFORCE':'CFORCE','UFORCE':'UFORCE','ZFORCE':'ZFORCE','HVAC':'HVAC（冷暖空调）','CVT':'CVT','MSRP':'建议零售价','Inventory':'库存','Safety Recall':'安全召回','recalls':'召回','recall':'召回','Zulassungen':'注册量','flooring extensions':'延长经销商库存融资期限','retail incentives':'零售激励政策','twin-cylinder engine':'双缸发动机','horsepower':'马力','Crew':'Crew（多座版）','Factory Boost':'Factory Boost','Highland':'Highland'},
  'en':{'Zulassungen':'registrations','квадроциклы':'ATVs','全地形车':'ATV','沙滩车':'ATV'} }
+GLOSSARY['zh'].update({'All-Terrain Vehicles':'全地形车','All Terrain Vehicles':'全地形车','All-Terrain Vehicle':'全地形车','All Terrain Vehicle':'全地形车','lineup':'产品阵容','Warrior':'Warrior','Sentinel':'Sentinel','Super Villain':'Super Villain','Nordic Pro':'Nordic Pro','diesel':'柴油','year-end':'年末','sport side-by-side':'运动型SSV','MSRP':'建议零售价','retail sales':'零售销量','sales':'销售','manufacturing partner':'制造合作伙伴','Fertigungspartner':'制造合作伙伴','recalls':'召回','mandatory standard':'强制性标准','safety recall':'安全召回','new models':'新车型','notable upgrades':'重要升级','X-BOW Arrow':'X-BOW Arrow','Factory Racing':'Factory Racing'})
 # Protect numbers including currencies, multipliers, technical units and model identifiers.
 NUMERIC=r'(?:[$€£¥]\s*)?\b\d+(?:[.,]\d+)*(?:\s*(?:billion|million|thousand|bn|tys\.\s*zł|USD|EUR|RUB|PLN|cc|cm³|kWh|kW|hp|HP|Nm|mph|km/h|%))?'
 MODEL_TOKEN=r'\b(?:[A-Za-z]+[0-9]+[A-Za-z0-9-]*|[0-9]+[A-Za-z][A-Za-z0-9-]*|[A-Z]{2,}(?:-[A-Z0-9]+)+)\b'
@@ -68,6 +75,17 @@ def restore_title(output,protected,original):
 MONTHS={'januar':'1','februar':'2','märz':'3','april':'4','mai':'5','juni':'6','juli':'7','august':'8','september':'9','oktober':'10','november':'11','dezember':'12'}
 def template_translation(title,dest):
     if dest=='zh':
+        for pat,fmt in [
+            (r'(CFMOTO CFORCE C7 PRO) REVEALED WITH NEW TWIN-CYLINDER ENGINE',r'\1 搭载全新双缸发动机亮相'),
+            (r'(Arctic Cat) Launches (20\d{2}) ATV & SXS Lineup Featuring New Models and Notable Upgrades',r'\1 发布\2款 ATV / SSV 产品阵容，新增车型及重要升级'),
+            (r'YAMAHA ATV SALES SHINE AS THE COMPANY REFOCUSES ON QUADS','雅马哈重新聚焦 ATV 业务，ATV 销售表现亮眼'),
+            (r'All Terrain Vehicles - Market Data (20\d{2})',r'\1年全地形车市场数据'),
+            (r'Polaris Reveals Diesel Ranger Nordic Pro in (20\d{2}) UTV Lineup',r'Polaris 发布\1款柴油 Ranger Nordic Pro UTV'),
+            (r'(KYMCO) launches year-end flooring extensions, ATV retail incentives',r'\1 推出年末经销商库存融资延期及 ATV 零售激励政策'),
+            (r'(Z-\d{2}-\d{2}) RZR Safety Recall \| Polaris Off-Road',r'Polaris RZR 安全召回（\1）'),
+            (r'Massimo reveals (Warrior 1500XD) and (Sentinel 1500 HVAC Crew) at SEMA',r'Massimo 在 SEMA 展会上发布 \1 和 \2'),
+        ]:
+            if re.fullmatch(pat,title,re.I):return re.sub(pat,fmt,title,flags=re.I)
         m=re.fullmatch(r'HONDA ANNOUNCES PRICE AND RELEASE OF (HVAC PIONEER \d+)',title,re.I)
         if m:return '本田公布 '+m.group(1).upper()+' 的售价及上市信息'
     m=re.fullmatch(r'ATV und Quad Zulassungen ([^ ]+) (20\d{2})',title,re.I)
@@ -147,7 +165,7 @@ def classify(i):
     i.pop('duplicate_of',None);i.pop('related_sources',None)
     if 'query_regions' not in i: i['query_regions']=list(i.get('regions',[]))
     text=i['title']; source=source_info(i);tier=source.get('tier','general')
-    i['source_tier']=tier;i['source_search_edition']=source.get('country');i['source_country']=None
+    i['source_tier']=tier;i['source_search_edition']=source.get('country');i['source_country']=source.get('country')
     i['companies']=list(dict.fromkeys(w for w in CONFIG['companies'] if match(text,w)))
     model=hits(MODELS,text) or hits(r'\b(?:cforce|uforce|zforce)\w*|\b(?:x-bow arrow|ranger nordic|cfmoto cforce)\b',text);vehicle=hits(VEHICLE,text)
     corp=hits(CORP_REAL,text) and any(x in i['companies'] for x in ['Polaris','BRP','CFMOTO','Massimo'])
@@ -169,9 +187,11 @@ def classify(i):
     if i['regions']==['Unknown'] and scoped and (hits(RECALL,text) or hits(MARKET_REAL,text) or 'cfmoto' in name):i['regions']=[scoped];i['region_basis']='market_scoped_source'
     i['facts']=[m.group().strip() for m in re.finditer(r'(?:[$€£¥]\s*\d+(?:[,.]\d+)*(?:\s*(?:billion|million|thousand|bn))?|\b\d+(?:[,.]\d+)*\s*(?:cc|cm³|kWh|kW|hp|horsepower|Nm|%|units|tys\.\s*zł)\b)',text,re.I)]
     i['reason']='';i['score']=0
+    if hits(r'\b(?:boat holdings|boat manufacturer|pontoon boats?|marine division|boat business|marine acquisition|watercraft)\b',text) and not (vehicle or model):i['reason']='unrelated_business';return False
     if hits(OUTSIDE,text) or not (vehicle or model or corp):i['reason']='outside_product_scope';return False
     if hits(NEGATIVE,text) and not (hits(RECALL,text) and (vehicle or model)):i['reason']='incident_or_out_of_scope';return False
     if hits(STATIC,text) and not hits(r'\b(?:launch\w*|unveil\w*|recall\w*|announc\w*|price cut|price increase)\b',text):i['reason']='static_page';return False
+    if hits(r'\b(?:five[- ]driver lineup|race driver lineup|announce\w*.*driver lineup|rally driver lineup)\b',text) and not hits(r'\b(?:new platform|engine|horsepower|hp|new model)\b',text):i['reason']='race_team_only';return False
     if hits(RACE_RESULT,text) and not hits(r'\b(?:unveil\w*|launch\w*|new platform|patent|engine|horsepower|hp)\b',text):i['reason']='race_result';return False
     useful=set(cats)-{'Marketing','Other'}
     if 'Pricing' in useful and hits(r'\b(?:black friday|accessories|aftermarket|youtube)\b',text) and not hits(r'\b(?:MSRP|whole vehicle|vehicle discount|vehicle rebate)\b',text): useful.remove('Pricing')
@@ -212,11 +232,12 @@ def publish(items,report):
     site=ROOT/'site'; data={'items':items,'report':report}; dump(site/'items.json',data)
     (site/'data.js').write_text('window.TRACKER_DATA='+json.dumps(data,ensure_ascii=False).replace('\u2028','\\u2028').replace('\u2029','\\u2029')+';\n',encoding='utf-8')
     with (site/'items.csv').open('w',encoding='utf-8-sig',newline='') as f:
-        w=csv.writer(f); w.writerow(['published','source','regions','companies','categories','score','original_language','original_title','zh_title','en_title','url'])
+        w=csv.writer(f); w.writerow(['published','source','regions','companies','categories','score','original_language','original_title','zh_title','en_title','url','event_published','date_basis','market_countries','market_basis','source_country','body_status','article_url','structured_facts','role_scores'])
         def safe(v): return "'"+v if isinstance(v,str) and v.startswith(('=','+','-','@','\t','\r')) else v
-        for i in items: w.writerow([safe(v) for v in [i['published'],i['source'],';'.join(i['regions']),';'.join(i['companies']),';'.join(i['categories']),i.get('score',0),i['lang'],i['title'],i['translations'].get('zh',''),i['translations'].get('en',''),i['url']]])
+        for i in items: w.writerow([safe(v) for v in [i['published'],i['source'],';'.join(i['regions']),';'.join(i['companies']),';'.join(i['categories']),i.get('score',0),i['lang'],i['title'],i['translations'].get('zh',''),i['translations'].get('en',''),i['url'],i.get('event_published'),i.get('date_basis'),';'.join(i.get('market_countries',[])),i.get('market_basis'),i.get('source_country'),i.get('enrichment',{}).get('status','not_attempted'),i.get('enrichment',{}).get('article_url'),json.dumps(i.get('enrichment',{}).get('facts',[]),ensure_ascii=False),json.dumps(i.get('role_scores',{}))]])
     rss=ET.Element('rss',version='2.0'); channel=ET.SubElement(rss,'channel'); ET.SubElement(channel,'title').text='ATV & UTV Tracker'; ET.SubElement(channel,'link').text=report.get('site_url') or 'https://news.google.com/'; ET.SubElement(channel,'description').text='ATV and UTV news links'
-    for i in items[:100]:
+    recent=[i for i in items if i.get('event_published') and dt.datetime.fromisoformat(i['event_published'])>=dt.datetime.now(UTC)-dt.timedelta(days=30)]
+    for i in recent[:100]:
         entry=ET.SubElement(channel,'item'); ET.SubElement(entry,'title').text=i['title']; ET.SubElement(entry,'link').text=i['url']; ET.SubElement(entry,'guid',isPermaLink='false').text=i['id']; ET.SubElement(entry,'description').text=i['source']
         if i['published']: ET.SubElement(entry,'pubDate').text=email.utils.format_datetime(dt.datetime.fromisoformat(i['published']))
     ET.ElementTree(rss).write(site/'feed.xml',encoding='utf-8',xml_declaration=True)
@@ -231,10 +252,11 @@ def main():
         for i in items:
             i['translation_status']={k:v for k,v in i['translation_status'].items() if v!='fallback_original'}
     candidates=event_dedupe([i for i in items if classify(i)])
-    status={'processed':0,'error':'disabled'} if args.no_translate else translate(candidates)
-    accepted=event_dedupe([i for i in items if classify(i)])
+    accepted=candidates
+    detail_status=enrich(accepted)
+    status={'processed':0,'error':'disabled'} if args.no_translate else translate(accepted)
     old_ids={i['id'] for i in old}
-    report={'updated':now(),'new':sum(i['id'] not in old_ids for i in accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'0.3','feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh','en')) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh','en')) for i in accepted),'site_url':args.site_url}
+    report={'updated':now(),'new':sum(i['id'] not in old_ids for i in accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'0.4','enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh','en')) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh','en')) for i in accepted),'site_url':args.site_url}
     dump(ROOT/'data/archive.json',items); publish(accepted,report); print(json.dumps(report,ensure_ascii=False),flush=True)
     if not any(log['status']=='ok' for log in logs): print('WARNING: all feeds failed; previous data retained.',flush=True)
 if __name__=='__main__': main()
