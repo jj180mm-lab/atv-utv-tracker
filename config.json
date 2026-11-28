@@ -1,144 +1,736 @@
 {
-  "lookback_days": 7,
-  "max_translation_items": 160,
+  "lookback_days": 30,
+  "max_translation_items": 100,
   "feeds": [
     {
       "region": "Global",
       "lang": "en",
       "country": "US",
-      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (sales OR registrations OR \"market share\" OR inventory)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Global",
+      "lang": "en",
+      "country": "US",
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (\"new model\" OR lineup OR MSRP OR dealer OR recall OR tariff)",
+      "kind": "discovery"
     },
     {
       "region": "North America",
       "lang": "en",
       "country": "CA",
-      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (sales OR registrations OR \"market share\" OR inventory)",
+      "kind": "discovery"
+    },
+    {
+      "region": "North America",
+      "lang": "en",
+      "country": "CA",
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (\"new model\" OR lineup OR MSRP OR dealer OR recall OR tariff)",
+      "kind": "discovery"
     },
     {
       "region": "Europe",
       "lang": "en",
       "country": "GB",
-      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (sales OR registrations OR \"market share\" OR inventory)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Europe",
+      "lang": "en",
+      "country": "GB",
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (\"new model\" OR lineup OR MSRP OR dealer OR recall OR tariff)",
+      "kind": "discovery"
     },
     {
       "region": "Oceania",
       "lang": "en",
       "country": "AU",
-      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (sales OR registrations OR \"market share\" OR inventory)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Oceania",
+      "lang": "en",
+      "country": "AU",
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (\"new model\" OR lineup OR MSRP OR dealer OR recall OR tariff)",
+      "kind": "discovery"
     },
     {
       "region": "Oceania",
       "lang": "en",
       "country": "NZ",
-      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (sales OR registrations OR \"market share\" OR inventory)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Oceania",
+      "lang": "en",
+      "country": "NZ",
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (\"new model\" OR lineup OR MSRP OR dealer OR recall OR tariff)",
+      "kind": "discovery"
     },
     {
       "region": "Africa",
       "lang": "en",
       "country": "ZA",
-      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (sales OR registrations OR \"market share\" OR inventory)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Africa",
+      "lang": "en",
+      "country": "ZA",
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (\"new model\" OR lineup OR MSRP OR dealer OR recall OR tariff)",
+      "kind": "discovery"
     },
     {
       "region": "Middle East",
       "lang": "en",
       "country": "AE",
-      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (sales OR registrations OR \"market share\" OR inventory)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Middle East",
+      "lang": "en",
+      "country": "AE",
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (\"new model\" OR lineup OR MSRP OR dealer OR recall OR tariff)",
+      "kind": "discovery"
     },
     {
       "region": "Asia",
       "lang": "en",
       "country": "IN",
-      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (sales OR registrations OR \"market share\" OR inventory)",
+      "kind": "discovery"
     },
     {
-      "region": "North America",
+      "region": "Asia",
       "lang": "en",
-      "country": "US",
-      "query": "(Polaris OR \"Can-Am\" OR CFMOTO OR \"Arctic Cat\" OR Yamaha OR Kawasaki OR Honda OR Segway OR Suzuki) (ATV OR UTV OR \"side-by-side\" OR quad)"
+      "country": "IN",
+      "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (\"new model\" OR lineup OR MSRP OR dealer OR recall OR tariff)",
+      "kind": "discovery"
     },
     {
       "region": "North America",
       "lang": "fr",
       "country": "CA",
-      "query": "quad OR \"véhicule tout-terrain\" OR \"véhicule côte à côte\" (VTT OR Polaris OR Can-Am OR CFMOTO)"
+      "query": "(quad OR SSV OR \"quadricycle\") (immatriculations OR ventes OR marché)",
+      "kind": "discovery"
+    },
+    {
+      "region": "North America",
+      "lang": "fr",
+      "country": "CA",
+      "query": "(quad OR SSV OR \"quadricycle\") (modèle OR prix OR concessionnaire OR rappel)",
+      "kind": "discovery"
     },
     {
       "region": "Europe",
       "lang": "de",
       "country": "DE",
-      "query": "(Quad OR ATV OR UTV OR Side-by-Side) (Geländefahrzeug OR Zulassung OR CFMOTO OR Polaris OR Markt OR Händler)"
+      "query": "(ATV OR Quad OR UTV) (Zulassungen OR Absatz OR Markt)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Europe",
+      "lang": "de",
+      "country": "DE",
+      "query": "(ATV OR Quad OR UTV) (Modell OR Preis OR Händler OR Rückruf)",
+      "kind": "discovery"
     },
     {
       "region": "Europe",
       "lang": "fr",
       "country": "FR",
-      "query": "(quad OR SSV OR UTV) (tout-terrain OR Polaris OR CFMOTO OR immatriculations OR marché OR concessionnaire)"
+      "query": "(quad OR SSV OR \"quadricycle\") (immatriculations OR ventes OR marché)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Europe",
+      "lang": "fr",
+      "country": "FR",
+      "query": "(quad OR SSV OR \"quadricycle\") (modèle OR prix OR concessionnaire OR rappel)",
+      "kind": "discovery"
     },
     {
       "region": "Europe",
       "lang": "pl",
       "country": "PL",
-      "query": "quad OR quady OR \"pojazd terenowy\" (ATV OR UTV OR CFMOTO OR Polaris)"
+      "query": "(ATV OR UTV OR quady OR czterokołowce) (rejestracje OR sprzedaż OR rynek)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Europe",
+      "lang": "pl",
+      "country": "PL",
+      "query": "(ATV OR UTV OR quady OR czterokołowce) (model OR cena OR dealer)",
+      "kind": "discovery"
     },
     {
       "region": "Europe",
       "lang": "sv",
       "country": "SE",
-      "query": "fyrhjuling OR fyrhjulingar OR terränghjuling OR (ATV OR UTV) (Polaris OR CFMOTO OR försäljning)"
+      "query": "(fyrhjuling OR terränghjuling OR ATV OR UTV) (registreringar OR försäljning)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Europe",
+      "lang": "sv",
+      "country": "SE",
+      "query": "(fyrhjuling OR terränghjuling OR ATV OR UTV) (modell OR pris OR återförsäljare)",
+      "kind": "discovery"
     },
     {
       "region": "Europe",
       "lang": "es",
       "country": "ES",
-      "query": "cuadriciclo OR \"quad todoterreno\" OR (ATV OR UTV) (Polaris OR CFMOTO OR mercado)"
+      "query": "(ATV OR UTV OR cuatriciclo OR cuatrimoto) (ventas OR matriculaciones OR mercado)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Europe",
+      "lang": "es",
+      "country": "ES",
+      "query": "(ATV OR UTV OR cuatriciclo OR cuatrimoto) (modelo OR precio OR distribuidor)",
+      "kind": "discovery"
     },
     {
       "region": "Europe",
       "lang": "it",
       "country": "IT",
-      "query": "quadriciclo OR \"quad fuoristrada\" OR (ATV OR UTV) (Polaris OR CFMOTO OR mercato)"
+      "query": "(quad OR ATV OR UTV) (immatricolazioni OR vendite OR mercato)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Europe",
+      "lang": "it",
+      "country": "IT",
+      "query": "(quad OR ATV OR UTV) (modello OR prezzo OR concessionario)",
+      "kind": "discovery"
     },
     {
       "region": "Russia & CIS",
       "lang": "ru",
       "country": "RU",
-      "query": "квадроцикл OR квадроциклы OR мотовездеход OR мотовездеходы OR (UTV OR SSV) (вездеход OR CFMOTO OR Polaris)"
+      "query": "(квадроцикл OR квадроциклы OR мотовездеход OR UTV) (продажи OR рынок OR регистрации)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Russia & CIS",
+      "lang": "ru",
+      "country": "RU",
+      "query": "(квадроцикл OR квадроциклы OR мотовездеход OR UTV) (модель OR цена OR дилер)",
+      "kind": "discovery"
     },
     {
       "region": "Russia & CIS",
       "lang": "ru",
       "country": "KZ",
-      "query": "квадроцикл OR квадроциклы OR мотовездеход OR мотовездеходы OR (UTV OR SSV) (вездеход OR CFMOTO OR Polaris)"
+      "query": "(квадроцикл OR квадроциклы OR мотовездеход OR UTV) (продажи OR рынок OR регистрации)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Russia & CIS",
+      "lang": "ru",
+      "country": "KZ",
+      "query": "(квадроцикл OR квадроциклы OR мотовездеход OR UTV) (модель OR цена OR дилер)",
+      "kind": "discovery"
     },
     {
       "region": "China",
       "lang": "zh",
       "country": "CN",
-      "query": "全地形车 OR 沙滩车 OR 农夫车 OR (ATV OR UTV) (春风动力 OR 全地形 OR 越野)"
+      "query": "(全地形车 OR 沙滩车 OR ATV OR UTV) (销量 OR 出口 OR 市场 OR 产量)",
+      "kind": "discovery"
+    },
+    {
+      "region": "China",
+      "lang": "zh",
+      "country": "CN",
+      "query": "(全地形车 OR 沙滩车 OR ATV OR UTV) (新车 OR 价格 OR 经销商 OR 召回)",
+      "kind": "discovery"
     },
     {
       "region": "Latin America",
       "lang": "pt",
       "country": "BR",
-      "query": "quadriciclo OR quadriciclos OR (UTV OR ATV) (Polaris OR CFMOTO OR \"fora de estrada\")"
+      "query": "(quadriciclo OR ATV OR UTV) (vendas OR mercado OR emplacamentos)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Latin America",
+      "lang": "pt",
+      "country": "BR",
+      "query": "(quadriciclo OR ATV OR UTV) (modelo OR preço OR concessionária)",
+      "kind": "discovery"
     },
     {
       "region": "Latin America",
       "lang": "es",
       "country": "MX",
-      "query": "cuatrimoto OR cuatrimotos OR (UTV OR ATV) (Polaris OR CFMOTO OR todoterreno)"
+      "query": "(ATV OR UTV OR cuatriciclo OR cuatrimoto) (ventas OR matriculaciones OR mercado)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Latin America",
+      "lang": "es",
+      "country": "MX",
+      "query": "(ATV OR UTV OR cuatriciclo OR cuatrimoto) (modelo OR precio OR distribuidor)",
+      "kind": "discovery"
     },
     {
       "region": "Asia",
       "lang": "ja",
       "country": "JP",
-      "query": "四輪バギー OR 全地形対応車 OR (ATV OR UTV) (ヤマハ OR ホンダ OR オフロード)"
+      "query": "(ATV OR UTV OR 四輪バギー) (販売 OR 新型 OR 価格)",
+      "kind": "discovery"
     },
     {
       "region": "Middle East",
       "lang": "ar",
       "country": "SA",
-      "query": "\"دراجة رباعية\" OR \"مركبات لجميع التضاريس\" OR (ATV OR UTV) (بولاريس OR كان آم)"
+      "query": "(ATV OR UTV OR دراجة رباعية) (sales OR market OR dealer OR model)",
+      "kind": "discovery"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:powersportsbusiness.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "powersportsbusiness.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:dealernews.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "dealernews.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:motorcyclesdata.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "motorcyclesdata.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:ir.polaris.com (\"financial results\" OR earnings OR \"off-road\" OR ATV OR UTV)",
+      "kind": "site",
+      "domain": "ir.polaris.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:polaris.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "polaris.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "CA",
+      "lang": "en",
+      "query": "site:ir.brp.com (\"financial results\" OR earnings OR \"off-road\" OR ATV OR UTV)",
+      "kind": "site",
+      "domain": "ir.brp.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "CA",
+      "lang": "en",
+      "query": "site:can-am.brp.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "can-am.brp.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "CA",
+      "lang": "en",
+      "query": "site:investors.brp.com (\"financial results\" OR earnings OR \"off-road\" OR ATV OR UTV)",
+      "kind": "site",
+      "domain": "investors.brp.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:cfmotousa.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "cfmotousa.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:cfmoto.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "cfmoto.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:segwaypowersports.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "segwaypowersports.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:powersports.honda.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "powersports.honda.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:yamahamotorsports.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "yamahamotorsports.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:kawasaki.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "kawasaki.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:suzukicycles.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "suzukicycles.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:arcticcat.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "arcticcat.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:massimo-motor.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "massimo-motor.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:hisunmotors.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "hisunmotors.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:deere.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "deere.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:kubotausa.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "kubotausa.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:cpsc.gov (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "cpsc.gov"
+    },
+    {
+      "region": "Unknown",
+      "country": "CA",
+      "lang": "en",
+      "query": "site:recalls-rappels.canada.ca (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "recalls-rappels.canada.ca"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:sec.gov (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "sec.gov"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:utvdriver.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "utvdriver.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:dirtwheelsmag.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "dirtwheelsmag.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:atv.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "atv.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "site:utvactionmag.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "utvactionmag.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "DE",
+      "lang": "de",
+      "query": "site:quadwelt.de (ATV OR Quad OR UTV)",
+      "kind": "site",
+      "domain": "quadwelt.de"
+    },
+    {
+      "region": "Unknown",
+      "country": "DE",
+      "lang": "de",
+      "query": "site:kba.de (ATV OR Quad OR UTV)",
+      "kind": "site",
+      "domain": "kba.de"
+    },
+    {
+      "region": "Unknown",
+      "country": "DE",
+      "lang": "de",
+      "query": "site:ivm-ev.de (ATV OR Quad OR UTV)",
+      "kind": "site",
+      "domain": "ivm-ev.de"
+    },
+    {
+      "region": "Unknown",
+      "country": "PL",
+      "lang": "pl",
+      "query": "site:pzpm.org.pl (ATV OR UTV OR quady OR czterokołowce)",
+      "kind": "site",
+      "domain": "pzpm.org.pl"
+    },
+    {
+      "region": "Unknown",
+      "country": "SE",
+      "lang": "sv",
+      "query": "site:atvmag.se (fyrhjuling OR terränghjuling OR ATV OR UTV)",
+      "kind": "site",
+      "domain": "atvmag.se"
+    },
+    {
+      "region": "Unknown",
+      "country": "SE",
+      "lang": "sv",
+      "query": "site:scb.se (fyrhjuling OR terränghjuling OR ATV OR UTV)",
+      "kind": "site",
+      "domain": "scb.se"
+    },
+    {
+      "region": "Unknown",
+      "country": "FR",
+      "lang": "fr",
+      "query": "site:am-today.com (quad OR SSV OR \"quadricycle\")",
+      "kind": "site",
+      "domain": "am-today.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "FR",
+      "lang": "fr",
+      "query": "site:mobilians.fr (quad OR SSV OR \"quadricycle\")",
+      "kind": "site",
+      "domain": "mobilians.fr"
+    },
+    {
+      "region": "Unknown",
+      "country": "FR",
+      "lang": "fr",
+      "query": "site:quad-infos.com (quad OR SSV OR \"quadricycle\")",
+      "kind": "site",
+      "domain": "quad-infos.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "ES",
+      "lang": "es",
+      "query": "site:anesdor.com (ATV OR UTV OR cuatriciclo OR cuatrimoto)",
+      "kind": "site",
+      "domain": "anesdor.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "IT",
+      "lang": "it",
+      "query": "site:ancma.it (quad OR ATV OR UTV)",
+      "kind": "site",
+      "domain": "ancma.it"
+    },
+    {
+      "region": "Unknown",
+      "country": "GB",
+      "lang": "en",
+      "query": "site:mcia.co.uk (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "mcia.co.uk"
+    },
+    {
+      "region": "Unknown",
+      "country": "CA",
+      "lang": "en",
+      "query": "site:motocanada.com (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "motocanada.com"
+    },
+    {
+      "region": "Unknown",
+      "country": "RU",
+      "lang": "ru",
+      "query": "site:autostat.ru (квадроцикл OR квадроциклы OR мотовездеход OR UTV)",
+      "kind": "site",
+      "domain": "autostat.ru"
+    },
+    {
+      "region": "Unknown",
+      "country": "RU",
+      "lang": "ru",
+      "query": "site:stels.ru (квадроцикл OR квадроциклы OR мотовездеход OR UTV)",
+      "kind": "site",
+      "domain": "stels.ru"
+    },
+    {
+      "region": "Unknown",
+      "country": "RU",
+      "lang": "ru",
+      "query": "site:rm.ru (квадроцикл OR квадроциклы OR мотовездеход OR UTV)",
+      "kind": "site",
+      "domain": "rm.ru"
+    },
+    {
+      "region": "Unknown",
+      "country": "RU",
+      "lang": "ru",
+      "query": "site:cfmoto.ru (квадроцикл OR квадроциклы OR мотовездеход OR UTV)",
+      "kind": "site",
+      "domain": "cfmoto.ru"
+    },
+    {
+      "region": "Unknown",
+      "country": "BR",
+      "lang": "pt",
+      "query": "site:abraciclo.com.br (quadriciclo OR ATV OR UTV)",
+      "kind": "site",
+      "domain": "abraciclo.com.br"
+    },
+    {
+      "region": "Unknown",
+      "country": "BR",
+      "lang": "pt",
+      "query": "site:fenabrave.org.br (quadriciclo OR ATV OR UTV)",
+      "kind": "site",
+      "domain": "fenabrave.org.br"
+    },
+    {
+      "region": "Unknown",
+      "country": "GB",
+      "lang": "en",
+      "query": "site:acem.eu (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "acem.eu"
+    },
+    {
+      "region": "Unknown",
+      "country": "GB",
+      "lang": "en",
+      "query": "site:ec.europa.eu (ATV OR UTV OR SSV OR \"side-by-side\")",
+      "kind": "site",
+      "domain": "ec.europa.eu"
+    },
+    {
+      "region": "Unknown",
+      "country": "SE",
+      "lang": "sv",
+      "query": "site:transportstyrelsen.se (fyrhjuling OR terränghjuling OR ATV OR UTV)",
+      "kind": "site",
+      "domain": "transportstyrelsen.se"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "https://powersportsbusiness.com/category/news/atv/feed/",
+      "kind": "direct_rss",
+      "domain": "powersportsbusiness.com",
+      "url": "https://powersportsbusiness.com/category/news/atv/feed/"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "https://powersportsbusiness.com/category/news/utv/feed/",
+      "kind": "direct_rss",
+      "domain": "powersportsbusiness.com",
+      "url": "https://powersportsbusiness.com/category/news/utv/feed/"
+    },
+    {
+      "region": "Unknown",
+      "country": "US",
+      "lang": "en",
+      "query": "https://www.motorcyclesdata.com/feed/",
+      "kind": "direct_rss",
+      "domain": "motorcyclesdata.com",
+      "url": "https://www.motorcyclesdata.com/feed/"
+    },
+    {
+      "region": "Unknown",
+      "country": "DE",
+      "lang": "de",
+      "query": "https://quadwelt.de/feed/",
+      "kind": "direct_rss",
+      "domain": "quadwelt.de",
+      "url": "https://quadwelt.de/feed/"
+    },
+    {
+      "region": "Unknown",
+      "country": "CA",
+      "lang": "en",
+      "query": "site:atvans.org (ATV OR UTV OR powersports) (trade OR sales OR tariff)",
+      "kind": "site",
+      "domain": "atvans.org"
     }
   ],
   "companies": [
@@ -171,7 +763,13 @@
     "John Deere",
     "Kubota",
     "Massimo",
-    "Tracker Off Road"
+    "Tracker Off Road",
+    "LONCIN",
+    "QJMOTOR",
+    "Bennche",
+    "Kandi",
+    "ARGO",
+    "GASGAS"
   ],
   "categories": {
     "Market": [
@@ -203,7 +801,25 @@
       "matriculaciones",
       "vendas",
       "vendite",
-      "販売"
+      "販売",
+      "registrations",
+      "new registrations",
+      "Zulassungen",
+      "immatriculations",
+      "rejestracje",
+      "registreringar",
+      "emplacamentos",
+      "рынок",
+      "продаж",
+      "注册量",
+      "进口量",
+      "market",
+      "Markt",
+      "marché",
+      "rynek",
+      "mercado",
+      "市场",
+      "市占率"
     ],
     "Product": [
       "launch",
@@ -226,7 +842,15 @@
       "Neues Modell",
       "silnik",
       "lançamento",
-      "nueva versión"
+      "nueva versión",
+      "lineup",
+      "model-year",
+      "model year",
+      "new lineup",
+      "new platform",
+      "2027 lineup",
+      "新品",
+      "改款"
     ],
     "Pricing": [
       "price",
@@ -246,7 +870,13 @@
       "Preis",
       "cena",
       "precio",
-      "preço"
+      "preço",
+      "MSRP",
+      "vehicle discount",
+      "vehicle rebate",
+      "whole vehicle",
+      "deal on",
+      "tys. zł"
     ],
     "Distribution": [
       "dealer",
@@ -286,7 +916,17 @@
       "usine",
       "financement",
       "Unternehmen",
-      "fábrica"
+      "fábrica",
+      "quarterly results",
+      "financial results",
+      "retail demand",
+      "inventory",
+      "capacity",
+      "shipment",
+      "joint venture",
+      "strategic alliance",
+      "产量",
+      "销量"
     ],
     "Policy": [
       "regulation",
@@ -342,6 +982,458 @@
       "Rückruf",
       "recall",
       "retirada"
+    ],
+    "Technical": [
+      "CVT",
+      "HVAC",
+      "powertrain",
+      "suspension",
+      "torque",
+      "horsepower",
+      "chassis",
+      "patent",
+      "turbo",
+      "engine platform",
+      "differential",
+      "ground clearance",
+      "payload",
+      "towing capacity",
+      "displacement",
+      "技术",
+      "发动机",
+      "悬架",
+      "专利",
+      "底盘",
+      "扭矩",
+      "подвеск",
+      "двигател",
+      "Fahrwerk",
+      "Motorleistung",
+      "suspension",
+      "cylindrée"
+    ],
+    "Procurement": [
+      "procurement",
+      "tender",
+      "fleet contract",
+      "government contract",
+      "ordered",
+      "purchase order",
+      "采购",
+      "招标",
+      "zamówienie",
+      "zamówi",
+      "zakup",
+      "закупк",
+      "marché public",
+      "Ausschreibung",
+      "otrzymała",
+      "ratowniczy",
+      "fire department",
+      "firefighters",
+      "fleet purchase"
     ]
-  }
+  },
+  "sources": [
+    {
+      "domain": "powersportsbusiness.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "dealernews.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motorcyclesdata.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "ir.polaris.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "ir.brp.com",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "can-am.brp.com",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "investors.brp.com",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "cfmotousa.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "segwaypowersports.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "powersports.honda.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamahamotorsports.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "kawasaki.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "suzukicycles.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "arcticcat.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "massimo-motor.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "hisunmotors.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "deere.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "kubotausa.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cpsc.gov",
+      "country": "US",
+      "lang": "en",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "recalls-rappels.canada.ca",
+      "country": "CA",
+      "lang": "en",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "sec.gov",
+      "country": "US",
+      "lang": "en",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "utvdriver.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "dirtwheelsmag.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "atv.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "utvactionmag.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "quadwelt.de",
+      "country": "DE",
+      "lang": "de",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "kba.de",
+      "country": "DE",
+      "lang": "de",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ivm-ev.de",
+      "country": "DE",
+      "lang": "de",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "pzpm.org.pl",
+      "country": "PL",
+      "lang": "pl",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "atvmag.se",
+      "country": "SE",
+      "lang": "sv",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "scb.se",
+      "country": "SE",
+      "lang": "sv",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "am-today.com",
+      "country": "FR",
+      "lang": "fr",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "mobilians.fr",
+      "country": "FR",
+      "lang": "fr",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "quad-infos.com",
+      "country": "FR",
+      "lang": "fr",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "anesdor.com",
+      "country": "ES",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ancma.it",
+      "country": "IT",
+      "lang": "it",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "mcia.co.uk",
+      "country": "GB",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motocanada.com",
+      "country": "CA",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "autostat.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "stels.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "rm.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "abraciclo.com.br",
+      "country": "BR",
+      "lang": "pt",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "fenabrave.org.br",
+      "country": "BR",
+      "lang": "pt",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "acem.eu",
+      "country": "GB",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ec.europa.eu",
+      "country": "GB",
+      "lang": "en",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "transportstyrelsen.se",
+      "country": "SE",
+      "lang": "sv",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "atvans.org",
+      "country": "CA",
+      "lang": "en",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    }
+  ]
 }
