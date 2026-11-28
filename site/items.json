@@ -1,4 +1,548 @@
 {
-  "items": [],
-  "report": {}
+  "items": [
+    {
+      "id": "7064ebdb2d3f77ce09c3bb80",
+      "title": "Lubliniec: OSP otrzymała quad ratowniczy Polaris za 100 tys. zł",
+      "lang": "pl",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFVwOUtJYjhlbW9abzZNaWpxaVU3enlKSWliQVdfQ3lDeXZWU2NKd2JaVDBEaGh1cVFmSThnQ0E2R1lsRmZZYjY5ZVRJc3dWVF9aUzRuMFpYaTdCVDZDRzJYWndWTmhja0ZXVkt5cHF4R3dGRHVCQnhfR3JVcWp3ZzlVbTJ2MXp6a2pQdw?oc=5",
+      "source": "Tylko Śląsk",
+      "published": "2026-11-27T09:06:19+00:00",
+      "first_seen": "2026-11-28T08:40:57+00:00",
+      "regions": [
+        "Europe"
+      ],
+      "editions": [
+        "PL"
+      ],
+      "translations": {
+        "pl": "Lubliniec: OSP otrzymała quad ratowniczy Polaris za 100 tys. zł",
+        "zh": "卢布林:OSP获救队四名波拉里斯100万英镑",
+        "en": "OSP receives Polaris rescue quad for $100,000"
+      },
+      "companies": [
+        "Polaris"
+      ],
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "b5232bfa910fcc2fa34127ef",
+      "title": "Nowy quad z przyczepką dla strażaków z Ochotniczej Straży Pożarnej w Łopusznie",
+      "lang": "pl",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeG1TZzBoUUdqTjh6djg3LTFuald4VVFEWGtuc1J6QUtiWFFNYmNsbHphN1Jra3pYQWd5Y3RaQ3BSYmtNN0FVMFZjb1NGSGFOenRudnhHbk14T0UzSlNvTXlOUmltZHkwTWlmbjZrbFgyNEYtTGtWX2JXYzUwZGhKM3pMYlNZcXNISHdwcWlKQk1pcnJoNlpiZ3REQ0RPbERJdUlScVJQRloxcGJtVUZJOTljRVlPcXVKbkk2NTFPN0F3Z0I1SHlBMEN3?oc=5",
+      "source": "Echo Dnia",
+      "published": "2026-11-27T08:44:31+00:00",
+      "first_seen": "2026-11-28T08:40:57+00:00",
+      "regions": [
+        "Europe"
+      ],
+      "editions": [
+        "PL"
+      ],
+      "translations": {
+        "pl": "Nowy quad z przyczepką dla strażaków z Ochotniczej Straży Pożarnej w Łopusznie",
+        "zh": "火灾防火志愿者新一代火灾防火志愿者",
+        "en": "New firewall for firefighters from the Volunteer Firefighters in the city of Laponia"
+      },
+      "companies": [],
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "082993b0bd23e780b5145b46",
+      "title": "Teen dies in QCA utility-terrain vehicle crash",
+      "lang": "en",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXhNZnlsdnF5cFVOblVaNDEzMHotbzJGMldqQnVCR0ladjBWMjVQd3VSTFhTLTM2NjJYWjhXTFFrY2pCN3ZWdWZubHpXUHV0c2dFZnFteDF0RjJBNVdTNWVodDFWcVRNdWpQelhydjlqcGhRSXNBTTFlR0VvX0U0R2haY3JRSWREOGlJYk5ZbldiT3ZfOU1CcjNtTlBiSEp60gGmAUFVX3lxTE9kcVd0VWlveWxpT3pfOWpZS21rNnpLcnBHZk1NTENsb2IzZmxkV0RkRTZaWDA0SmUyVnJ4UGNqb1dlbmVJMDgxc2w5NFRlMTZITFJpd2xOdWdmMUluUmRObDdObFZvMnRMWUR2ZEpPdlNDOGdGTWxXbmVHRHlTemJMZjdYb09falQ4cG1kYlNPdjZkWFVlckRacUNVLWxfbXRDeEFUaVE?oc=5",
+      "source": "OurQuadCities",
+      "published": "2026-11-27T02:21:56+00:00",
+      "first_seen": "2026-11-28T08:40:56+00:00",
+      "regions": [
+        "Global",
+        "Middle East",
+        "North America"
+      ],
+      "editions": [
+        "AE",
+        "CA",
+        "US"
+      ],
+      "translations": {
+        "en": "Teen dies in QCA utility-terrain vehicle crash",
+        "zh": "青少年在QCA用地车事故中死亡"
+      },
+      "companies": [],
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "29b7739d297d5fe0bf81e6c7",
+      "title": "5 More Black Friday UTV Deals! AJK Offroad, Sandcraft & More | Nov. 25 Update",
+      "lang": "en",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5uMXhhR29jYlQ5YTBRbzUyVmd4LWdIN3ExVU9NOWhidGpDS3lUb0w0R0lYQzR4Z2JneDM3MkM4RDlfdw?oc=5",
+      "source": "YouTube",
+      "published": "2026-11-25T12:00:08+00:00",
+      "first_seen": "2026-11-28T08:40:56+00:00",
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "Global",
+        "Middle East",
+        "North America",
+        "Oceania"
+      ],
+      "editions": [
+        "AE",
+        "AU",
+        "CA",
+        "GB",
+        "IN",
+        "NZ",
+        "US",
+        "ZA"
+      ],
+      "translations": {
+        "en": "5 More Black Friday UTV Deals! AJK Offroad, Sandcraft & More | Nov. 25 Update",
+        "zh": "5 更多 黑色星期五 UTV 交易! AJK Offroad, Sandcraft & More 十一月 25 日 更新"
+      },
+      "companies": [],
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "9e10216bb7578badb24d7ecc",
+      "title": "铃木摩托车和全地形车（ATV）累计产量突破1亿辆- 中国",
+      "lang": "zh",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb29NTmludDUyYUJZRkcyZnhQTWloZ21sVEItMHY5VEN1VVcyVFN6LUF6Ukx5REtkYVFuU1FyWW1xdV9sQks0ZVBvbHFKd25JNE9VbVNKWnBFaTlEdFJ3MEQ5bUdCT3pGeFVoQmxVNWhTSGlPdllrZl9WdGNwbHhrNEUteXpLblg0a2hTSFRQenE4ZFJuZi14MXQyb04?oc=5",
+      "source": "ANSA",
+      "published": "2026-11-25T10:56:00+00:00",
+      "first_seen": "2026-11-28T08:40:57+00:00",
+      "regions": [
+        "China"
+      ],
+      "editions": [
+        "CN"
+      ],
+      "translations": {
+        "zh": "铃木摩托车和全地形车（ATV）累计产量突破1亿辆- 中国",
+        "en": "Suzuki Motorcycles and All-Terrain Vehicles (ATV) Total Production Crossing 100 Million Vehicles - China"
+      },
+      "companies": [
+        "Suzuki"
+      ],
+      "categories": [
+        "Company"
+      ]
+    },
+    {
+      "id": "9e7d652793795d53c152604e",
+      "title": "水陆两栖“大国重器”亮相长沙，这辆履带式全地形车曾多次参加南极科考",
+      "lang": "zh",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfTFFKclZLTExaTVh0aFctNlRpSmFXU00tUmhNc1lnYWtWQnBPNFpUUDh5cTBITFhidVRKbVIwQkhySV9qN3dwMFdnek9Hd192cHF5bG1pYms4RFNJd1VmUEo1ekpwdw?oc=5",
+      "source": "新湖南",
+      "published": "2026-11-25T02:26:50+00:00",
+      "first_seen": "2026-11-28T08:40:57+00:00",
+      "regions": [
+        "China"
+      ],
+      "editions": [
+        "CN"
+      ],
+      "translations": {
+        "zh": "水陆两栖“大国重器”亮相长沙，这辆履带式全地形车曾多次参加南极科考",
+        "en": "The water land and the \"Great Heavy Machine\" showed long sand, this full-ground car has participated several times in the Antarctic Science Examination."
+      },
+      "companies": [],
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "f02e4cfecac8149c1d0415b5",
+      "title": "ATV rider dies in off-road crash north of Santa Rosa",
+      "lang": "en",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYUtvcTVxSmlhSUJhamI5THZiNURkTmJNVTI0cXlPRkkyMHJuNVFnZ2ZyYXJlcmxPY2U4QkZrT2pscm5QZ1hTTHNRZHdJS0VURnFIMUxIUHVwZ0dkRERwYnJrejh2LWdmR3A1Nnp4VXltTjdXMnZlSlNPY3VmV2pKMXRGaHJ3RTJJM3R6SVVRc3c1NDZMYmFv0gGfAUFVX3lxTE51SE9OSW1RZV9pclVpZ1MxMWlXNHk4V2g2aWUta3YyZi1FVUZFNmJPS1QwV2RlTUdVbEFLUXJDNllPYldlYi1VZDRUNkJmNVdSTkdkeTc4T1ZlbEh4MGY4SnBmUExFdmd1cVFMbzFwMEpuQnVqVDFWaVdRRkZzTTJITkJSeHAyWkhnZDdmcGVQWUhXd2s2UmdOMlB4YURsNA?oc=5",
+      "source": "NBC Bay Area",
+      "published": "2026-11-24T19:31:21+00:00",
+      "first_seen": "2026-11-28T08:40:56+00:00",
+      "regions": [
+        "Africa",
+        "Global",
+        "Middle East",
+        "North America"
+      ],
+      "editions": [
+        "AE",
+        "CA",
+        "US",
+        "ZA"
+      ],
+      "translations": {
+        "en": "ATV rider dies in off-road crash north of Santa Rosa",
+        "zh": "阿特维车司机在圣罗萨北部的公路事故中死亡"
+      },
+      "companies": [],
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "9cd625270410195b881365a4",
+      "title": "Polaris, Segway race teams deliver strong showings at Baja 1000",
+      "lang": "en",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSGJzT3FLdnRWQlNlMTdSWWdQSWFyZUZ1ZWxQV0JfTEx3VlJsUl9ETFRRcERIWEtibUtvRjRFV2RJSWpoWFVFRWhBQmtTTkhyRndyTnVwelcwVE9CdEhwRTFsMDVVUFNYLVVlN2w5aWZEXzlFekZTU2l0YlgxdVM0VnhlUlhfYWtqUW9VZldLUGhSNkpDUmgxZ0FNQVBWRHpld3ZBbmEyQmJNWFN2MDVuaDZUUlNMQQ?oc=5",
+      "source": "Powersports Business",
+      "published": "2026-11-24T14:39:03+00:00",
+      "first_seen": "2026-11-28T08:40:56+00:00",
+      "regions": [
+        "Africa",
+        "Global",
+        "Middle East",
+        "North America"
+      ],
+      "editions": [
+        "AE",
+        "CA",
+        "US",
+        "ZA"
+      ],
+      "translations": {
+        "en": "Polaris, Segway race teams deliver strong showings at Baja 1000",
+        "zh": "波拉里斯,塞格威赛车队在巴贾1000上展示强劲的表现"
+      },
+      "companies": [
+        "Polaris",
+        "Segway"
+      ],
+      "categories": [
+        "Marketing"
+      ]
+    },
+    {
+      "id": "18411d107de5001f497268be",
+      "title": "ATV rider dies in off-road Sonoma County crash",
+      "lang": "en",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLV9DeHRibTFUZ0dtYVhsalctZmJVRS16OU9Lc0tkekNfbnBVbDFYamlkTnVyZDdwdzBmXzJfU0FjTHZXMlJmb1FMNEs5eEljZEV2aWhsbmZiajU0Y3pfRHFaaHB0ZHloS081M2VoazNhVEdLaGNteEpDY1lZV2h0MF9vUGpMbERleWEw0gGQAUFVX3lxTE5VU1Y4UGlCc1NuOThzYmk2aEh1WW1OUjNhd2FSbDdPbjZlb2xWT0IzaGhpR1ZEam5mTzI3d1JWalFWU2hDeG5EMlQ2cVdxMXBjcXpMa1pVOF9aa3dXbXFKa2NwUjFDLXV4Z0FyZ1BFS0tSUEtnOEMxUUhhdXk4WmJDYUJ4VktuYU52c2gzQVh2Qw?oc=5",
+      "source": "KRON4",
+      "published": "2026-11-24T13:40:58+00:00",
+      "first_seen": "2026-11-28T08:40:56+00:00",
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "Global",
+        "Middle East",
+        "North America",
+        "Oceania"
+      ],
+      "editions": [
+        "AE",
+        "AU",
+        "CA",
+        "GB",
+        "IN",
+        "NZ",
+        "US",
+        "ZA"
+      ],
+      "translations": {
+        "en": "ATV rider dies in off-road Sonoma County crash",
+        "zh": "车司机在索诺马县的公路事故中死亡"
+      },
+      "companies": [],
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "7a92aff6707f70b3032f22f4",
+      "title": "Sonoma Co.: Atv Rider Dies From Off-Road Crash North Of Santa Rosa",
+      "lang": "en",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdDRMTU1wMi1hc0V3NkRwcEFHY0UtTEVUZ1UwWFQxSklYVGdyUElBMXJaV1ozS08ySXZ3UmpYVmxuLWR2ZkNDd05ZMzdOR2FiNjlyZF9lNlh0aWU1Qy15QzBacFdmOGFkb1ZkY2lwLWZ6S3pucDBheGYtVDdoMHd3MVBNbThKaUl3SXhEY055VWUxWkJOc1VTNEVoeHZuZC05SkhN?oc=5",
+      "source": "SFGATE",
+      "published": "2026-11-24T07:57:48+00:00",
+      "first_seen": "2026-11-28T08:40:56+00:00",
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "Global",
+        "Middle East",
+        "North America",
+        "Oceania"
+      ],
+      "editions": [
+        "AE",
+        "AU",
+        "CA",
+        "GB",
+        "IN",
+        "NZ",
+        "US",
+        "ZA"
+      ],
+      "translations": {
+        "en": "Sonoma Co.: Atv Rider Dies From Off-Road Crash North Of Santa Rosa",
+        "zh": "Sonoma Co.:ATV Rider因Santa Rosa北部的公路事故死亡"
+      },
+      "companies": [],
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "79f1ae20001ead167420efce",
+      "title": "Heartland UTV Club Brings Side by Side Games to Quakerdale Fall",
+      "lang": "en",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmtvVVlwUi0wN0ZObGFfd2RVT2xELS0yZXlORFhLUmgtakM3OGJvZk5oUzFqWnhTYnF5cGVZYXdXZkVUUmZFRXVBZWZvYW9fbXQ4ZkpLQmtWckpOSzNvYzN1VkdsWmV1alNkUW5ObXlXTlM5dTdCd2VCTjJUSmtBU0lpNU44dw?oc=5",
+      "source": "Yahoo Sports",
+      "published": "2026-11-24T02:51:00+00:00",
+      "first_seen": "2026-11-28T08:40:56+00:00",
+      "regions": [
+        "Africa",
+        "Global",
+        "Middle East",
+        "North America"
+      ],
+      "editions": [
+        "AE",
+        "CA",
+        "US",
+        "ZA"
+      ],
+      "translations": {
+        "en": "Heartland UTV Club Brings Side by Side Games to Quakerdale Fall",
+        "zh": "Heartland UTV Club 將 Side by Side Games 帶到 Quakerdale Fall"
+      },
+      "companies": [],
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "id": "5fb0211059402d42f46af663",
+      "title": "Un homme perd la vie en VTT à Saint-Thomas-Didyme",
+      "lang": "fr",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpYnNjSTRHUUZmOHJsUmR2dEExcnNaRjJmeWZNSWt2OENOU3UzdjU2MldsVEJjMWFXallDMmVFT2xMSkkycXlRU2lVazlfOF96R2NzTEYxcGhOQ2tCYTZqMFViT1l6LWdlOExSLXhVV2JGdmhabDZWZEVR?oc=5",
+      "source": "Radio-Canada",
+      "published": "2026-11-23T13:27:10+00:00",
+      "first_seen": "2026-11-28T08:40:56+00:00",
+      "regions": [
+        "North America"
+      ],
+      "editions": [
+        "CA"
+      ],
+      "translations": {
+        "fr": "Un homme perd la vie en VTT à Saint-Thomas-Didyme",
+        "zh": "一个男人在圣托马斯迪迪德姆的VTT中丧生",
+        "en": "A man loses his life at VTT in Saint Thomas-Didym"
+      },
+      "companies": [],
+      "categories": [
+        "Other"
+      ]
+    }
+  ],
+  "report": {
+    "updated": "2026-11-28T08:41:35+00:00",
+    "new": 12,
+    "total": 12,
+    "feeds": [
+      {
+        "region": "Global",
+        "country": "US",
+        "lang": "en",
+        "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")",
+        "status": "ok",
+        "items": 7
+      },
+      {
+        "region": "North America",
+        "country": "CA",
+        "lang": "en",
+        "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")",
+        "status": "ok",
+        "items": 7
+      },
+      {
+        "region": "Europe",
+        "country": "GB",
+        "lang": "en",
+        "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")",
+        "status": "ok",
+        "items": 3
+      },
+      {
+        "region": "Oceania",
+        "country": "AU",
+        "lang": "en",
+        "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")",
+        "status": "ok",
+        "items": 3
+      },
+      {
+        "region": "Oceania",
+        "country": "NZ",
+        "lang": "en",
+        "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")",
+        "status": "ok",
+        "items": 3
+      },
+      {
+        "region": "Africa",
+        "country": "ZA",
+        "lang": "en",
+        "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")",
+        "status": "ok",
+        "items": 6
+      },
+      {
+        "region": "Middle East",
+        "country": "AE",
+        "lang": "en",
+        "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")",
+        "status": "ok",
+        "items": 7
+      },
+      {
+        "region": "Asia",
+        "country": "IN",
+        "lang": "en",
+        "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")",
+        "status": "ok",
+        "items": 3
+      },
+      {
+        "region": "North America",
+        "country": "US",
+        "lang": "en",
+        "query": "(Polaris OR \"Can-Am\" OR CFMOTO OR \"Arctic Cat\" OR Yamaha OR Kawasaki OR Honda OR Segway OR Suzuki) (ATV OR UTV OR \"side-by-side\" OR quad)",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "North America",
+        "country": "CA",
+        "lang": "fr",
+        "query": "quad OR \"véhicule tout-terrain\" OR \"véhicule côte à côte\" (VTT OR Polaris OR Can-Am OR CFMOTO)",
+        "status": "ok",
+        "items": 1
+      },
+      {
+        "region": "Europe",
+        "country": "DE",
+        "lang": "de",
+        "query": "(Quad OR ATV OR UTV OR Side-by-Side) (Geländefahrzeug OR Zulassung OR CFMOTO OR Polaris OR Markt OR Händler)",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "FR",
+        "lang": "fr",
+        "query": "(quad OR SSV OR UTV) (tout-terrain OR Polaris OR CFMOTO OR immatriculations OR marché OR concessionnaire)",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "PL",
+        "lang": "pl",
+        "query": "quad OR quady OR \"pojazd terenowy\" (ATV OR UTV OR CFMOTO OR Polaris)",
+        "status": "ok",
+        "items": 2
+      },
+      {
+        "region": "Europe",
+        "country": "SE",
+        "lang": "sv",
+        "query": "fyrhjuling OR fyrhjulingar OR terränghjuling OR (ATV OR UTV) (Polaris OR CFMOTO OR försäljning)",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "ES",
+        "lang": "es",
+        "query": "cuadriciclo OR \"quad todoterreno\" OR (ATV OR UTV) (Polaris OR CFMOTO OR mercado)",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "IT",
+        "lang": "it",
+        "query": "quadriciclo OR \"quad fuoristrada\" OR (ATV OR UTV) (Polaris OR CFMOTO OR mercato)",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Russia & CIS",
+        "country": "RU",
+        "lang": "ru",
+        "query": "квадроцикл OR квадроциклы OR мотовездеход OR мотовездеходы OR (UTV OR SSV) (вездеход OR CFMOTO OR Polaris)",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Russia & CIS",
+        "country": "KZ",
+        "lang": "ru",
+        "query": "квадроцикл OR квадроциклы OR мотовездеход OR мотовездеходы OR (UTV OR SSV) (вездеход OR CFMOTO OR Polaris)",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "China",
+        "country": "CN",
+        "lang": "zh",
+        "query": "全地形车 OR 沙滩车 OR 农夫车 OR (ATV OR UTV) (春风动力 OR 全地形 OR 越野)",
+        "status": "ok",
+        "items": 2
+      },
+      {
+        "region": "Latin America",
+        "country": "BR",
+        "lang": "pt",
+        "query": "quadriciclo OR quadriciclos OR (UTV OR ATV) (Polaris OR CFMOTO OR \"fora de estrada\")",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Latin America",
+        "country": "MX",
+        "lang": "es",
+        "query": "cuatrimoto OR cuatrimotos OR (UTV OR ATV) (Polaris OR CFMOTO OR todoterreno)",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Asia",
+        "country": "JP",
+        "lang": "ja",
+        "query": "四輪バギー OR 全地形対応車 OR (ATV OR UTV) (ヤマハ OR ホンダ OR オフロード)",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Middle East",
+        "country": "SA",
+        "lang": "ar",
+        "query": "\"دراجة رباعية\" OR \"مركبات لجميع التضاريس\" OR (ATV OR UTV) (بولاريس OR كان آم)",
+        "status": "ok",
+        "items": 0
+      }
+    ],
+    "translation": {
+      "processed": 12,
+      "error": null
+    },
+    "pending": 0,
+    "site_url": "https://miao15602318.github.io/atv-utv-tracker/"
+  }
 }
