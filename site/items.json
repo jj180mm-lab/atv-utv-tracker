@@ -23,11 +23,11 @@
       ],
       "translations": {
         "en": "YALE-Direct Recalls YATORP Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
-        "zh": "YALE-Direct 召回 YATORP 青少年 All-Terrain 车辆(ATV) 由于严重伤害或事故危险死亡的风险;违反 ATV 的义务标准"
+        "zh": "YALE-Direct 召回 YATORP 青少年 全地形车 (ATV) 由于严重伤害或事故危险死亡的风险; 侵犯 强制性标准 为ATV"
       },
       "source_tier": "regulator",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [],
       "categories": [
         "Quality"
@@ -35,16 +35,43 @@
       "region_basis": "market_scoped_source",
       "reason": "accepted",
       "score": 81,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "token_checked"
       },
       "roles": [
+        "Sales",
+        "Product planning",
         "Engineering",
-        "Product planning"
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [
+        "US"
+      ],
+      "market_basis": "market_scoped_source",
+      "role_scores": {
+        "Sales": 65,
+        "Product planning": 85,
+        "Engineering": 95,
+        "Management": 85
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [
+          "US"
+        ],
+        "market_basis": "market_scoped_source"
+      },
+      "event_published": "2026-11-25T14:00:33+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "45a1e9f4db7354e3005cb69f",
@@ -69,11 +96,11 @@
       ],
       "translations": {
         "en": "All Terrain Vehicles - Market Data 2026",
-        "zh": "所有地面车辆 - 市场数据 2026"
+        "zh": "2026年全地形车市场数据"
       },
       "source_tier": "data",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [],
       "categories": [
         "Market"
@@ -81,17 +108,38 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 83,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
-        "zh": "token_checked"
+        "zh": "rule_template"
       },
       "roles": [
-        "Management",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 95,
+        "Product planning": 95,
+        "Engineering": 30,
+        "Management": 95
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-19T08:00:00+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "bfc28f42debc3304cc5a2272",
@@ -115,11 +163,12 @@
         "site"
       ],
       "translations": {
-        "en": "Z-26-03 RZR Safety Recall | Polaris Off-Road"
+        "en": "Z-26-03 RZR Safety Recall | Polaris Off-Road",
+        "zh": "Polaris RZR 安全召回（Z-26-03）"
       },
       "source_tier": "official",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [
         "Polaris"
       ],
@@ -129,13 +178,15 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 83,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
-        "zh": "fallback_original"
+        "zh": "rule_template"
       },
       "roles": [
+        "Sales",
+        "Product planning",
         "Engineering",
-        "Product planning"
+        "Management"
       ],
       "facts": [],
       "related_sources": [
@@ -146,7 +197,28 @@
           "published": "2026-11-19T08:00:00+00:00",
           "facts": []
         }
-      ]
+      ],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 65,
+        "Product planning": 85,
+        "Engineering": 95,
+        "Management": 85
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-19T08:00:00+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "5544da754c57c51e0bacac9a",
@@ -171,11 +243,11 @@
       ],
       "translations": {
         "en": "Arctic Cat Launches 2027 ATV & SXS Lineup Featuring New Models and Notable Upgrades",
-        "zh": "Arctic Cat 推出 2027 ATV 和 SxS Lineup 有新型和显著的升级"
+        "zh": "Arctic Cat 发布2027款 ATV / SSV 产品阵容，新增车型及重要升级"
       },
       "source_tier": "official",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [
         "Arctic Cat"
       ],
@@ -185,17 +257,39 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 81,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
-        "zh": "token_checked"
+        "zh": "rule_template"
       },
       "roles": [
-        "Engineering",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Engineering",
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 85,
+        "Product planning": 95,
+        "Engineering": 90,
+        "Management": 85
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-12T17:21:08+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "6ab74fe66b39407c01b85ce9",
@@ -220,11 +314,11 @@
       ],
       "translations": {
         "en": "YAMAHA ATV SALES SHINE AS THE COMPANY REFOCUSES ON QUADS",
-        "zh": "雅马哈 ATV 出售 如 公司 重定向于 Quads"
+        "zh": "雅马哈重新聚焦 ATV 业务，ATV 销售表现亮眼"
       },
       "source_tier": "specialist",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [
         "Yamaha"
       ],
@@ -234,17 +328,38 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 81,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
-        "zh": "token_checked"
+        "zh": "rule_template"
       },
       "roles": [
-        "Management",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 95,
+        "Product planning": 95,
+        "Engineering": 30,
+        "Management": 95
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-11T08:00:00+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "dbceac70baa9dc8fbcdb24ec",
@@ -269,11 +384,11 @@
       ],
       "translations": {
         "en": "KTM X-BOW ARROW SXS UNLEASHES UP TO 330 HP OF AUDI TURBO POWER",
-        "zh": "KTM X-BOW ARROW SxS 升至 AUDI TURBO POWER 330 HP"
+        "zh": "KTM X-BOW Arrow SxS 330 HP AUDI TURBO 電源"
       },
       "source_tier": "specialist",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [],
       "categories": [
         "Technical"
@@ -281,13 +396,15 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 85,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "token_checked"
       },
       "roles": [
+        "Sales",
+        "Product planning",
         "Engineering",
-        "Product planning"
+        "Management"
       ],
       "facts": [
         "330 HP"
@@ -302,7 +419,36 @@
             "330 HORSEPOWER"
           ]
         }
-      ]
+      ],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 60,
+        "Product planning": 95,
+        "Engineering": 95,
+        "Management": 70
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [
+          {
+            "kind": "power",
+            "value": "330 HP",
+            "evidence": "UNLEASHES UP TO [330 HP] OF AUDI TURBO",
+            "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjbmpxNU9DOGpIanA0QUNYaEF4MXZYSmM3aEtfX2xfeUQ5QzNBQjlNY1JRVDROODFXLXNwS3pBeU9mUXNXLWFrQ3ZaYXVNalZqOVZ5eXdpX0ZBaGFHU0ZKa0JVY3FsTkxIYlJfeXJESU9rOFkzR0E?oc=5",
+            "origin": "title"
+          }
+        ],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-10T08:00:00+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "20867b7f531562f12ed410b1",
@@ -323,29 +469,30 @@
         "Unknown"
       ],
       "query_kinds": [
-        "direct_rss"
+        "direct_rss",
+        "site"
       ],
       "translations": {
         "de": "ATV und Quad Zulassungen Oktober 2026",
         "zh": "2026年10月ATV及Quad注册量",
         "en": "ATV and quad registrations, 2026-10"
       },
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "rule_template",
         "en": "rule_template"
       },
       "source_tier": "data",
       "source_search_edition": "DE",
-      "source_country": null,
+      "source_country": "DE",
       "companies": [],
       "categories": [
         "Market"
       ],
       "roles": [
-        "Management",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Management"
       ],
       "region_basis": "market_scoped_source",
       "facts": [],
@@ -359,7 +506,32 @@
           "published": "2026-11-09T08:00:00+00:00",
           "facts": []
         }
-      ]
+      ],
+      "market_countries": [
+        "DE"
+      ],
+      "market_basis": "market_scoped_source",
+      "role_scores": {
+        "Sales": 95,
+        "Product planning": 95,
+        "Engineering": 30,
+        "Management": 95
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "body_extracted",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": "https://quadwelt.de/article/scene/2026/atv-und-quad-zulassungen-oktober-2026/",
+        "article_published": "2026-11-09T19:06:00+00:00",
+        "facts": [],
+        "reason": "",
+        "market_countries": [
+          "DE"
+        ],
+        "market_basis": "market_scoped_source"
+      },
+      "event_published": "2026-11-09T19:06:00+00:00",
+      "date_basis": "publisher"
     },
     {
       "id": "06a105ec6e3d869fb377d1bd",
@@ -380,19 +552,20 @@
         "Unknown"
       ],
       "query_kinds": [
-        "direct_rss"
+        "direct_rss",
+        "site"
       ],
       "translations": {
         "en": "Massimo reveals Warrior 1500XD and Sentinel 1500 HVAC Crew at SEMA",
-        "zh": "Massimo 顯示戰士 1500XD 和 Sentinel 1500 HVAC（冷暖空调） Crew（多座版） 在 SEMA 上"
+        "zh": "Massimo 在 SEMA 展会上发布 Warrior 1500XD 和 Sentinel 1500 HVAC Crew"
       },
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
-        "zh": "token_checked"
+        "zh": "rule_template"
       },
       "source_tier": "trade",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [
         "Massimo"
       ],
@@ -401,9 +574,10 @@
         "Product"
       ],
       "roles": [
-        "Engineering",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Engineering",
+        "Management"
       ],
       "region_basis": "unknown",
       "facts": [],
@@ -417,7 +591,43 @@
           "published": "2026-11-05T08:00:00+00:00",
           "facts": []
         }
-      ]
+      ],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 85,
+        "Product planning": 95,
+        "Engineering": 95,
+        "Management": 85
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "body_extracted",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": "https://powersportsbusiness.com/news/utv/2026/11/05/massimo-reveals-warrior-1500xd-and-sentinel-1500-hvac-crew-at-sema/",
+        "article_published": "2026-11-05T16:44:35+00:00",
+        "facts": [
+          {
+            "kind": "displacement",
+            "value": "1,499cc",
+            "evidence": "introducing a new [1,499cc] UTV platform aimed",
+            "source_url": "https://powersportsbusiness.com/news/utv/2026/11/05/massimo-reveals-warrior-1500xd-and-sentinel-1500-hvac-crew-at-sema/",
+            "origin": "body"
+          },
+          {
+            "kind": "configuration",
+            "value": "HVAC",
+            "evidence": "and Sentinel 1500 [HVAC] Crew at the",
+            "source_url": "https://powersportsbusiness.com/news/utv/2026/11/05/massimo-reveals-warrior-1500xd-and-sentinel-1500-hvac-crew-at-sema/",
+            "origin": "body"
+          }
+        ],
+        "reason": "",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-05T16:44:35+00:00",
+      "date_basis": "publisher"
     },
     {
       "id": "617a5f4755cf56dcaa270aee",
@@ -446,7 +656,7 @@
       },
       "source_tier": "specialist",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [
         "Honda"
       ],
@@ -458,17 +668,47 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 85,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "rule_template"
       },
       "roles": [
-        "Engineering",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Engineering",
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 95,
+        "Product planning": 95,
+        "Engineering": 95,
+        "Management": 85
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [
+          {
+            "kind": "configuration",
+            "value": "HVAC",
+            "evidence": "AND RELEASE OF [HVAC] PIONEER 1000",
+            "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcTNrenA4elRaeW5rY1lNcE9PZE9PNUF2UE1EWGhuRWpjdUNlQ181Zmpuel9CUDg1cEQ0V3ZCMWVGcDJmYWVLbkFZeUVqMkltNlppeFo3Wm11ZS1QelVvT3hpQnhEbHpueWplUk5oNkJtbHAwbDRXRTAyNDlycTVsOVVPOW90Q00?oc=5",
+            "origin": "title"
+          }
+        ],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-05T08:00:00+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "548edd6d69f955f9bfab733a",
@@ -493,11 +733,11 @@
       ],
       "translations": {
         "en": "U.S. Titan Recalls X-Pro Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
-        "zh": "美国 泰坦 召回 X-Pro 青少年 All-Terrain 车辆(ATV) 由于严重伤害或事故危险死亡的风险;违反 ATV 强制性标准"
+        "zh": "美国 泰坦 召回 X-Pro 青少年 全地形车 (ATV) 由于严重伤害或事故危险死亡的风险; 侵犯 强制性标准 对于ATV"
       },
       "source_tier": "regulator",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [],
       "categories": [
         "Quality"
@@ -505,16 +745,43 @@
       "region_basis": "market_scoped_source",
       "reason": "accepted",
       "score": 81,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "token_checked"
       },
       "roles": [
+        "Sales",
+        "Product planning",
         "Engineering",
-        "Product planning"
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [
+        "US"
+      ],
+      "market_basis": "market_scoped_source",
+      "role_scores": {
+        "Sales": 65,
+        "Product planning": 85,
+        "Engineering": 95,
+        "Management": 85
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [
+          "US"
+        ],
+        "market_basis": "market_scoped_source"
+      },
+      "event_published": "2026-11-05T08:00:00+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "a29b6477c19996b81cc522c0",
@@ -539,11 +806,11 @@
       ],
       "translations": {
         "en": "CFMOTO CFORCE C7 PRO REVEALED WITH NEW TWIN-CYLINDER ENGINE",
-        "zh": "CFMOTO CFORCE C7 PRO 与新 双缸发动机 一起验证"
+        "zh": "CFMOTO CFORCE C7 PRO 搭载全新双缸发动机亮相"
       },
       "source_tier": "specialist",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [
         "CFMOTO"
       ],
@@ -554,17 +821,47 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 81,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
-        "zh": "token_checked"
+        "zh": "rule_template"
       },
       "roles": [
-        "Engineering",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Engineering",
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 85,
+        "Product planning": 95,
+        "Engineering": 95,
+        "Management": 85
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [
+          {
+            "kind": "configuration",
+            "value": "TWIN-CYLINDER",
+            "evidence": "REVEALED WITH NEW [TWIN-CYLINDER] ENGINE",
+            "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04SFFHVWxidFgyQ1J1ZUtrWUZYVWhNcTNoODQ5OVNWN3k4T0Y4MU9Kc1RUd1BQOUVBWVBWZlJDTEhyd0JTNlhxTVltTG5uSENtb0dPNW5SN0c2QldoRExRajJoQUp6MVdGZ2JOc0g0TjJvT3c?oc=5",
+            "origin": "title"
+          }
+        ],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-05T08:00:00+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "b68f9e332b3cb7d40b11cd69",
@@ -593,7 +890,7 @@
       },
       "source_tier": "specialist",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [
         "Polaris"
       ],
@@ -603,13 +900,15 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 85,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "token_checked"
       },
       "roles": [
+        "Sales",
+        "Product planning",
         "Engineering",
-        "Product planning"
+        "Management"
       ],
       "facts": [
         "400 HP"
@@ -652,7 +951,36 @@
           "published": "2026-10-30T07:00:00+00:00",
           "facts": []
         }
-      ]
+      ],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 60,
+        "Product planning": 95,
+        "Engineering": 95,
+        "Management": 70
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [
+          {
+            "kind": "power",
+            "value": "400 HP",
+            "evidence": "FACTORY BOOST PACKS [400 HP] !",
+            "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MX2JOWWozVHdNTHFlS1N6U0dHcXJhb2xjR21JUUlJc1plUXlFTjNGdHJ2c3lTSGQzeWlaSXI2cDB4TkJaQzlGUVBKNmVFQlV4ZFJFdWxZZXNuMG1tNW02ZmNBTlRBUjFneVRKY2NIR3JmaXd6OEFTZXlYWQ?oc=5",
+            "origin": "title"
+          }
+        ],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-10-30T07:00:00+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "946cc83731e3dc752ce7f699",
@@ -663,7 +991,7 @@
       "published": "2026-10-28T14:44:17+00:00",
       "first_seen": "2026-11-28T08:57:46+00:00",
       "regions": [
-        "Unknown"
+        "North America"
       ],
       "editions": [
         "US"
@@ -677,11 +1005,11 @@
       ],
       "translations": {
         "en": "KYMCO launches year-end flooring extensions, ATV retail incentives",
-        "zh": "Kymco 推出 year-end 延长经销商库存融资期限, ATV 零售激励政策"
+        "zh": "KYMCO 推出年末经销商库存融资延期及 ATV 零售激励政策"
       },
       "source_tier": "trade",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [
         "Kymco"
       ],
@@ -689,20 +1017,53 @@
         "Distribution",
         "Pricing"
       ],
-      "region_basis": "unknown",
+      "region_basis": "body_market_context",
       "reason": "accepted",
       "score": 83,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
-        "zh": "token_checked"
+        "zh": "rule_template"
       },
       "roles": [
-        "Management",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [
+        "US"
+      ],
+      "market_basis": "body_market_context",
+      "role_scores": {
+        "Sales": 95,
+        "Product planning": 90,
+        "Engineering": 20,
+        "Management": 85
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "body_extracted",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": "https://powersportsbusiness.com/news/kymco/2026/10/28/kymco-launches-year-end-flooring-extensions-atv-retail-incentives/",
+        "article_published": "2026-10-28T14:44:17+00:00",
+        "facts": [
+          {
+            "kind": "volume",
+            "value": "2026 ATVs",
+            "evidence": "financing on select [2026 ATVs] , through its",
+            "source_url": "https://powersportsbusiness.com/news/kymco/2026/10/28/kymco-launches-year-end-flooring-extensions-atv-retail-incentives/",
+            "origin": "body"
+          }
+        ],
+        "reason": "",
+        "market_countries": [
+          "US"
+        ],
+        "market_basis": "body_market_context"
+      },
+      "event_published": "2026-10-28T14:44:17+00:00",
+      "date_basis": "publisher"
     },
     {
       "id": "7ba8bebaac80b9a8c696ee6d",
@@ -731,7 +1092,7 @@
       },
       "source_tier": "data",
       "source_search_edition": "DE",
-      "source_country": null,
+      "source_country": "DE",
       "companies": [
         "Yamaha",
         "John Deere"
@@ -742,17 +1103,33 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 86,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "fallback_original",
         "en": "token_checked"
       },
       "roles": [
-        "Management",
-        "Sales"
+        "Sales",
+        "Product planning",
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 70,
+        "Product planning": 75,
+        "Engineering": 30,
+        "Management": 95
+      },
+      "enrichment": {
+        "status": "not_attempted",
+        "facts": [],
+        "reason": "outside recent window or run budget"
+      },
+      "event_published": "2026-10-12T15:15:03+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "0789798553597f6b3a37fd99",
@@ -782,7 +1159,7 @@
       },
       "source_tier": "data",
       "source_search_edition": "DE",
-      "source_country": null,
+      "source_country": "DE",
       "companies": [],
       "categories": [
         "Market"
@@ -790,66 +1167,35 @@
       "region_basis": "market_scoped_source",
       "reason": "accepted",
       "score": 83,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "rule_template",
         "en": "rule_template"
       },
       "roles": [
-        "Management",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
-    },
-    {
-      "id": "82c809ae2c824f7bdc176626",
-      "title": "Polaris Industries INC. Completes Acquisition of Boat Holdings, LLC",
-      "lang": "en",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEhMSm5hNkZpbk5NeVJHYnBSRzVFYm9GVGNpRGhKbnRCc2dzcEFCX2VjWVk2SDNsNEY1dGxlaUUyZEE0NGl5cGJldW51a21lQ2NlWUtyT3h0aXB0XzZzdmJEOFZ6QTdoaEdPbUFXRVZaWFlOZGJMU0RBVWxRN0VHcFl6djd1V3RSdDZVQnNrU0gxaDZaZjQxNnNqN2RPWlk?oc=5",
-      "source": "Polaris",
-      "published": "2022-12-07T05:26:47+00:00",
-      "first_seen": "2026-11-28T08:57:44+00:00",
-      "regions": [
-        "Unknown"
+      "related_sources": [],
+      "market_countries": [
+        "DE"
       ],
-      "editions": [
-        "US"
-      ],
-      "source_domain": "www.polaris.com",
-      "query_regions": [
-        "Unknown"
-      ],
-      "query_kinds": [
-        "site"
-      ],
-      "translations": {
-        "en": "Polaris Industries INC. Completes Acquisition of Boat Holdings, LLC",
-        "zh": "Polaris Industries INC. 完成船舶持有公司, LLC 的收购"
+      "market_basis": "market_scoped_source",
+      "role_scores": {
+        "Sales": 95,
+        "Product planning": 95,
+        "Engineering": 30,
+        "Management": 95
       },
-      "source_tier": "official",
-      "source_search_edition": "US",
-      "source_country": null,
-      "companies": [
-        "Polaris"
-      ],
-      "categories": [
-        "Company"
-      ],
-      "region_basis": "unknown",
-      "reason": "accepted",
-      "score": 83,
-      "translation_rev": 3,
-      "translation_status": {
-        "zh": "token_checked"
+      "enrichment": {
+        "status": "not_attempted",
+        "facts": [],
+        "reason": "outside recent window or run budget"
       },
-      "roles": [
-        "Management",
-        "Sales"
-      ],
-      "facts": [],
-      "related_sources": []
+      "event_published": "2026-10-09T10:59:14+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "7064ebdb2d3f77ce09c3bb80",
@@ -885,19 +1231,41 @@
       "region_basis": "title",
       "reason": "accepted",
       "score": 73,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "fallback_original",
         "en": "token_checked"
       },
       "roles": [
+        "Sales",
         "Product planning",
-        "Sales"
+        "Management"
       ],
       "facts": [
         "100 tys. zł"
       ],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 95,
+        "Product planning": 90,
+        "Engineering": 30,
+        "Management": 80
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-27T09:06:19+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "b99723216425168009dfc589",
@@ -926,7 +1294,7 @@
       },
       "source_tier": "specialist",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [
         "Yamaha"
       ],
@@ -936,16 +1304,39 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 77,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "token_checked"
       },
       "roles": [
+        "Sales",
+        "Product planning",
         "Engineering",
-        "Product planning"
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 60,
+        "Product planning": 95,
+        "Engineering": 95,
+        "Management": 70
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-17T15:20:46+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "fdebb337d424d7d68368a1e6",
@@ -970,11 +1361,11 @@
       ],
       "translations": {
         "en": "KTM subsidiary launches first-ever high-performance sport side-by-side",
-        "zh": "KTM 子公司推出 first-ever high-performance 体育 side-by-side"
+        "zh": "KTM 子公司推出 first-ever high-performance 运动型SSV"
       },
       "source_tier": "trade",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [],
       "categories": [
         "Product"
@@ -982,17 +1373,39 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 76,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "token_checked"
       },
       "roles": [
-        "Engineering",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Engineering",
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 85,
+        "Product planning": 95,
+        "Engineering": 90,
+        "Management": 85
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-17T08:00:00+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "95064326e5ea06e2cbf2f454",
@@ -1017,11 +1430,11 @@
       ],
       "translations": {
         "en": "Polaris Reveals Diesel Ranger Nordic Pro in 2027 UTV Lineup",
-        "zh": "Polaris Ranger Nordic Pro 在 2027 UTV Lineup 中亮相"
+        "zh": "Polaris 发布2027款柴油 Ranger Nordic Pro UTV"
       },
       "source_tier": "specialist",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [
         "Polaris"
       ],
@@ -1031,17 +1444,47 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 77,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
-        "zh": "token_checked"
+        "zh": "rule_template"
       },
       "roles": [
-        "Engineering",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Engineering",
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 85,
+        "Product planning": 95,
+        "Engineering": 90,
+        "Management": 85
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [
+          {
+            "kind": "configuration",
+            "value": "Diesel",
+            "evidence": "Polaris Reveals [Diesel] Ranger Nordic Pro",
+            "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTM5OXhNcUh6d191RkJJR09hNFVHdnVLN3AwdHE1RER4eGtuOFZ5NzlXekhlcnRocldfdGhaaFpnTC1lamViQXk4NjVSbWE3a2VrdFhQajJPRkgtTjBGWjVDbDl4WU9TS1NJaE13LUdLV3lVcXFzRng4R0NZU2pwNVZuMGlwVjhzeWxHbXVMcHZjRVpGbXpr?oc=5",
+            "origin": "title"
+          }
+        ],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-16T08:00:00+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "db58d0842a23067a97c819fe",
@@ -1066,11 +1509,11 @@
       ],
       "translations": {
         "en": "Segway Makes Baja 1000 Debut With Two Super Villain UTVs",
-        "zh": "Segway 使 Baja 1000 與兩個超級豪華 UTV 開幕"
+        "zh": "Segway 讓 Baja 1000 與兩個 Super Villain UTV 開始"
       },
       "source_tier": "specialist",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [
         "Segway"
       ],
@@ -1080,17 +1523,39 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 77,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "token_checked"
       },
       "roles": [
-        "Engineering",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Engineering",
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 85,
+        "Product planning": 95,
+        "Engineering": 90,
+        "Management": 85
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "title_only",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": null,
+        "article_published": null,
+        "facts": [],
+        "reason": "robots restricted or unavailable",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-06T08:00:00+00:00",
+      "date_basis": "feed"
     },
     {
       "id": "756a7a695b4251e97b0f45e7",
@@ -1118,7 +1583,7 @@
       },
       "source_tier": "trade",
       "source_search_edition": "US",
-      "source_country": null,
+      "source_country": "US",
       "companies": [
         "Massimo"
       ],
@@ -1129,75 +1594,76 @@
       "region_basis": "unknown",
       "reason": "accepted",
       "score": 79,
-      "translation_rev": 3,
+      "translation_rev": 4,
       "translation_status": {
         "zh": "fallback_original"
       },
       "roles": [
-        "Management",
-        "Sales"
-      ],
-      "facts": [],
-      "related_sources": []
-    },
-    {
-      "id": "2f8c364f2a1b2a200496a0fc",
-      "title": "Polaris RZR Factory Racing And Loeb Fraymédia Motorsport Announce Five-driver Lineup For 2026 Dakar Rally",
-      "lang": "en",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZi1pOWFaOHhaU3VTR1VsNHNuUVpKSnlSSDFJcGcwWXlwMkJKWnBGSkUxYmtYMldlbGZTVFJlZVNuaDhwTzM1ZkdEMHVvOURPVjlwcXZGOGZBLWRFcDJ0NFFZQWY4TzdJY1pfcEh3RlU4RFV5YU5GSmVtUDdJZGFTVnJuSXF6MHRHRWpfWkRYZkJ5ODdLaXdoWnNtdDVjQ0JTaEU2NjFVTEZEa2dPbDExbVkzRDNuSU1uQTdnS2Nn?oc=5",
-      "source": "Polaris",
-      "published": "2025-11-25T16:58:42+00:00",
-      "first_seen": "2026-11-28T08:57:44+00:00",
-      "regions": [
-        "Unknown"
-      ],
-      "editions": [
-        "US"
-      ],
-      "source_domain": "www.polaris.com",
-      "query_regions": [
-        "Unknown"
-      ],
-      "query_kinds": [
-        "site"
-      ],
-      "translations": {
-        "en": "Polaris RZR Factory Racing And Loeb Fraymédia Motorsport Announce Five-driver Lineup For 2026 Dakar Rally",
-        "zh": "Polaris RZR 工厂赛车和路易 Fraymédia 摩托车运动 宣布 Five-driver 线路 为 2026 达卡尔赛"
-      },
-      "source_tier": "official",
-      "source_search_edition": "US",
-      "source_country": null,
-      "companies": [
-        "Polaris"
-      ],
-      "categories": [
-        "Product",
-        "Marketing"
-      ],
-      "region_basis": "unknown",
-      "reason": "accepted",
-      "score": 73,
-      "translation_rev": 3,
-      "translation_status": {
-        "zh": "token_checked"
-      },
-      "roles": [
-        "Engineering",
+        "Sales",
         "Product planning",
-        "Sales"
+        "Management"
       ],
       "facts": [],
-      "related_sources": []
+      "related_sources": [],
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 95,
+        "Product planning": 70,
+        "Engineering": 35,
+        "Management": 85
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "body_extracted",
+        "checked": "2026-11-28T10:31:58+00:00",
+        "article_url": "https://powersportsbusiness.com/news/utv/2026/10/29/massimo-gets-strong-dealer-response-after-1500-utvs-debut-at-equip-expo/",
+        "article_published": "2026-10-29T15:54:03+00:00",
+        "facts": [
+          {
+            "kind": "displacement",
+            "value": "1,499cc",
+            "evidence": "is Massimo’s new [1,499cc] inline four-cylinder engine",
+            "source_url": "https://powersportsbusiness.com/news/utv/2026/10/29/massimo-gets-strong-dealer-response-after-1500-utvs-debut-at-equip-expo/",
+            "origin": "body"
+          },
+          {
+            "kind": "displacement",
+            "value": "1500cc",
+            "evidence": "expansion into the [1500cc] UTV category is",
+            "source_url": "https://powersportsbusiness.com/news/utv/2026/10/29/massimo-gets-strong-dealer-response-after-1500-utvs-debut-at-equip-expo/",
+            "origin": "body"
+          },
+          {
+            "kind": "configuration",
+            "value": "HVAC",
+            "evidence": "and Sentinel 1500 [HVAC] Crew UTVs at",
+            "source_url": "https://powersportsbusiness.com/news/utv/2026/10/29/massimo-gets-strong-dealer-response-after-1500-utvs-debut-at-equip-expo/",
+            "origin": "body"
+          }
+        ],
+        "reason": "",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-10-29T15:54:03+00:00",
+      "date_basis": "publisher"
     }
   ],
   "report": {
-    "updated": "2026-11-28T09:58:12+00:00",
-    "new": 2,
-    "total": 23,
-    "raw_total": 631,
-    "excluded": 608,
-    "version": "0.3",
+    "updated": "2026-11-28T10:32:51+00:00",
+    "new": 0,
+    "total": 21,
+    "raw_total": 661,
+    "excluded": 640,
+    "version": "0.4",
+    "enrichment": {
+      "attempted": 19,
+      "body_extracted": 4,
+      "title_only": 15,
+      "publisher_feeds_matched": 1,
+      "publisher_feeds_attempted": 8
+    },
     "feeds": [
       {
         "region": "Global",
@@ -1316,8 +1782,8 @@
         "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (\"new model\" OR lineup OR MSRP OR dealer OR recall OR tariff)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Middle East",
@@ -1436,8 +1902,8 @@
         "query": "(ATV OR UTV OR quady OR czterokołowce) (model OR cena OR dealer)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Europe",
@@ -1446,8 +1912,8 @@
         "query": "(fyrhjuling OR terränghjuling OR ATV OR UTV) (registreringar OR försäljning)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Europe",
@@ -1526,8 +1992,8 @@
         "query": "(квадроцикл OR квадроциклы OR мотовездеход OR UTV) (продажи OR рынок OR регистрации)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Russia & CIS",
@@ -1627,7 +2093,7 @@
         "kind": "site",
         "domain": "powersportsbusiness.com",
         "status": "ok",
-        "items": 89
+        "items": 53
       },
       {
         "region": "Unknown",
@@ -1707,7 +2173,7 @@
         "kind": "site",
         "domain": "cfmotousa.com",
         "status": "ok",
-        "items": 34
+        "items": 20
       },
       {
         "region": "Unknown",
@@ -1747,7 +2213,7 @@
         "kind": "site",
         "domain": "yamahamotorsports.com",
         "status": "ok",
-        "items": 49
+        "items": 61
       },
       {
         "region": "Unknown",
@@ -1757,7 +2223,7 @@
         "kind": "site",
         "domain": "kawasaki.com",
         "status": "ok",
-        "items": 30
+        "items": 31
       },
       {
         "region": "Unknown",
@@ -1777,7 +2243,7 @@
         "kind": "site",
         "domain": "arcticcat.com",
         "status": "ok",
-        "items": 16
+        "items": 31
       },
       {
         "region": "Unknown",
@@ -1897,7 +2363,7 @@
         "kind": "site",
         "domain": "quadwelt.de",
         "status": "ok",
-        "items": 1
+        "items": 2
       },
       {
         "region": "Unknown",
@@ -2161,13 +2627,13 @@
       }
     ],
     "translation": {
-      "processed": 20,
-      "validated": 18,
-      "fallback": 4,
+      "processed": 10,
+      "validated": 9,
+      "fallback": 3,
       "error": null
     },
     "pending": 0,
-    "fallback": 4,
+    "fallback": 3,
     "site_url": "https://miao15602318.github.io/atv-utv-tracker/"
   }
 }
