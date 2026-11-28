@@ -3,6 +3,22 @@ from intelligence import enrich, extract_facts, role_scores, market_fields, pars
 ROOT=pathlib.Path(__file__).resolve().parent
 UTC=dt.timezone.utc
 CONFIG=json.loads((ROOT/'config.json').read_text(encoding='utf-8'))
+EXPANSION=json.loads((ROOT/'sources_v05.json').read_text(encoding='utf-8'))
+# Existing custom configuration takes precedence. The expansion is an additive registry.
+_source_keys={(x['domain'],x['country'],x['lang']) for x in CONFIG['sources']}
+CONFIG['sources'] += [x for x in EXPANSION['sources'] if (x['domain'],x['country'],x['lang']) not in _source_keys]
+def scheduled_feeds(bootstrap=False,at=None):
+    at=at or dt.datetime.now(UTC)
+    core=CONFIG['feeds']+[x for x in EXPANSION['feeds'] if x['kind']=='discovery']
+    extra=[x for x in EXPANSION['feeds'] if x['kind']=='site']
+    # Keep a stable daily quarter per domain-edition. All markets have discovery each run.
+    if not bootstrap:extra=[x for x in extra if int(hashlib.sha256((x['domain']+'|'+x['country']+'|'+x['lang']).encode()).hexdigest(),16)%4==at.hour//6]
+    seen=set();out=[]
+    for x in core+extra:
+        key=(x['country'],x['lang'],x.get('url') or x['query'])
+        if key not in seen:
+            seen.add(key);out.append(dict(x,lookback_days=90 if bootstrap else CONFIG['lookback_days']))
+    return out
 def now(): return dt.datetime.now(UTC).isoformat(timespec='seconds')
 def dump(path, obj):
     temp=path.with_suffix(path.suffix+'.tmp'); temp.write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf-8'); temp.replace(path)
@@ -12,13 +28,14 @@ def match(text, word):
 def feed_url(feed):
     if feed.get('url'): return feed['url']
     lang,country=feed['lang'],feed['country']; locale='zh-Hans' if lang=='zh' else lang
-    return 'https://news.google.com/rss/search?'+urllib.parse.urlencode({'q':f"({feed['query']}) when:{CONFIG['lookback_days']}d",'hl':f'{lang}-{country}','gl':country,'ceid':f'{country}:{locale}'})
+    return 'https://news.google.com/rss/search?'+urllib.parse.urlencode({'q':f"({feed['query']}) when:{feed.get('lookback_days',CONFIG['lookback_days'])}d",'hl':f'{lang}-{country}','gl':country,'ceid':f'{country}:{locale}'})
 def parse_feed(raw,feed):
     result=[]
     for x in ET.fromstring(raw).findall('./channel/item'):
         title=(x.findtext('title') or '').strip(); source=x.findtext('source') or feed.get('domain',''); srcnode=x.find('source'); source_url=srcnode.get('url','') if srcnode is not None else ''; source_domain=urllib.parse.urlsplit(source_url).hostname or (feed.get('domain','') if feed.get('kind')=='direct_rss' else ''); url=(x.findtext('link') or '').strip()
         if source and title.endswith(' - '+source): title=title[:-len(source)-3]
-        if not title or urllib.parse.urlsplit(url).scheme not in ('https','http'): continue
+        if not title or urllib.parse.urlsplit(url).scheme not in ('https','http') or not urllib.parse.urlsplit(url).hostname: continue
+        source=source or source_domain or urllib.parse.urlsplit(url).hostname
         try: published=parse_date(x.findtext('pubDate'))
         except (ValueError,TypeError,AttributeError): published=None
         result.append({'id':hashlib.sha256((norm(title)+'|'+(source_domain or source).casefold()).encode()).hexdigest()[:24],'title':title,'lang':feed['lang'],'url':url,'source':source,'published':published,'first_seen':now(),'regions':[],'editions':[feed['country']], 'source_domain':source_domain, 'query_regions':[feed['region']], 'query_kinds':[feed.get('kind','discovery')],'translations':{feed['lang']:title}})
@@ -26,7 +43,7 @@ def parse_feed(raw,feed):
 def fetch(feed):
     try:
         req=urllib.request.Request(feed_url(feed),headers={'User-Agent':'Mozilla/5.0 (compatible; ATVUTVTracker/0.1)'})
-        with urllib.request.urlopen(req,timeout=35) as response: data=parse_feed(response.read(4_000_000),feed)
+        with urllib.request.urlopen(req,timeout=18) as response: data=parse_feed(response.read(4_000_000),feed)
         return data,{'region':feed['region'],'country':feed['country'],'lang':feed['lang'],'query':feed['query'],'kind':feed.get('kind','discovery'),'domain':feed.get('domain',''),'status':'ok','items':len(data)}
     except Exception as e: return [],{'region':feed['region'],'country':feed['country'],'lang':feed['lang'],'query':feed['query'],'kind':feed.get('kind','discovery'),'domain':feed.get('domain',''),'status':'error','error':str(e)[:300]}
 def merge(old,fresh):
@@ -114,6 +131,12 @@ def translate(items):
         from transformers import M2M100ForConditionalGeneration,M2M100Tokenizer
         torch.set_num_threads(min(4,torch.get_num_threads())); model_id='facebook/m2m100_418M'; tok=M2M100Tokenizer.from_pretrained(model_id); model=M2M100ForConditionalGeneration.from_pretrained(model_id).eval()
         for src in sorted({i['lang'] for i in pending}):
+            if src not in tok.lang_code_to_id:
+                for i in pending:
+                    if i['lang']==src:
+                        for dest in ('zh','en'):
+                            if dest not in i['translations']:i['translation_status'][dest]='fallback_original';fallback+=1
+                continue
             tok.src_lang=src
             for dest in ('zh','en'):
                 group=[i for i in pending if i['lang']==src and dest not in i['translations'] and i['translation_status'].get(dest)!='fallback_original']
@@ -161,17 +184,29 @@ CORP_REAL=r'\b(?:financial results|quarterly results|earnings|annual report|reve
 SOURCE_REGIONS={'cpsc.gov':'North America','quadwelt.de':'Europe','kba.de':'Europe','pzpm.org.pl':'Europe','ivm-ev.de':'Europe','cfmotousa.com':'North America','atvmag.se':'Europe','recalls-rappels.canada.ca':'North America'}
 SOURCE_ALIASES={'cpsc.gov':'North America','cfmoto usa':'North America','quadwelt':'Europe','quadwelt.de':'Europe'}
 ROLE_MAP={'Market':['Sales','Product planning','Management'],'Pricing':['Sales','Product planning'],'Distribution':['Sales','Management'],'Company':['Management','Sales'],'Product':['Product planning','Engineering','Sales'],'Technical':['Engineering','Product planning'],'Quality':['Engineering','Product planning'],'Policy':['Sales','Engineering'],'Procurement':['Sales'],'Marketing':['Sales']}
+# Local terminology is scoped to the actual headline. Search locale alone is never geographic evidence.
+LOCAL_VEHICLE=r"mönkij|firehjul|čtyřkol|štvorkol|\bkvad\b|γουρούν|τετράτροχ|مركبات الطرق الوعرة|دراجات رباعية|四輪バギー|全地形対応車|quadricicl|quatricicl|quads?"
+LOCAL_MARKET=r"rekisteröin|myynti|registrering|\bsalg\b|registratie|verkoop|registrac|prodej|registráci|predaj|regisztráció|értékesítés|înmatricul|vânzări|πωλήσεις|ταξινομήσεις|satış|tescil|مبيعات|تسجيل|販売|登録|emplacamento|sprzedaż|rejestrac|försäljning|immatricul|продаж|регистрац|Zulassung|Absatz|Verkäufe|ventas|matricul|vendas|vendite|销量|注册量|市场份额|进口量|出口量"
+LOCAL_PRODUCT=r"uusi malli|ny modell|ny model|nieuw model|nový model|nová generace|új modell|model nou|νέο μοντέλο|yeni model|طراز جديد|新型|発売|lançamento|nouveau modèle|lanzamiento|nuevo modelo|nuovo modello|nowy model|nowość|новинк|новая модель|Neuheit|neues Modell|发布|新款"
+LOCAL_CHANNEL=r"jälleenmyyj|återförsäljar|concessionnair|concessionari|concessionári|distribuidor|forhandler|prodejce|predajca|kereskedő|дилер|经销商|代理商|وكيل"
+LOCAL_QUALITY=r"takaisinveto|tilbakekalling|tilbagekaldelse|terugroepactie|svolávací akce|visszahívás|rechemare|ανάκληση|geri çağırma|استدعاء|リコール|återkallelse|Rückruf|rappel|richiamo|召回|отзыв"
+LOCAL_POLICY=r"mandatory standard|safety reform|safety standard|homologation|homologacja|homologación|homologação|типовое одобрение|认证标准|强制标准"
+LOCAL_NOISE=r"mopoauto|voiture sans permis|voiturette|microcar|ATV television|ATV channel|ATV network|Austrian television|all-terrain crane|Citroën Ami|Fiat Topolino|Ligier|Aixam|山地自行车|maastopyör|horská kola|horský bicykel|\b(?:bike crash|quad bike crash)\b|нештатн|ДТП|смертельн|ukrad|nehod|tragick|wywrot|smrteln|onnettomuu|ulykke|ulykk|dodelijk|accident mortel|baleset|θανατηφόρ|حادث وفاة"
 def classify(i):
     i.pop('duplicate_of',None);i.pop('related_sources',None)
     if 'query_regions' not in i: i['query_regions']=list(i.get('regions',[]))
     text=i['title']; source=source_info(i);tier=source.get('tier','general')
-    i['source_tier']=tier;i['source_search_edition']=source.get('country');i['source_country']=source.get('country')
+    i['source_tier']=tier;i['source_search_edition']=source.get('country');i['source_country']=source.get('country') if len({x['country'] for x in CONFIG['sources'] if x['domain']==source.get('domain')})<=1 else None
     i['companies']=list(dict.fromkeys(w for w in CONFIG['companies'] if match(text,w)))
-    model=hits(MODELS,text) or hits(r'\b(?:cforce|uforce|zforce)\w*|\b(?:x-bow arrow|ranger nordic|cfmoto cforce)\b',text);vehicle=hits(VEHICLE,text)
+    model=hits(MODELS,text) or hits(r'\b(?:cforce|uforce|zforce)\w*|\b(?:x-bow arrow|ranger nordic|cfmoto cforce)\b',text);vehicle=hits(VEHICLE,text) or hits(LOCAL_VEHICLE,text)
     corp=hits(CORP_REAL,text) and any(x in i['companies'] for x in ['Polaris','BRP','CFMOTO','Massimo'])
     cats=[k for k,words in CONFIG['categories'].items() if any(match(text,w) for w in words)]
-    if hits(MARKET_REAL,text) and 'Market' not in cats:cats.append('Market')
-    if not hits(MARKET_REAL,text) and 'Market' in cats:cats.remove('Market')
+    if (hits(MARKET_REAL,text) or hits(LOCAL_MARKET,text)) and 'Market' not in cats:cats.append('Market')
+    if not (hits(MARKET_REAL,text) or hits(LOCAL_MARKET,text)) and 'Market' in cats:cats.remove('Market')
+    if vehicle or model:
+        for pat,cat in [(LOCAL_PRODUCT,'Product'),(LOCAL_QUALITY,'Quality'),(LOCAL_POLICY,'Policy')]:
+            if hits(pat,text) and cat not in cats:cats.append(cat)
+        if hits(LOCAL_CHANNEL,text) and hits(EVENT+'|'+LOCAL_PRODUCT+'|'+LOCAL_MARKET,text) and 'Distribution' not in cats:cats.append('Distribution')
     if not hits(CORP_REAL,text) and 'Company' in cats:cats.remove('Company')
     if hits(CORP_REAL,text) and 'Company' not in cats:cats.append('Company')
     if hits(r'\b(?:flooring extensions|retail incentives)\b',text):cats=list(dict.fromkeys(cats+['Distribution','Pricing']));cats=[x for x in cats if x!='Product']
@@ -179,7 +214,7 @@ def classify(i):
     if model and hits(r'\b(?:announc\w*|reveal\w*|unveil\w*|launch\w*|debut\w*|release\w*)\b',text):cats=list(dict.fromkeys(cats+['Product']))
     if hits(r'\b(?:twin-cylinder|dual-cylinder|engine|patent)\b',text) and (model or vehicle):cats=list(dict.fromkeys(cats+['Technical']))
     if hits(r'\bzulassung\w*',text) and 'Policy' in cats and not hits(r'\b(?:regulation|homologation|certification)\b',text):cats.remove('Policy')
-    if hits(RECALL,text):cats=list(dict.fromkeys(cats+['Quality']))
+    if hits(RECALL+'|'+LOCAL_QUALITY,text):cats=list(dict.fromkeys(cats+['Quality']))
     i['categories']=cats or ['Other'];i['roles']=sorted({r for c in cats for r in ROLE_MAP.get(c,[])})
     i['regions']=[k for k,v in GEOS.items() if hits(v,text)] or ['Unknown'];i['region_basis']='title' if i['regions']!=['Unknown'] else 'unknown'
     d=(i.get('source_domain') or source.get('domain') or '').lower(); name=i.get('source','').lower()
@@ -188,8 +223,8 @@ def classify(i):
     i['facts']=[m.group().strip() for m in re.finditer(r'(?:[$€£¥]\s*\d+(?:[,.]\d+)*(?:\s*(?:billion|million|thousand|bn))?|\b\d+(?:[,.]\d+)*\s*(?:cc|cm³|kWh|kW|hp|horsepower|Nm|%|units|tys\.\s*zł)\b)',text,re.I)]
     i['reason']='';i['score']=0
     if hits(r'\b(?:boat holdings|boat manufacturer|pontoon boats?|marine division|boat business|marine acquisition|watercraft)\b',text) and not (vehicle or model):i['reason']='unrelated_business';return False
-    if hits(OUTSIDE,text) or not (vehicle or model or corp):i['reason']='outside_product_scope';return False
-    if hits(NEGATIVE,text) and not (hits(RECALL,text) and (vehicle or model)):i['reason']='incident_or_out_of_scope';return False
+    if (hits(OUTSIDE,text) or hits(r"\b(?:ATV television|ATV channel|ATV network|microcar|Citroën Ami|Fiat Topolino)\b",text) or hits(LOCAL_NOISE,text) and not hits(RECALL+'|'+LOCAL_QUALITY+'|'+LOCAL_POLICY,text)) or not (vehicle or model or corp):i['reason']='outside_product_scope';return False
+    if hits(NEGATIVE,text) and not (hits(RECALL+'|'+LOCAL_QUALITY+'|'+LOCAL_POLICY,text) and (vehicle or model)):i['reason']='incident_or_out_of_scope';return False
     if hits(STATIC,text) and not hits(r'\b(?:launch\w*|unveil\w*|recall\w*|announc\w*|price cut|price increase)\b',text):i['reason']='static_page';return False
     if hits(r'\b(?:five[- ]driver lineup|race driver lineup|announce\w*.*driver lineup|rally driver lineup)\b',text) and not hits(r'\b(?:new platform|engine|horsepower|hp|new model)\b',text):i['reason']='race_team_only';return False
     if hits(RACE_RESULT,text) and not hits(r'\b(?:unveil\w*|launch\w*|new platform|patent|engine|horsepower|hp)\b',text):i['reason']='race_result';return False
@@ -197,7 +232,7 @@ def classify(i):
     if 'Pricing' in useful and hits(r'\b(?:black friday|accessories|aftermarket|youtube)\b',text) and not hits(r'\b(?:MSRP|whole vehicle|vehicle discount|vehicle rebate)\b',text): useful.remove('Pricing')
     if event_key(i) and i['facts'] and not useful:
         cats=list(dict.fromkeys(cats+['Technical']));i['categories']=cats;i['roles']=sorted({r for c in cats for r in ROLE_MAP.get(c,[])});useful={'Technical'}
-    if not useful or not (hits(EVENT,text) or (event_key(i) and i['facts'])):i['reason']='no_professional_event';return False
+    if not useful or not (hits(EVENT+'|'+LOCAL_MARKET+'|'+LOCAL_PRODUCT+'|'+LOCAL_QUALITY+'|'+LOCAL_POLICY,text) or (event_key(i) and i['facts'])):i['reason']='no_professional_event';return False
     if hits(LOW,text) and not (useful & {'Market','Company','Quality','Policy','Procurement','Technical'} or ('Product' in useful and hits(r'\b(?:launch\w*|unveil\w*|lineup|new model)\b',text))):i['reason']='consumer_or_event_noise';return False
     weights={'Market':48,'Company':46,'Product':44,'Technical':44,'Quality':46,'Policy':45,'Pricing':36,'Distribution':42,'Procurement':28}
     score=20+{'official':12,'regulator':15,'data':15,'trade':12,'specialist':8,'general':0}.get(tier,0)+max(weights.get(k,0) for k in useful)+min(8,(len(useful)-1)*4)
@@ -242,21 +277,25 @@ def publish(items,report):
         if i['published']: ET.SubElement(entry,'pubDate').text=email.utils.format_datetime(dt.datetime.fromisoformat(i['published']))
     ET.ElementTree(rss).write(site/'feed.xml',encoding='utf-8',xml_declaration=True)
 def main():
-    p=argparse.ArgumentParser(); p.add_argument('--no-translate',action='store_true'); p.add_argument('--retry-translation',action='store_true'); p.add_argument('--site-url',default=''); args=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument('--no-translate',action='store_true'); p.add_argument('--retry-translation',action='store_true'); p.add_argument('--site-url',default=''); p.add_argument('--backfill',action='store_true'); args=p.parse_args()
     old=json.loads((ROOT/'data/archive.json').read_text(encoding='utf-8')); fresh=[]; logs=[]
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-        for rows,log in pool.map(fetch,CONFIG['feeds']): fresh.extend(rows); logs.append(log); print(log,flush=True)
+    try: previous=json.loads((ROOT/'site/items.json').read_text(encoding='utf-8')).get('report',{})
+    except (OSError,ValueError): previous={}
+    bootstrap=args.backfill or not previous.get('backfill_complete',False)
+    feeds=scheduled_feeds(bootstrap)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+        for rows,log in pool.map(fetch,feeds): fresh.extend(rows); logs.append(log); print(log,flush=True)
     items=merge(old,fresh)
     prepare_translations(items)
     if args.retry_translation:
         for i in items:
             i['translation_status']={k:v for k,v in i['translation_status'].items() if v!='fallback_original'}
-    candidates=event_dedupe([i for i in items if classify(i)])
+    candidates=event_dedupe([i for i in items if i.get('title') and urllib.parse.urlsplit(i.get('url','')).scheme in ('http','https') and urllib.parse.urlsplit(i.get('url','')).hostname and classify(i)])
     accepted=candidates
     detail_status=enrich(accepted)
-    status={'processed':0,'error':'disabled'} if args.no_translate else translate(accepted)
+    status={'processed':0,'error':'disabled'} if args.no_translate else translate(sorted(accepted,key=lambda i:i.get('event_published') or i.get('first_seen',''),reverse=True))
     old_ids={i['id'] for i in old}
-    report={'updated':now(),'new':sum(i['id'] not in old_ids for i in accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'0.4','enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh','en')) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh','en')) for i in accepted),'site_url':args.site_url}
+    report={'updated':now(),'new':sum(i['id'] not in old_ids for i in accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'0.5','backfill':bootstrap,'backfill_complete':(previous.get('backfill_complete',False) or (bootstrap and bool(logs) and sum(l['status']=='ok' for l in logs)/len(logs)>=0.8)), 'coverage':{'configured_markets':len(EXPANSION['markets']),'candidate_targets':len(CONFIG['sources']),'candidate_domains':len({x['domain'] for x in CONFIG['sources']}),'publishers_with_accepted_items':len({i.get('source_domain') or i.get('source') for i in accepted}),'market_countries_with_evidence':sorted({c for i in accepted for c in i.get('market_countries',[])}),'source_countries_with_items':sorted({i['source_country'] for i in accepted if i.get('source_country')})},'enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh','en')) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh','en')) for i in accepted),'site_url':args.site_url}
     dump(ROOT/'data/archive.json',items); publish(accepted,report); print(json.dumps(report,ensure_ascii=False),flush=True)
     if not any(log['status']=='ok' for log in logs): print('WARNING: all feeds failed; previous data retained.',flush=True)
 if __name__=='__main__': main()

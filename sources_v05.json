@@ -1,0 +1,6173 @@
+{
+  "markets": [
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America"
+    },
+    {
+      "country": "DE",
+      "lang": "de",
+      "region": "Europe"
+    },
+    {
+      "country": "AT",
+      "lang": "de",
+      "region": "Europe"
+    },
+    {
+      "country": "CH",
+      "lang": "de",
+      "region": "Europe"
+    },
+    {
+      "country": "FR",
+      "lang": "fr",
+      "region": "Europe"
+    },
+    {
+      "country": "BE",
+      "lang": "fr",
+      "region": "Europe"
+    },
+    {
+      "country": "NL",
+      "lang": "nl",
+      "region": "Europe"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe"
+    },
+    {
+      "country": "IE",
+      "lang": "en",
+      "region": "Europe"
+    },
+    {
+      "country": "PL",
+      "lang": "pl",
+      "region": "Europe"
+    },
+    {
+      "country": "CZ",
+      "lang": "cs",
+      "region": "Europe"
+    },
+    {
+      "country": "SK",
+      "lang": "sk",
+      "region": "Europe"
+    },
+    {
+      "country": "HU",
+      "lang": "hu",
+      "region": "Europe"
+    },
+    {
+      "country": "RO",
+      "lang": "ro",
+      "region": "Europe"
+    },
+    {
+      "country": "SE",
+      "lang": "sv",
+      "region": "Europe"
+    },
+    {
+      "country": "FI",
+      "lang": "fi",
+      "region": "Europe"
+    },
+    {
+      "country": "NO",
+      "lang": "no",
+      "region": "Europe"
+    },
+    {
+      "country": "DK",
+      "lang": "da",
+      "region": "Europe"
+    },
+    {
+      "country": "ES",
+      "lang": "es",
+      "region": "Europe"
+    },
+    {
+      "country": "PT",
+      "lang": "pt",
+      "region": "Europe"
+    },
+    {
+      "country": "IT",
+      "lang": "it",
+      "region": "Europe"
+    },
+    {
+      "country": "GR",
+      "lang": "el",
+      "region": "Europe"
+    },
+    {
+      "country": "TR",
+      "lang": "tr",
+      "region": "Asia"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS"
+    },
+    {
+      "country": "KZ",
+      "lang": "ru",
+      "region": "Russia & CIS"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania"
+    },
+    {
+      "country": "NZ",
+      "lang": "en",
+      "region": "Oceania"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America"
+    },
+    {
+      "country": "MX",
+      "lang": "es",
+      "region": "Latin America"
+    },
+    {
+      "country": "AR",
+      "lang": "es",
+      "region": "Latin America"
+    },
+    {
+      "country": "CL",
+      "lang": "es",
+      "region": "Latin America"
+    },
+    {
+      "country": "CO",
+      "lang": "es",
+      "region": "Latin America"
+    },
+    {
+      "country": "ZA",
+      "lang": "en",
+      "region": "Africa"
+    },
+    {
+      "country": "AE",
+      "lang": "ar",
+      "region": "Middle East"
+    },
+    {
+      "country": "SA",
+      "lang": "ar",
+      "region": "Middle East"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China"
+    },
+    {
+      "country": "JP",
+      "lang": "ja",
+      "region": "Asia"
+    },
+    {
+      "country": "IN",
+      "lang": "en",
+      "region": "Asia"
+    }
+  ],
+  "sources": [
+    {
+      "domain": "powersportsbusiness.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "dealernews.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motorcyclesdata.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "ir.polaris.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "ir.brp.com",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "can-am.brp.com",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "investors.brp.com",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "cfmotousa.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "segwaypowersports.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "powersports.honda.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamahamotorsports.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "kawasaki.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "suzukicycles.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "arcticcat.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "massimo-motor.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "hisunmotors.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "deere.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "kubotausa.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cpsc.gov",
+      "country": "US",
+      "lang": "en",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "recalls-rappels.canada.ca",
+      "country": "CA",
+      "lang": "en",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "sec.gov",
+      "country": "US",
+      "lang": "en",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "utvdriver.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "dirtwheelsmag.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "atv.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "utvactionmag.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "quadwelt.de",
+      "country": "DE",
+      "lang": "de",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "kba.de",
+      "country": "DE",
+      "lang": "de",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ivm-ev.de",
+      "country": "DE",
+      "lang": "de",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "pzpm.org.pl",
+      "country": "PL",
+      "lang": "pl",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "atvmag.se",
+      "country": "SE",
+      "lang": "sv",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "scb.se",
+      "country": "SE",
+      "lang": "sv",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "am-today.com",
+      "country": "FR",
+      "lang": "fr",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "mobilians.fr",
+      "country": "FR",
+      "lang": "fr",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "quad-infos.com",
+      "country": "FR",
+      "lang": "fr",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "anesdor.com",
+      "country": "ES",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ancma.it",
+      "country": "IT",
+      "lang": "it",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "mcia.co.uk",
+      "country": "GB",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motocanada.com",
+      "country": "CA",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "autostat.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "stels.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "rm.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "abraciclo.com.br",
+      "country": "BR",
+      "lang": "pt",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "fenabrave.org.br",
+      "country": "BR",
+      "lang": "pt",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "acem.eu",
+      "country": "GB",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ec.europa.eu",
+      "country": "GB",
+      "lang": "en",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "transportstyrelsen.se",
+      "country": "SE",
+      "lang": "sv",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "atvans.org",
+      "country": "CA",
+      "lang": "en",
+      "tier": "specialist",
+      "method": "google_news_site",
+      "verification": "editorial_evidence_found"
+    },
+    {
+      "domain": "mic.org",
+      "country": "US",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "nhtsa.gov",
+      "country": "US",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "usitc.gov",
+      "country": "US",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "census.gov",
+      "country": "US",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cycleworld.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "agriculture.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "farmprogress.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "can-am.brp.com",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "segwaypowersports.us",
+      "country": "US",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "statcan.gc.ca",
+      "country": "CA",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "tc.canada.ca",
+      "country": "CA",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "atvtrailrider.ca",
+      "country": "CA",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "westernproducer.com",
+      "country": "CA",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "brp.com",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.ca",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "honda.ca",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "kawasaki.ca",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "suzuki.ca",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.ca",
+      "country": "CA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "destatis.de",
+      "country": "DE",
+      "lang": "de",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "agrarheute.com",
+      "country": "DE",
+      "lang": "de",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "topagrar.com",
+      "country": "DE",
+      "lang": "de",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.de",
+      "country": "DE",
+      "lang": "de",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polarisgermany.de",
+      "country": "DE",
+      "lang": "de",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "DE",
+      "lang": "de",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "statistik.at",
+      "country": "AT",
+      "lang": "de",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "oesterreich.gv.at",
+      "country": "AT",
+      "lang": "de",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "landwirt.com",
+      "country": "AT",
+      "lang": "de",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "1000ps.at",
+      "country": "AT",
+      "lang": "de",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.at",
+      "country": "AT",
+      "lang": "de",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "AT",
+      "lang": "de",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "bfs.admin.ch",
+      "country": "CH",
+      "lang": "de",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "astra.admin.ch",
+      "country": "CH",
+      "lang": "de",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "auto.swiss",
+      "country": "CH",
+      "lang": "de",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "landtechnik.ch",
+      "country": "CH",
+      "lang": "de",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "schweizerbauer.ch",
+      "country": "CH",
+      "lang": "de",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "CH",
+      "lang": "de",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "CH",
+      "lang": "de",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "statistiques.developpement-durable.gouv.fr",
+      "country": "FR",
+      "lang": "fr",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "douane.gouv.fr",
+      "country": "FR",
+      "lang": "fr",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "moto-station.com",
+      "country": "FR",
+      "lang": "fr",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "terre-net.fr",
+      "country": "FR",
+      "lang": "fr",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "FR",
+      "lang": "fr",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "FR",
+      "lang": "fr",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "statbel.fgov.be",
+      "country": "BE",
+      "lang": "fr",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "febiac.be",
+      "country": "BE",
+      "lang": "fr",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "mobilit.belgium.be",
+      "country": "BE",
+      "lang": "fr",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "moto.be",
+      "country": "BE",
+      "lang": "fr",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "BE",
+      "lang": "fr",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "BE",
+      "lang": "fr",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "rdw.nl",
+      "country": "NL",
+      "lang": "nl",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cbs.nl",
+      "country": "NL",
+      "lang": "nl",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "bovag.nl",
+      "country": "NL",
+      "lang": "nl",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "raivereniging.nl",
+      "country": "NL",
+      "lang": "nl",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "trekkeronline.nl",
+      "country": "NL",
+      "lang": "nl",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "boerderij.nl",
+      "country": "NL",
+      "lang": "nl",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "NL",
+      "lang": "nl",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "NL",
+      "lang": "nl",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "gov.uk",
+      "country": "GB",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ons.gov.uk",
+      "country": "GB",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "fwi.co.uk",
+      "country": "GB",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "farmersguide.co.uk",
+      "country": "GB",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "agriland.co.uk",
+      "country": "GB",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "honda.co.uk",
+      "country": "GB",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "kawasaki.co.uk",
+      "country": "GB",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "suzuki.co.uk",
+      "country": "GB",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "GB",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "GB",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cso.ie",
+      "country": "IE",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "rsa.ie",
+      "country": "IE",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "simi.ie",
+      "country": "IE",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "agriland.ie",
+      "country": "IE",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "farmersjournal.ie",
+      "country": "IE",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "IE",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "IE",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "stat.gov.pl",
+      "country": "PL",
+      "lang": "pl",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "gov.pl",
+      "country": "PL",
+      "lang": "pl",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motogen.pl",
+      "country": "PL",
+      "lang": "pl",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "scigacz.pl",
+      "country": "PL",
+      "lang": "pl",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "farmer.pl",
+      "country": "PL",
+      "lang": "pl",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.pl",
+      "country": "PL",
+      "lang": "pl",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "PL",
+      "lang": "pl",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "sda-cia.cz",
+      "country": "CZ",
+      "lang": "cs",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "md.gov.cz",
+      "country": "CZ",
+      "lang": "cs",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "czso.cz",
+      "country": "CZ",
+      "lang": "cs",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motorkari.cz",
+      "country": "CZ",
+      "lang": "cs",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "agrarnikomora.cz",
+      "country": "CZ",
+      "lang": "cs",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.cz",
+      "country": "CZ",
+      "lang": "cs",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "aspgroup.cz",
+      "country": "CZ",
+      "lang": "cs",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "zapsr.sk",
+      "country": "SK",
+      "lang": "sk",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "statistics.sk",
+      "country": "SK",
+      "lang": "sk",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "mindop.sk",
+      "country": "SK",
+      "lang": "sk",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motocykel.sk",
+      "country": "SK",
+      "lang": "sk",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "aspgroup.sk",
+      "country": "SK",
+      "lang": "sk",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "SK",
+      "lang": "sk",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ksh.hu",
+      "country": "HU",
+      "lang": "hu",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "kormany.hu",
+      "country": "HU",
+      "lang": "hu",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "agroinform.hu",
+      "country": "HU",
+      "lang": "hu",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "vezess.hu",
+      "country": "HU",
+      "lang": "hu",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "HU",
+      "lang": "hu",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "HU",
+      "lang": "hu",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "insse.ro",
+      "country": "RO",
+      "lang": "ro",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "apia.ro",
+      "country": "RO",
+      "lang": "ro",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "rarom.ro",
+      "country": "RO",
+      "lang": "ro",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "agrointel.ro",
+      "country": "RO",
+      "lang": "ro",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "automarket.ro",
+      "country": "RO",
+      "lang": "ro",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "atvrom.ro",
+      "country": "RO",
+      "lang": "ro",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "RO",
+      "lang": "ro",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "trafa.se",
+      "country": "SE",
+      "lang": "sv",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "mobilitysweden.se",
+      "country": "SE",
+      "lang": "sv",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "landlantbruk.se",
+      "country": "SE",
+      "lang": "sv",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "SE",
+      "lang": "sv",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "SE",
+      "lang": "sv",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "traficom.fi",
+      "country": "FI",
+      "lang": "fi",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "relevant_public_page_found"
+    },
+    {
+      "domain": "tieto.traficom.fi",
+      "country": "FI",
+      "lang": "fi",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "relevant_public_page_found"
+    },
+    {
+      "domain": "stat.fi",
+      "country": "FI",
+      "lang": "fi",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "koneviesti.fi",
+      "country": "FI",
+      "lang": "fi",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "maaseuduntulevaisuus.fi",
+      "country": "FI",
+      "lang": "fi",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "FI",
+      "lang": "fi",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "FI",
+      "lang": "fi",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ofv.no",
+      "country": "NO",
+      "lang": "no",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ssb.no",
+      "country": "NO",
+      "lang": "no",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "vegvesen.no",
+      "country": "NO",
+      "lang": "no",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "atv.no",
+      "country": "NO",
+      "lang": "no",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "bedregardsdrift.no",
+      "country": "NO",
+      "lang": "no",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "NO",
+      "lang": "no",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "NO",
+      "lang": "no",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "dst.dk",
+      "country": "DK",
+      "lang": "da",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motorst.dk",
+      "country": "DK",
+      "lang": "da",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "maskinbladet.dk",
+      "country": "DK",
+      "lang": "da",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "landbrugsavisen.dk",
+      "country": "DK",
+      "lang": "da",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "DK",
+      "lang": "da",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "DK",
+      "lang": "da",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "dgt.es",
+      "country": "ES",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ine.es",
+      "country": "ES",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "solomoto.es",
+      "country": "ES",
+      "lang": "es",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "formulamoto.es",
+      "country": "ES",
+      "lang": "es",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "agroinformacion.com",
+      "country": "ES",
+      "lang": "es",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "ES",
+      "lang": "es",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "ES",
+      "lang": "es",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "acap.pt",
+      "country": "PT",
+      "lang": "pt",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "imt-ip.pt",
+      "country": "PT",
+      "lang": "pt",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ine.pt",
+      "country": "PT",
+      "lang": "pt",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motojornal.pt",
+      "country": "PT",
+      "lang": "pt",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motosport.com.pt",
+      "country": "PT",
+      "lang": "pt",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "PT",
+      "lang": "pt",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "PT",
+      "lang": "pt",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "istat.it",
+      "country": "IT",
+      "lang": "it",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "mit.gov.it",
+      "country": "IT",
+      "lang": "it",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "moto.it",
+      "country": "IT",
+      "lang": "it",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "insella.it",
+      "country": "IT",
+      "lang": "it",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "quattroruote.it",
+      "country": "IT",
+      "lang": "it",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "IT",
+      "lang": "it",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "IT",
+      "lang": "it",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "statistics.gr",
+      "country": "GR",
+      "lang": "el",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yme.gov.gr",
+      "country": "GR",
+      "lang": "el",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motomag.gr",
+      "country": "GR",
+      "lang": "el",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "gocar.gr",
+      "country": "GR",
+      "lang": "el",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "GR",
+      "lang": "el",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "GR",
+      "lang": "el",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "tuik.gov.tr",
+      "country": "TR",
+      "lang": "tr",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ticaret.gov.tr",
+      "country": "TR",
+      "lang": "tr",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motoplus.com.tr",
+      "country": "TR",
+      "lang": "tr",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "otomobil.com.tr",
+      "country": "TR",
+      "lang": "tr",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.com.tr",
+      "country": "TR",
+      "lang": "tr",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.eu",
+      "country": "TR",
+      "lang": "tr",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "businesstat.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "relevant_public_page_found"
+    },
+    {
+      "domain": "rosstat.gov.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "customs.gov.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "drom.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "auto.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "agroinvestor.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "atvclub.ru",
+      "country": "RU",
+      "lang": "ru",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "stat.gov.kz",
+      "country": "KZ",
+      "lang": "ru",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "kgd.gov.kz",
+      "country": "KZ",
+      "lang": "ru",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "kolesa.kz",
+      "country": "KZ",
+      "lang": "ru",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "tengrinews.kz",
+      "country": "KZ",
+      "lang": "ru",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.kz",
+      "country": "KZ",
+      "lang": "ru",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "KZ",
+      "lang": "ru",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "fcai.com.au",
+      "country": "AU",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "abs.gov.au",
+      "country": "AU",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "productsafety.gov.au",
+      "country": "AU",
+      "lang": "en",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "relevant_public_page_found"
+    },
+    {
+      "domain": "safeworkaustralia.gov.au",
+      "country": "AU",
+      "lang": "en",
+      "tier": "regulator",
+      "method": "google_news_site",
+      "verification": "relevant_public_page_found"
+    },
+    {
+      "domain": "farmonline.com.au",
+      "country": "AU",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "whichcar.com.au",
+      "country": "AU",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "agtrader.com.au",
+      "country": "AU",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.com.au",
+      "country": "AU",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "AU",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.com.au",
+      "country": "AU",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "honda.com.au",
+      "country": "AU",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "kawasaki.com.au",
+      "country": "AU",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "stats.govt.nz",
+      "country": "NZ",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "nzta.govt.nz",
+      "country": "NZ",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "worksafe.govt.nz",
+      "country": "NZ",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "farmersweekly.co.nz",
+      "country": "NZ",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ruralnewsgroup.co.nz",
+      "country": "NZ",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.co.nz",
+      "country": "NZ",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.co.nz",
+      "country": "NZ",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "honda.co.nz",
+      "country": "NZ",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ibge.gov.br",
+      "country": "BR",
+      "lang": "pt",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "gov.br",
+      "country": "BR",
+      "lang": "pt",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motociclismoonline.com.br",
+      "country": "BR",
+      "lang": "pt",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motonline.com.br",
+      "country": "BR",
+      "lang": "pt",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "canalrural.com.br",
+      "country": "BR",
+      "lang": "pt",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.com.br",
+      "country": "BR",
+      "lang": "pt",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "honda.com.br",
+      "country": "BR",
+      "lang": "pt",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "BR",
+      "lang": "pt",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "inegi.org.mx",
+      "country": "MX",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "gob.mx",
+      "country": "MX",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "amda.mx",
+      "country": "MX",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motorpasion.com.mx",
+      "country": "MX",
+      "lang": "es",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "autocosmos.com.mx",
+      "country": "MX",
+      "lang": "es",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "MX",
+      "lang": "es",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.com.mx",
+      "country": "MX",
+      "lang": "es",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "honda.mx",
+      "country": "MX",
+      "lang": "es",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "indec.gob.ar",
+      "country": "AR",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "acara.org.ar",
+      "country": "AR",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "argentina.gob.ar",
+      "country": "AR",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motor1.com",
+      "country": "AR",
+      "lang": "es",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "agrofy.com.ar",
+      "country": "AR",
+      "lang": "es",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.com.ar",
+      "country": "AR",
+      "lang": "es",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "honda.com.ar",
+      "country": "AR",
+      "lang": "es",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "ine.gob.cl",
+      "country": "CL",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "aduana.cl",
+      "country": "CL",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "anam.cl",
+      "country": "CL",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "chileautos.cl",
+      "country": "CL",
+      "lang": "es",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "autocosmos.cl",
+      "country": "CL",
+      "lang": "es",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.cl",
+      "country": "CL",
+      "lang": "es",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "CL",
+      "lang": "es",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "dane.gov.co",
+      "country": "CO",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "dian.gov.co",
+      "country": "CO",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "andemos.org",
+      "country": "CO",
+      "lang": "es",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "publimotos.com",
+      "country": "CO",
+      "lang": "es",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "autocosmos.com.co",
+      "country": "CO",
+      "lang": "es",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "incolmotos-yamaha.com.co",
+      "country": "CO",
+      "lang": "es",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "CO",
+      "lang": "es",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "statssa.gov.za",
+      "country": "ZA",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "naamsa.net",
+      "country": "ZA",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "sars.gov.za",
+      "country": "ZA",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "farmersweekly.co.za",
+      "country": "ZA",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "agriorbit.com",
+      "country": "ZA",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha.co.za",
+      "country": "ZA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "ZA",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "fcsc.gov.ae",
+      "country": "AE",
+      "lang": "ar",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "moec.gov.ae",
+      "country": "AE",
+      "lang": "ar",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "drivearabia.com",
+      "country": "AE",
+      "lang": "ar",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "arabgt.com",
+      "country": "AE",
+      "lang": "ar",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "AE",
+      "lang": "ar",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "can-am.brp.com",
+      "country": "AE",
+      "lang": "ar",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "stats.gov.sa",
+      "country": "SA",
+      "lang": "ar",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "zatca.gov.sa",
+      "country": "SA",
+      "lang": "ar",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "saso.gov.sa",
+      "country": "SA",
+      "lang": "ar",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "arabsauto.com",
+      "country": "SA",
+      "lang": "ar",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "arabgt.com",
+      "country": "SA",
+      "lang": "ar",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "SA",
+      "lang": "ar",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "can-am.brp.com",
+      "country": "SA",
+      "lang": "ar",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "customs.gov.cn",
+      "country": "CN",
+      "lang": "zh",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "caam.org.cn",
+      "country": "CN",
+      "lang": "zh",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "stats.gov.cn",
+      "country": "CN",
+      "lang": "zh",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "chinamotorworld.com",
+      "country": "CN",
+      "lang": "zh",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "motorcycle.com.cn",
+      "country": "CN",
+      "lang": "zh",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "cfmoto.com",
+      "country": "CN",
+      "lang": "zh",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "loncinindustries.com",
+      "country": "CN",
+      "lang": "zh",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "segwaypowersports.com",
+      "country": "CN",
+      "lang": "zh",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "hisunmotor.com",
+      "country": "CN",
+      "lang": "zh",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "kayomoto.com",
+      "country": "CN",
+      "lang": "zh",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "jama.or.jp",
+      "country": "JP",
+      "lang": "ja",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "mlit.go.jp",
+      "country": "JP",
+      "lang": "ja",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "customs.go.jp",
+      "country": "JP",
+      "lang": "ja",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "webike.net",
+      "country": "JP",
+      "lang": "ja",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "autoby.jp",
+      "country": "JP",
+      "lang": "ja",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "yamaha-motor.co.jp",
+      "country": "JP",
+      "lang": "ja",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "honda.co.jp",
+      "country": "JP",
+      "lang": "ja",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "kawasaki-motors.com",
+      "country": "JP",
+      "lang": "ja",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "suzuki.co.jp",
+      "country": "JP",
+      "lang": "ja",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "siam.in",
+      "country": "IN",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "commerce.gov.in",
+      "country": "IN",
+      "lang": "en",
+      "tier": "data",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "autocarindia.com",
+      "country": "IN",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "rushlane.com",
+      "country": "IN",
+      "lang": "en",
+      "tier": "trade",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "polaris.com",
+      "country": "IN",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    },
+    {
+      "domain": "can-am.brp.com",
+      "country": "IN",
+      "lang": "en",
+      "tier": "official",
+      "method": "google_news_site",
+      "verification": "candidate"
+    }
+  ],
+  "feeds": [
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (sales OR registrations OR \"market share\" OR imports OR exports OR \"retail demand\")",
+      "kind": "discovery"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (\"new model\" OR launch OR dealer OR price OR recall OR regulation OR patent OR production)",
+      "kind": "discovery"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (sales OR registrations OR \"market share\" OR imports OR exports OR \"retail demand\")",
+      "kind": "discovery"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (\"new model\" OR launch OR dealer OR price OR recall OR regulation OR patent OR production)",
+      "kind": "discovery"
+    },
+    {
+      "country": "DE",
+      "lang": "de",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Zulassung OR Absatz OR Verkäufe OR Marktanteil OR Import)",
+      "kind": "discovery"
+    },
+    {
+      "country": "DE",
+      "lang": "de",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Neuheit OR Modell OR Händler OR Preis OR Rückruf OR Produktion OR Patent)",
+      "kind": "discovery"
+    },
+    {
+      "country": "AT",
+      "lang": "de",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Zulassung OR Absatz OR Verkäufe OR Marktanteil OR Import)",
+      "kind": "discovery"
+    },
+    {
+      "country": "AT",
+      "lang": "de",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Neuheit OR Modell OR Händler OR Preis OR Rückruf OR Produktion OR Patent)",
+      "kind": "discovery"
+    },
+    {
+      "country": "CH",
+      "lang": "de",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Zulassung OR Absatz OR Verkäufe OR Marktanteil OR Import)",
+      "kind": "discovery"
+    },
+    {
+      "country": "CH",
+      "lang": "de",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Neuheit OR Modell OR Händler OR Preis OR Rückruf OR Produktion OR Patent)",
+      "kind": "discovery"
+    },
+    {
+      "country": "FR",
+      "lang": "fr",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR SSV OR quad OR quads) (immatriculation OR ventes OR marché OR importation)",
+      "kind": "discovery"
+    },
+    {
+      "country": "FR",
+      "lang": "fr",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR SSV OR quad OR quads) (nouveau OR modèle OR concessionnaire OR prix OR rappel OR homologation OR production)",
+      "kind": "discovery"
+    },
+    {
+      "country": "BE",
+      "lang": "fr",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR SSV OR quad OR quads) (immatriculation OR ventes OR marché OR importation)",
+      "kind": "discovery"
+    },
+    {
+      "country": "BE",
+      "lang": "fr",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR SSV OR quad OR quads) (nouveau OR modèle OR concessionnaire OR prix OR rappel OR homologation OR production)",
+      "kind": "discovery"
+    },
+    {
+      "country": "NL",
+      "lang": "nl",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quad OR quads) (registratie OR verkoop OR markt OR import)",
+      "kind": "discovery"
+    },
+    {
+      "country": "NL",
+      "lang": "nl",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quad OR quads) (\"nieuw model\" OR dealer OR prijs OR terugroepactie OR productie)",
+      "kind": "discovery"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (sales OR registrations OR \"market share\" OR imports OR exports OR \"retail demand\")",
+      "kind": "discovery"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (\"new model\" OR launch OR dealer OR price OR recall OR regulation OR patent OR production)",
+      "kind": "discovery"
+    },
+    {
+      "country": "IE",
+      "lang": "en",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (sales OR registrations OR \"market share\" OR imports OR exports OR \"retail demand\")",
+      "kind": "discovery"
+    },
+    {
+      "country": "IE",
+      "lang": "en",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (\"new model\" OR launch OR dealer OR price OR recall OR regulation OR patent OR production)",
+      "kind": "discovery"
+    },
+    {
+      "country": "PL",
+      "lang": "pl",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quad OR quady OR czterokołowce) (rejestracj OR sprzedaż OR rynek OR import)",
+      "kind": "discovery"
+    },
+    {
+      "country": "PL",
+      "lang": "pl",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quad OR quady OR czterokołowce) (nowość OR model OR dealer OR cena OR homologacja OR produkcja)",
+      "kind": "discovery"
+    },
+    {
+      "country": "CZ",
+      "lang": "cs",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek) (registrac OR prodej OR trh OR dovoz)",
+      "kind": "discovery"
+    },
+    {
+      "country": "CZ",
+      "lang": "cs",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek) (\"nový model\" OR prodejce OR cena OR \"svolávací akce\" OR výroba)",
+      "kind": "discovery"
+    },
+    {
+      "country": "SK",
+      "lang": "sk",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR štvorkolka OR štvorkolky OR štvorkoliek) (registráci OR predaj OR trh OR dovoz)",
+      "kind": "discovery"
+    },
+    {
+      "country": "SK",
+      "lang": "sk",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR štvorkolka OR štvorkolky OR štvorkoliek) (\"nový model\" OR predajca OR cena OR výroba)",
+      "kind": "discovery"
+    },
+    {
+      "country": "HU",
+      "lang": "hu",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quad OR kvad) (regisztráció OR értékesítés OR piac OR import)",
+      "kind": "discovery"
+    },
+    {
+      "country": "HU",
+      "lang": "hu",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quad OR kvad) (\"új modell\" OR kereskedő OR ár OR visszahívás OR gyártás)",
+      "kind": "discovery"
+    },
+    {
+      "country": "RO",
+      "lang": "ro",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quad) (înmatricul OR vânzări OR piață OR import)",
+      "kind": "discovery"
+    },
+    {
+      "country": "RO",
+      "lang": "ro",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quad) (\"model nou\" OR dealer OR preț OR rechemare OR producție)",
+      "kind": "discovery"
+    },
+    {
+      "country": "SE",
+      "lang": "sv",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR fyrhjuling OR terränghjuling) (registrering OR försäljning OR marknad OR import)",
+      "kind": "discovery"
+    },
+    {
+      "country": "SE",
+      "lang": "sv",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR fyrhjuling OR terränghjuling) (\"ny modell\" OR återförsäljare OR pris OR återkallelse OR produktion)",
+      "kind": "discovery"
+    },
+    {
+      "country": "FI",
+      "lang": "fi",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät) (rekisteröin OR myynti OR markkina OR tuonti)",
+      "kind": "discovery"
+    },
+    {
+      "country": "FI",
+      "lang": "fi",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät) (uusi OR malli OR jälleenmyyjä OR hinta OR takaisinveto OR tuotanto)",
+      "kind": "discovery"
+    },
+    {
+      "country": "NO",
+      "lang": "no",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR firehjuling OR firehjulinger) (registrering OR salg OR marked OR import)",
+      "kind": "discovery"
+    },
+    {
+      "country": "NO",
+      "lang": "no",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR firehjuling OR firehjulinger) (\"ny modell\" OR forhandler OR pris OR tilbakekalling OR produksjon)",
+      "kind": "discovery"
+    },
+    {
+      "country": "DK",
+      "lang": "da",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quad OR firehjuler) (registrering OR salg OR marked OR import)",
+      "kind": "discovery"
+    },
+    {
+      "country": "DK",
+      "lang": "da",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quad OR firehjuler) (\"ny model\" OR forhandler OR pris OR tilbagekaldelse OR produktion)",
+      "kind": "discovery"
+    },
+    {
+      "country": "ES",
+      "lang": "es",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad) (ventas OR matriculaciones OR mercado OR importaciones)",
+      "kind": "discovery"
+    },
+    {
+      "country": "ES",
+      "lang": "es",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad) (lanzamiento OR modelo OR distribuidor OR precio OR retirada OR homologación OR producción)",
+      "kind": "discovery"
+    },
+    {
+      "country": "PT",
+      "lang": "pt",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quadriciclo OR quadriciclos) (vendas OR emplacamentos OR mercado OR importação)",
+      "kind": "discovery"
+    },
+    {
+      "country": "PT",
+      "lang": "pt",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quadriciclo OR quadriciclos) (lançamento OR modelo OR concessionária OR preço OR recall OR produção)",
+      "kind": "discovery"
+    },
+    {
+      "country": "IT",
+      "lang": "it",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quad OR quadriciclo) (immatricolazioni OR vendite OR mercato OR importazioni)",
+      "kind": "discovery"
+    },
+    {
+      "country": "IT",
+      "lang": "it",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR quad OR quadriciclo) (\"nuovo modello\" OR lancio OR concessionario OR prezzo OR richiamo OR produzione)",
+      "kind": "discovery"
+    },
+    {
+      "country": "GR",
+      "lang": "el",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR γουρούνα OR τετράτροχο) (πωλήσεις OR ταξινομήσεις OR αγορά OR εισαγωγές)",
+      "kind": "discovery"
+    },
+    {
+      "country": "GR",
+      "lang": "el",
+      "region": "Europe",
+      "query": "(ATV OR UTV OR γουρούνα OR τετράτροχο) (\"νέο μοντέλο\" OR τιμή OR ανάκληση OR παραγωγή)",
+      "kind": "discovery"
+    },
+    {
+      "country": "TR",
+      "lang": "tr",
+      "region": "Asia",
+      "query": "(ATV OR UTV OR quad) (satış OR tescil OR pazar OR ithalat)",
+      "kind": "discovery"
+    },
+    {
+      "country": "TR",
+      "lang": "tr",
+      "region": "Asia",
+      "query": "(ATV OR UTV OR quad) (\"yeni model\" OR bayi OR fiyat OR \"geri çağırma\" OR üretim)",
+      "kind": "discovery"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "query": "(ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход) (продаж OR регистрац OR рынок OR импорт)",
+      "kind": "discovery"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "query": "(ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход) (новинк OR модель OR дилер OR цена OR отзыв OR производств)",
+      "kind": "discovery"
+    },
+    {
+      "country": "KZ",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "query": "(ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход) (продаж OR регистрац OR рынок OR импорт)",
+      "kind": "discovery"
+    },
+    {
+      "country": "KZ",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "query": "(ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход) (новинк OR модель OR дилер OR цена OR отзыв OR производств)",
+      "kind": "discovery"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (sales OR registrations OR \"market share\" OR imports OR exports OR \"retail demand\")",
+      "kind": "discovery"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (\"new model\" OR launch OR dealer OR price OR recall OR regulation OR patent OR production)",
+      "kind": "discovery"
+    },
+    {
+      "country": "NZ",
+      "lang": "en",
+      "region": "Oceania",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (sales OR registrations OR \"market share\" OR imports OR exports OR \"retail demand\")",
+      "kind": "discovery"
+    },
+    {
+      "country": "NZ",
+      "lang": "en",
+      "region": "Oceania",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (\"new model\" OR launch OR dealer OR price OR recall OR regulation OR patent OR production)",
+      "kind": "discovery"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America",
+      "query": "(ATV OR UTV OR quadriciclo OR quadriciclos) (vendas OR emplacamentos OR mercado OR importação)",
+      "kind": "discovery"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America",
+      "query": "(ATV OR UTV OR quadriciclo OR quadriciclos) (lançamento OR modelo OR concessionária OR preço OR recall OR produção)",
+      "kind": "discovery"
+    },
+    {
+      "country": "MX",
+      "lang": "es",
+      "region": "Latin America",
+      "query": "(ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad) (ventas OR matriculaciones OR mercado OR importaciones)",
+      "kind": "discovery"
+    },
+    {
+      "country": "MX",
+      "lang": "es",
+      "region": "Latin America",
+      "query": "(ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad) (lanzamiento OR modelo OR distribuidor OR precio OR retirada OR homologación OR producción)",
+      "kind": "discovery"
+    },
+    {
+      "country": "AR",
+      "lang": "es",
+      "region": "Latin America",
+      "query": "(ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad) (ventas OR matriculaciones OR mercado OR importaciones)",
+      "kind": "discovery"
+    },
+    {
+      "country": "AR",
+      "lang": "es",
+      "region": "Latin America",
+      "query": "(ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad) (lanzamiento OR modelo OR distribuidor OR precio OR retirada OR homologación OR producción)",
+      "kind": "discovery"
+    },
+    {
+      "country": "CL",
+      "lang": "es",
+      "region": "Latin America",
+      "query": "(ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad) (ventas OR matriculaciones OR mercado OR importaciones)",
+      "kind": "discovery"
+    },
+    {
+      "country": "CL",
+      "lang": "es",
+      "region": "Latin America",
+      "query": "(ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad) (lanzamiento OR modelo OR distribuidor OR precio OR retirada OR homologación OR producción)",
+      "kind": "discovery"
+    },
+    {
+      "country": "CO",
+      "lang": "es",
+      "region": "Latin America",
+      "query": "(ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad) (ventas OR matriculaciones OR mercado OR importaciones)",
+      "kind": "discovery"
+    },
+    {
+      "country": "CO",
+      "lang": "es",
+      "region": "Latin America",
+      "query": "(ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad) (lanzamiento OR modelo OR distribuidor OR precio OR retirada OR homologación OR producción)",
+      "kind": "discovery"
+    },
+    {
+      "country": "ZA",
+      "lang": "en",
+      "region": "Africa",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (sales OR registrations OR \"market share\" OR imports OR exports OR \"retail demand\")",
+      "kind": "discovery"
+    },
+    {
+      "country": "ZA",
+      "lang": "en",
+      "region": "Africa",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (\"new model\" OR launch OR dealer OR price OR recall OR regulation OR patent OR production)",
+      "kind": "discovery"
+    },
+    {
+      "country": "AE",
+      "lang": "ar",
+      "region": "Middle East",
+      "query": "(ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\") (مبيعات OR تسجيل OR سوق OR استيراد)",
+      "kind": "discovery"
+    },
+    {
+      "country": "AE",
+      "lang": "ar",
+      "region": "Middle East",
+      "query": "(ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\") (\"طراز جديد\" OR وكيل OR سعر OR استدعاء OR إنتاج)",
+      "kind": "discovery"
+    },
+    {
+      "country": "SA",
+      "lang": "ar",
+      "region": "Middle East",
+      "query": "(ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\") (مبيعات OR تسجيل OR سوق OR استيراد)",
+      "kind": "discovery"
+    },
+    {
+      "country": "SA",
+      "lang": "ar",
+      "region": "Middle East",
+      "query": "(ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\") (\"طراز جديد\" OR وكيل OR سعر OR استدعاء OR إنتاج)",
+      "kind": "discovery"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China",
+      "query": "(ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车) (销量 OR 注册量 OR 市场份额 OR 进口 OR 出口)",
+      "kind": "discovery"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China",
+      "query": "(ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车) (新品 OR 发布 OR 经销商 OR 价格 OR 召回 OR 法规 OR 专利 OR 产能)",
+      "kind": "discovery"
+    },
+    {
+      "country": "JP",
+      "lang": "ja",
+      "region": "Asia",
+      "query": "(ATV OR UTV OR 四輪バギー OR 全地形対応車) (販売 OR 登録 OR 市場 OR 輸入)",
+      "kind": "discovery"
+    },
+    {
+      "country": "JP",
+      "lang": "ja",
+      "region": "Asia",
+      "query": "(ATV OR UTV OR 四輪バギー OR 全地形対応車) (新型 OR 発売 OR 価格 OR リコール OR 生産)",
+      "kind": "discovery"
+    },
+    {
+      "country": "IN",
+      "lang": "en",
+      "region": "Asia",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (sales OR registrations OR \"market share\" OR imports OR exports OR \"retail demand\")",
+      "kind": "discovery"
+    },
+    {
+      "country": "IN",
+      "lang": "en",
+      "region": "Asia",
+      "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (\"new model\" OR launch OR dealer OR price OR recall OR regulation OR patent OR production)",
+      "kind": "discovery"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "powersportsbusiness.com",
+      "query": "site:powersportsbusiness.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "dealernews.com",
+      "query": "site:dealernews.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "motorcyclesdata.com",
+      "query": "site:motorcyclesdata.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "ir.polaris.com",
+      "query": "site:ir.polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "ir.brp.com",
+      "query": "site:ir.brp.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "can-am.brp.com",
+      "query": "site:can-am.brp.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "investors.brp.com",
+      "query": "site:investors.brp.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "cfmotousa.com",
+      "query": "site:cfmotousa.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "cfmoto.com",
+      "query": "site:cfmoto.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "segwaypowersports.com",
+      "query": "site:segwaypowersports.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "powersports.honda.com",
+      "query": "site:powersports.honda.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "yamahamotorsports.com",
+      "query": "site:yamahamotorsports.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "kawasaki.com",
+      "query": "site:kawasaki.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "suzukicycles.com",
+      "query": "site:suzukicycles.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "arcticcat.com",
+      "query": "site:arcticcat.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "massimo-motor.com",
+      "query": "site:massimo-motor.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "hisunmotors.com",
+      "query": "site:hisunmotors.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "deere.com",
+      "query": "site:deere.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "kubotausa.com",
+      "query": "site:kubotausa.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "cpsc.gov",
+      "query": "site:cpsc.gov (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "recalls-rappels.canada.ca",
+      "query": "site:recalls-rappels.canada.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "sec.gov",
+      "query": "site:sec.gov (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "utvdriver.com",
+      "query": "site:utvdriver.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "dirtwheelsmag.com",
+      "query": "site:dirtwheelsmag.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "atv.com",
+      "query": "site:atv.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "utvactionmag.com",
+      "query": "site:utvactionmag.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "DE",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "quadwelt.de",
+      "query": "site:quadwelt.de (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "DE",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "kba.de",
+      "query": "site:kba.de (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "DE",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "ivm-ev.de",
+      "query": "site:ivm-ev.de (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "PL",
+      "lang": "pl",
+      "region": "Europe",
+      "domain": "pzpm.org.pl",
+      "query": "site:pzpm.org.pl (ATV OR UTV OR quad OR quady OR czterokołowce)",
+      "kind": "site"
+    },
+    {
+      "country": "SE",
+      "lang": "sv",
+      "region": "Europe",
+      "domain": "atvmag.se",
+      "query": "site:atvmag.se (ATV OR UTV OR fyrhjuling OR terränghjuling)",
+      "kind": "site"
+    },
+    {
+      "country": "SE",
+      "lang": "sv",
+      "region": "Europe",
+      "domain": "scb.se",
+      "query": "site:scb.se (ATV OR UTV OR fyrhjuling OR terränghjuling)",
+      "kind": "site"
+    },
+    {
+      "country": "FR",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "am-today.com",
+      "query": "site:am-today.com (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "FR",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "mobilians.fr",
+      "query": "site:mobilians.fr (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "FR",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "quad-infos.com",
+      "query": "site:quad-infos.com (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "ES",
+      "lang": "es",
+      "region": "Europe",
+      "domain": "anesdor.com",
+      "query": "site:anesdor.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "IT",
+      "lang": "it",
+      "region": "Europe",
+      "domain": "ancma.it",
+      "query": "site:ancma.it (ATV OR UTV OR quad OR quadriciclo)",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "mcia.co.uk",
+      "query": "site:mcia.co.uk (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "motocanada.com",
+      "query": "site:motocanada.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "autostat.ru",
+      "query": "site:autostat.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "stels.ru",
+      "query": "site:stels.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "rm.ru",
+      "query": "site:rm.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "cfmoto.ru",
+      "query": "site:cfmoto.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America",
+      "domain": "abraciclo.com.br",
+      "query": "site:abraciclo.com.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America",
+      "domain": "fenabrave.org.br",
+      "query": "site:fenabrave.org.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "acem.eu",
+      "query": "site:acem.eu (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "ec.europa.eu",
+      "query": "site:ec.europa.eu (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "SE",
+      "lang": "sv",
+      "region": "Europe",
+      "domain": "transportstyrelsen.se",
+      "query": "site:transportstyrelsen.se (ATV OR UTV OR fyrhjuling OR terränghjuling)",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "atvans.org",
+      "query": "site:atvans.org (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "mic.org",
+      "query": "site:mic.org (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "nhtsa.gov",
+      "query": "site:nhtsa.gov (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "usitc.gov",
+      "query": "site:usitc.gov (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "census.gov",
+      "query": "site:census.gov (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "cycleworld.com",
+      "query": "site:cycleworld.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "agriculture.com",
+      "query": "site:agriculture.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "farmprogress.com",
+      "query": "site:farmprogress.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "can-am.brp.com",
+      "query": "site:can-am.brp.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "US",
+      "lang": "en",
+      "region": "North America",
+      "domain": "segwaypowersports.us",
+      "query": "site:segwaypowersports.us (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "statcan.gc.ca",
+      "query": "site:statcan.gc.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "tc.canada.ca",
+      "query": "site:tc.canada.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "atvtrailrider.ca",
+      "query": "site:atvtrailrider.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "westernproducer.com",
+      "query": "site:westernproducer.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "brp.com",
+      "query": "site:brp.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "yamaha-motor.ca",
+      "query": "site:yamaha-motor.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "honda.ca",
+      "query": "site:honda.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "kawasaki.ca",
+      "query": "site:kawasaki.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "suzuki.ca",
+      "query": "site:suzuki.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "CA",
+      "lang": "en",
+      "region": "North America",
+      "domain": "cfmoto.ca",
+      "query": "site:cfmoto.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "DE",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "destatis.de",
+      "query": "site:destatis.de (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "DE",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "agrarheute.com",
+      "query": "site:agrarheute.com (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "DE",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "topagrar.com",
+      "query": "site:topagrar.com (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "DE",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "cfmoto.de",
+      "query": "site:cfmoto.de (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "DE",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "polarisgermany.de",
+      "query": "site:polarisgermany.de (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "DE",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "AT",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "statistik.at",
+      "query": "site:statistik.at (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "AT",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "oesterreich.gv.at",
+      "query": "site:oesterreich.gv.at (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "AT",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "landwirt.com",
+      "query": "site:landwirt.com (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "AT",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "1000ps.at",
+      "query": "site:1000ps.at (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "AT",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "cfmoto.at",
+      "query": "site:cfmoto.at (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "AT",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "CH",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "bfs.admin.ch",
+      "query": "site:bfs.admin.ch (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "CH",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "astra.admin.ch",
+      "query": "site:astra.admin.ch (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "CH",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "auto.swiss",
+      "query": "site:auto.swiss (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "CH",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "landtechnik.ch",
+      "query": "site:landtechnik.ch (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "CH",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "schweizerbauer.ch",
+      "query": "site:schweizerbauer.ch (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "CH",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "CH",
+      "lang": "de",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+      "kind": "site"
+    },
+    {
+      "country": "FR",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "statistiques.developpement-durable.gouv.fr",
+      "query": "site:statistiques.developpement-durable.gouv.fr (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "FR",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "douane.gouv.fr",
+      "query": "site:douane.gouv.fr (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "FR",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "moto-station.com",
+      "query": "site:moto-station.com (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "FR",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "terre-net.fr",
+      "query": "site:terre-net.fr (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "FR",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "FR",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "BE",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "statbel.fgov.be",
+      "query": "site:statbel.fgov.be (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "BE",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "febiac.be",
+      "query": "site:febiac.be (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "BE",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "mobilit.belgium.be",
+      "query": "site:mobilit.belgium.be (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "BE",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "moto.be",
+      "query": "site:moto.be (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "BE",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "BE",
+      "lang": "fr",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR SSV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "NL",
+      "lang": "nl",
+      "region": "Europe",
+      "domain": "rdw.nl",
+      "query": "site:rdw.nl (ATV OR UTV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "NL",
+      "lang": "nl",
+      "region": "Europe",
+      "domain": "cbs.nl",
+      "query": "site:cbs.nl (ATV OR UTV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "NL",
+      "lang": "nl",
+      "region": "Europe",
+      "domain": "bovag.nl",
+      "query": "site:bovag.nl (ATV OR UTV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "NL",
+      "lang": "nl",
+      "region": "Europe",
+      "domain": "raivereniging.nl",
+      "query": "site:raivereniging.nl (ATV OR UTV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "NL",
+      "lang": "nl",
+      "region": "Europe",
+      "domain": "trekkeronline.nl",
+      "query": "site:trekkeronline.nl (ATV OR UTV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "NL",
+      "lang": "nl",
+      "region": "Europe",
+      "domain": "boerderij.nl",
+      "query": "site:boerderij.nl (ATV OR UTV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "NL",
+      "lang": "nl",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "NL",
+      "lang": "nl",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR quad OR quads)",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "gov.uk",
+      "query": "site:gov.uk (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "ons.gov.uk",
+      "query": "site:ons.gov.uk (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "fwi.co.uk",
+      "query": "site:fwi.co.uk (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "farmersguide.co.uk",
+      "query": "site:farmersguide.co.uk (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "agriland.co.uk",
+      "query": "site:agriland.co.uk (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "honda.co.uk",
+      "query": "site:honda.co.uk (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "kawasaki.co.uk",
+      "query": "site:kawasaki.co.uk (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "suzuki.co.uk",
+      "query": "site:suzuki.co.uk (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "GB",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "IE",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "cso.ie",
+      "query": "site:cso.ie (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "IE",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "rsa.ie",
+      "query": "site:rsa.ie (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "IE",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "simi.ie",
+      "query": "site:simi.ie (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "IE",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "agriland.ie",
+      "query": "site:agriland.ie (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "IE",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "farmersjournal.ie",
+      "query": "site:farmersjournal.ie (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "IE",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "IE",
+      "lang": "en",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "PL",
+      "lang": "pl",
+      "region": "Europe",
+      "domain": "stat.gov.pl",
+      "query": "site:stat.gov.pl (ATV OR UTV OR quad OR quady OR czterokołowce)",
+      "kind": "site"
+    },
+    {
+      "country": "PL",
+      "lang": "pl",
+      "region": "Europe",
+      "domain": "gov.pl",
+      "query": "site:gov.pl (ATV OR UTV OR quad OR quady OR czterokołowce)",
+      "kind": "site"
+    },
+    {
+      "country": "PL",
+      "lang": "pl",
+      "region": "Europe",
+      "domain": "motogen.pl",
+      "query": "site:motogen.pl (ATV OR UTV OR quad OR quady OR czterokołowce)",
+      "kind": "site"
+    },
+    {
+      "country": "PL",
+      "lang": "pl",
+      "region": "Europe",
+      "domain": "scigacz.pl",
+      "query": "site:scigacz.pl (ATV OR UTV OR quad OR quady OR czterokołowce)",
+      "kind": "site"
+    },
+    {
+      "country": "PL",
+      "lang": "pl",
+      "region": "Europe",
+      "domain": "farmer.pl",
+      "query": "site:farmer.pl (ATV OR UTV OR quad OR quady OR czterokołowce)",
+      "kind": "site"
+    },
+    {
+      "country": "PL",
+      "lang": "pl",
+      "region": "Europe",
+      "domain": "cfmoto.pl",
+      "query": "site:cfmoto.pl (ATV OR UTV OR quad OR quady OR czterokołowce)",
+      "kind": "site"
+    },
+    {
+      "country": "PL",
+      "lang": "pl",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR quad OR quady OR czterokołowce)",
+      "kind": "site"
+    },
+    {
+      "country": "CZ",
+      "lang": "cs",
+      "region": "Europe",
+      "domain": "sda-cia.cz",
+      "query": "site:sda-cia.cz (ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek)",
+      "kind": "site"
+    },
+    {
+      "country": "CZ",
+      "lang": "cs",
+      "region": "Europe",
+      "domain": "md.gov.cz",
+      "query": "site:md.gov.cz (ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek)",
+      "kind": "site"
+    },
+    {
+      "country": "CZ",
+      "lang": "cs",
+      "region": "Europe",
+      "domain": "czso.cz",
+      "query": "site:czso.cz (ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek)",
+      "kind": "site"
+    },
+    {
+      "country": "CZ",
+      "lang": "cs",
+      "region": "Europe",
+      "domain": "motorkari.cz",
+      "query": "site:motorkari.cz (ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek)",
+      "kind": "site"
+    },
+    {
+      "country": "CZ",
+      "lang": "cs",
+      "region": "Europe",
+      "domain": "agrarnikomora.cz",
+      "query": "site:agrarnikomora.cz (ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek)",
+      "kind": "site"
+    },
+    {
+      "country": "CZ",
+      "lang": "cs",
+      "region": "Europe",
+      "domain": "cfmoto.cz",
+      "query": "site:cfmoto.cz (ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek)",
+      "kind": "site"
+    },
+    {
+      "country": "CZ",
+      "lang": "cs",
+      "region": "Europe",
+      "domain": "aspgroup.cz",
+      "query": "site:aspgroup.cz (ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek)",
+      "kind": "site"
+    },
+    {
+      "country": "SK",
+      "lang": "sk",
+      "region": "Europe",
+      "domain": "zapsr.sk",
+      "query": "site:zapsr.sk (ATV OR UTV OR štvorkolka OR štvorkolky OR štvorkoliek)",
+      "kind": "site"
+    },
+    {
+      "country": "SK",
+      "lang": "sk",
+      "region": "Europe",
+      "domain": "statistics.sk",
+      "query": "site:statistics.sk (ATV OR UTV OR štvorkolka OR štvorkolky OR štvorkoliek)",
+      "kind": "site"
+    },
+    {
+      "country": "SK",
+      "lang": "sk",
+      "region": "Europe",
+      "domain": "mindop.sk",
+      "query": "site:mindop.sk (ATV OR UTV OR štvorkolka OR štvorkolky OR štvorkoliek)",
+      "kind": "site"
+    },
+    {
+      "country": "SK",
+      "lang": "sk",
+      "region": "Europe",
+      "domain": "motocykel.sk",
+      "query": "site:motocykel.sk (ATV OR UTV OR štvorkolka OR štvorkolky OR štvorkoliek)",
+      "kind": "site"
+    },
+    {
+      "country": "SK",
+      "lang": "sk",
+      "region": "Europe",
+      "domain": "aspgroup.sk",
+      "query": "site:aspgroup.sk (ATV OR UTV OR štvorkolka OR štvorkolky OR štvorkoliek)",
+      "kind": "site"
+    },
+    {
+      "country": "SK",
+      "lang": "sk",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR štvorkolka OR štvorkolky OR štvorkoliek)",
+      "kind": "site"
+    },
+    {
+      "country": "HU",
+      "lang": "hu",
+      "region": "Europe",
+      "domain": "ksh.hu",
+      "query": "site:ksh.hu (ATV OR UTV OR quad OR kvad)",
+      "kind": "site"
+    },
+    {
+      "country": "HU",
+      "lang": "hu",
+      "region": "Europe",
+      "domain": "kormany.hu",
+      "query": "site:kormany.hu (ATV OR UTV OR quad OR kvad)",
+      "kind": "site"
+    },
+    {
+      "country": "HU",
+      "lang": "hu",
+      "region": "Europe",
+      "domain": "agroinform.hu",
+      "query": "site:agroinform.hu (ATV OR UTV OR quad OR kvad)",
+      "kind": "site"
+    },
+    {
+      "country": "HU",
+      "lang": "hu",
+      "region": "Europe",
+      "domain": "vezess.hu",
+      "query": "site:vezess.hu (ATV OR UTV OR quad OR kvad)",
+      "kind": "site"
+    },
+    {
+      "country": "HU",
+      "lang": "hu",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR quad OR kvad)",
+      "kind": "site"
+    },
+    {
+      "country": "HU",
+      "lang": "hu",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR quad OR kvad)",
+      "kind": "site"
+    },
+    {
+      "country": "RO",
+      "lang": "ro",
+      "region": "Europe",
+      "domain": "insse.ro",
+      "query": "site:insse.ro (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "RO",
+      "lang": "ro",
+      "region": "Europe",
+      "domain": "apia.ro",
+      "query": "site:apia.ro (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "RO",
+      "lang": "ro",
+      "region": "Europe",
+      "domain": "rarom.ro",
+      "query": "site:rarom.ro (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "RO",
+      "lang": "ro",
+      "region": "Europe",
+      "domain": "agrointel.ro",
+      "query": "site:agrointel.ro (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "RO",
+      "lang": "ro",
+      "region": "Europe",
+      "domain": "automarket.ro",
+      "query": "site:automarket.ro (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "RO",
+      "lang": "ro",
+      "region": "Europe",
+      "domain": "atvrom.ro",
+      "query": "site:atvrom.ro (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "RO",
+      "lang": "ro",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "SE",
+      "lang": "sv",
+      "region": "Europe",
+      "domain": "trafa.se",
+      "query": "site:trafa.se (ATV OR UTV OR fyrhjuling OR terränghjuling)",
+      "kind": "site"
+    },
+    {
+      "country": "SE",
+      "lang": "sv",
+      "region": "Europe",
+      "domain": "mobilitysweden.se",
+      "query": "site:mobilitysweden.se (ATV OR UTV OR fyrhjuling OR terränghjuling)",
+      "kind": "site"
+    },
+    {
+      "country": "SE",
+      "lang": "sv",
+      "region": "Europe",
+      "domain": "landlantbruk.se",
+      "query": "site:landlantbruk.se (ATV OR UTV OR fyrhjuling OR terränghjuling)",
+      "kind": "site"
+    },
+    {
+      "country": "SE",
+      "lang": "sv",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR fyrhjuling OR terränghjuling)",
+      "kind": "site"
+    },
+    {
+      "country": "SE",
+      "lang": "sv",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR fyrhjuling OR terränghjuling)",
+      "kind": "site"
+    },
+    {
+      "country": "FI",
+      "lang": "fi",
+      "region": "Europe",
+      "domain": "traficom.fi",
+      "query": "site:traficom.fi (ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät)",
+      "kind": "site"
+    },
+    {
+      "country": "FI",
+      "lang": "fi",
+      "region": "Europe",
+      "domain": "tieto.traficom.fi",
+      "query": "site:tieto.traficom.fi (ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät)",
+      "kind": "site"
+    },
+    {
+      "country": "FI",
+      "lang": "fi",
+      "region": "Europe",
+      "domain": "stat.fi",
+      "query": "site:stat.fi (ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät)",
+      "kind": "site"
+    },
+    {
+      "country": "FI",
+      "lang": "fi",
+      "region": "Europe",
+      "domain": "koneviesti.fi",
+      "query": "site:koneviesti.fi (ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät)",
+      "kind": "site"
+    },
+    {
+      "country": "FI",
+      "lang": "fi",
+      "region": "Europe",
+      "domain": "maaseuduntulevaisuus.fi",
+      "query": "site:maaseuduntulevaisuus.fi (ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät)",
+      "kind": "site"
+    },
+    {
+      "country": "FI",
+      "lang": "fi",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät)",
+      "kind": "site"
+    },
+    {
+      "country": "FI",
+      "lang": "fi",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät)",
+      "kind": "site"
+    },
+    {
+      "country": "NO",
+      "lang": "no",
+      "region": "Europe",
+      "domain": "ofv.no",
+      "query": "site:ofv.no (ATV OR UTV OR firehjuling OR firehjulinger)",
+      "kind": "site"
+    },
+    {
+      "country": "NO",
+      "lang": "no",
+      "region": "Europe",
+      "domain": "ssb.no",
+      "query": "site:ssb.no (ATV OR UTV OR firehjuling OR firehjulinger)",
+      "kind": "site"
+    },
+    {
+      "country": "NO",
+      "lang": "no",
+      "region": "Europe",
+      "domain": "vegvesen.no",
+      "query": "site:vegvesen.no (ATV OR UTV OR firehjuling OR firehjulinger)",
+      "kind": "site"
+    },
+    {
+      "country": "NO",
+      "lang": "no",
+      "region": "Europe",
+      "domain": "atv.no",
+      "query": "site:atv.no (ATV OR UTV OR firehjuling OR firehjulinger)",
+      "kind": "site"
+    },
+    {
+      "country": "NO",
+      "lang": "no",
+      "region": "Europe",
+      "domain": "bedregardsdrift.no",
+      "query": "site:bedregardsdrift.no (ATV OR UTV OR firehjuling OR firehjulinger)",
+      "kind": "site"
+    },
+    {
+      "country": "NO",
+      "lang": "no",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR firehjuling OR firehjulinger)",
+      "kind": "site"
+    },
+    {
+      "country": "NO",
+      "lang": "no",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR firehjuling OR firehjulinger)",
+      "kind": "site"
+    },
+    {
+      "country": "DK",
+      "lang": "da",
+      "region": "Europe",
+      "domain": "dst.dk",
+      "query": "site:dst.dk (ATV OR UTV OR quad OR firehjuler)",
+      "kind": "site"
+    },
+    {
+      "country": "DK",
+      "lang": "da",
+      "region": "Europe",
+      "domain": "motorst.dk",
+      "query": "site:motorst.dk (ATV OR UTV OR quad OR firehjuler)",
+      "kind": "site"
+    },
+    {
+      "country": "DK",
+      "lang": "da",
+      "region": "Europe",
+      "domain": "maskinbladet.dk",
+      "query": "site:maskinbladet.dk (ATV OR UTV OR quad OR firehjuler)",
+      "kind": "site"
+    },
+    {
+      "country": "DK",
+      "lang": "da",
+      "region": "Europe",
+      "domain": "landbrugsavisen.dk",
+      "query": "site:landbrugsavisen.dk (ATV OR UTV OR quad OR firehjuler)",
+      "kind": "site"
+    },
+    {
+      "country": "DK",
+      "lang": "da",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR quad OR firehjuler)",
+      "kind": "site"
+    },
+    {
+      "country": "DK",
+      "lang": "da",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR quad OR firehjuler)",
+      "kind": "site"
+    },
+    {
+      "country": "ES",
+      "lang": "es",
+      "region": "Europe",
+      "domain": "dgt.es",
+      "query": "site:dgt.es (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "ES",
+      "lang": "es",
+      "region": "Europe",
+      "domain": "ine.es",
+      "query": "site:ine.es (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "ES",
+      "lang": "es",
+      "region": "Europe",
+      "domain": "solomoto.es",
+      "query": "site:solomoto.es (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "ES",
+      "lang": "es",
+      "region": "Europe",
+      "domain": "formulamoto.es",
+      "query": "site:formulamoto.es (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "ES",
+      "lang": "es",
+      "region": "Europe",
+      "domain": "agroinformacion.com",
+      "query": "site:agroinformacion.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "ES",
+      "lang": "es",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "ES",
+      "lang": "es",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "PT",
+      "lang": "pt",
+      "region": "Europe",
+      "domain": "acap.pt",
+      "query": "site:acap.pt (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "PT",
+      "lang": "pt",
+      "region": "Europe",
+      "domain": "imt-ip.pt",
+      "query": "site:imt-ip.pt (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "PT",
+      "lang": "pt",
+      "region": "Europe",
+      "domain": "ine.pt",
+      "query": "site:ine.pt (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "PT",
+      "lang": "pt",
+      "region": "Europe",
+      "domain": "motojornal.pt",
+      "query": "site:motojornal.pt (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "PT",
+      "lang": "pt",
+      "region": "Europe",
+      "domain": "motosport.com.pt",
+      "query": "site:motosport.com.pt (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "PT",
+      "lang": "pt",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "PT",
+      "lang": "pt",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "IT",
+      "lang": "it",
+      "region": "Europe",
+      "domain": "istat.it",
+      "query": "site:istat.it (ATV OR UTV OR quad OR quadriciclo)",
+      "kind": "site"
+    },
+    {
+      "country": "IT",
+      "lang": "it",
+      "region": "Europe",
+      "domain": "mit.gov.it",
+      "query": "site:mit.gov.it (ATV OR UTV OR quad OR quadriciclo)",
+      "kind": "site"
+    },
+    {
+      "country": "IT",
+      "lang": "it",
+      "region": "Europe",
+      "domain": "moto.it",
+      "query": "site:moto.it (ATV OR UTV OR quad OR quadriciclo)",
+      "kind": "site"
+    },
+    {
+      "country": "IT",
+      "lang": "it",
+      "region": "Europe",
+      "domain": "insella.it",
+      "query": "site:insella.it (ATV OR UTV OR quad OR quadriciclo)",
+      "kind": "site"
+    },
+    {
+      "country": "IT",
+      "lang": "it",
+      "region": "Europe",
+      "domain": "quattroruote.it",
+      "query": "site:quattroruote.it (ATV OR UTV OR quad OR quadriciclo)",
+      "kind": "site"
+    },
+    {
+      "country": "IT",
+      "lang": "it",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR quad OR quadriciclo)",
+      "kind": "site"
+    },
+    {
+      "country": "IT",
+      "lang": "it",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR quad OR quadriciclo)",
+      "kind": "site"
+    },
+    {
+      "country": "GR",
+      "lang": "el",
+      "region": "Europe",
+      "domain": "statistics.gr",
+      "query": "site:statistics.gr (ATV OR UTV OR γουρούνα OR τετράτροχο)",
+      "kind": "site"
+    },
+    {
+      "country": "GR",
+      "lang": "el",
+      "region": "Europe",
+      "domain": "yme.gov.gr",
+      "query": "site:yme.gov.gr (ATV OR UTV OR γουρούνα OR τετράτροχο)",
+      "kind": "site"
+    },
+    {
+      "country": "GR",
+      "lang": "el",
+      "region": "Europe",
+      "domain": "motomag.gr",
+      "query": "site:motomag.gr (ATV OR UTV OR γουρούνα OR τετράτροχο)",
+      "kind": "site"
+    },
+    {
+      "country": "GR",
+      "lang": "el",
+      "region": "Europe",
+      "domain": "gocar.gr",
+      "query": "site:gocar.gr (ATV OR UTV OR γουρούνα OR τετράτροχο)",
+      "kind": "site"
+    },
+    {
+      "country": "GR",
+      "lang": "el",
+      "region": "Europe",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR γουρούνα OR τετράτροχο)",
+      "kind": "site"
+    },
+    {
+      "country": "GR",
+      "lang": "el",
+      "region": "Europe",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR γουρούνα OR τετράτροχο)",
+      "kind": "site"
+    },
+    {
+      "country": "TR",
+      "lang": "tr",
+      "region": "Asia",
+      "domain": "tuik.gov.tr",
+      "query": "site:tuik.gov.tr (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "TR",
+      "lang": "tr",
+      "region": "Asia",
+      "domain": "ticaret.gov.tr",
+      "query": "site:ticaret.gov.tr (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "TR",
+      "lang": "tr",
+      "region": "Asia",
+      "domain": "motoplus.com.tr",
+      "query": "site:motoplus.com.tr (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "TR",
+      "lang": "tr",
+      "region": "Asia",
+      "domain": "otomobil.com.tr",
+      "query": "site:otomobil.com.tr (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "TR",
+      "lang": "tr",
+      "region": "Asia",
+      "domain": "cfmoto.com.tr",
+      "query": "site:cfmoto.com.tr (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "TR",
+      "lang": "tr",
+      "region": "Asia",
+      "domain": "yamaha-motor.eu",
+      "query": "site:yamaha-motor.eu (ATV OR UTV OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "businesstat.ru",
+      "query": "site:businesstat.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "rosstat.gov.ru",
+      "query": "site:rosstat.gov.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "customs.gov.ru",
+      "query": "site:customs.gov.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "drom.ru",
+      "query": "site:drom.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "auto.ru",
+      "query": "site:auto.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "agroinvestor.ru",
+      "query": "site:agroinvestor.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "RU",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "atvclub.ru",
+      "query": "site:atvclub.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "KZ",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "stat.gov.kz",
+      "query": "site:stat.gov.kz (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "KZ",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "kgd.gov.kz",
+      "query": "site:kgd.gov.kz (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "KZ",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "kolesa.kz",
+      "query": "site:kolesa.kz (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "KZ",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "tengrinews.kz",
+      "query": "site:tengrinews.kz (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "KZ",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "cfmoto.kz",
+      "query": "site:cfmoto.kz (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "KZ",
+      "lang": "ru",
+      "region": "Russia & CIS",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+      "kind": "site"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "fcai.com.au",
+      "query": "site:fcai.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "abs.gov.au",
+      "query": "site:abs.gov.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "productsafety.gov.au",
+      "query": "site:productsafety.gov.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "safeworkaustralia.gov.au",
+      "query": "site:safeworkaustralia.gov.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "farmonline.com.au",
+      "query": "site:farmonline.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "whichcar.com.au",
+      "query": "site:whichcar.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "agtrader.com.au",
+      "query": "site:agtrader.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "cfmoto.com.au",
+      "query": "site:cfmoto.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "yamaha-motor.com.au",
+      "query": "site:yamaha-motor.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "honda.com.au",
+      "query": "site:honda.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "AU",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "kawasaki.com.au",
+      "query": "site:kawasaki.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "NZ",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "stats.govt.nz",
+      "query": "site:stats.govt.nz (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "NZ",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "nzta.govt.nz",
+      "query": "site:nzta.govt.nz (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "NZ",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "worksafe.govt.nz",
+      "query": "site:worksafe.govt.nz (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "NZ",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "farmersweekly.co.nz",
+      "query": "site:farmersweekly.co.nz (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "NZ",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "ruralnewsgroup.co.nz",
+      "query": "site:ruralnewsgroup.co.nz (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "NZ",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "cfmoto.co.nz",
+      "query": "site:cfmoto.co.nz (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "NZ",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "yamaha-motor.co.nz",
+      "query": "site:yamaha-motor.co.nz (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "NZ",
+      "lang": "en",
+      "region": "Oceania",
+      "domain": "honda.co.nz",
+      "query": "site:honda.co.nz (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America",
+      "domain": "ibge.gov.br",
+      "query": "site:ibge.gov.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America",
+      "domain": "gov.br",
+      "query": "site:gov.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America",
+      "domain": "motociclismoonline.com.br",
+      "query": "site:motociclismoonline.com.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America",
+      "domain": "motonline.com.br",
+      "query": "site:motonline.com.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America",
+      "domain": "canalrural.com.br",
+      "query": "site:canalrural.com.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America",
+      "domain": "yamaha-motor.com.br",
+      "query": "site:yamaha-motor.com.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America",
+      "domain": "honda.com.br",
+      "query": "site:honda.com.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "BR",
+      "lang": "pt",
+      "region": "Latin America",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR quadriciclo OR quadriciclos)",
+      "kind": "site"
+    },
+    {
+      "country": "MX",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "inegi.org.mx",
+      "query": "site:inegi.org.mx (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "MX",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "gob.mx",
+      "query": "site:gob.mx (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "MX",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "amda.mx",
+      "query": "site:amda.mx (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "MX",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "motorpasion.com.mx",
+      "query": "site:motorpasion.com.mx (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "MX",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "autocosmos.com.mx",
+      "query": "site:autocosmos.com.mx (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "MX",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "MX",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "yamaha-motor.com.mx",
+      "query": "site:yamaha-motor.com.mx (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "MX",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "honda.mx",
+      "query": "site:honda.mx (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "AR",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "indec.gob.ar",
+      "query": "site:indec.gob.ar (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "AR",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "acara.org.ar",
+      "query": "site:acara.org.ar (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "AR",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "argentina.gob.ar",
+      "query": "site:argentina.gob.ar (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "AR",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "motor1.com",
+      "query": "site:motor1.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "AR",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "agrofy.com.ar",
+      "query": "site:agrofy.com.ar (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "AR",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "yamaha-motor.com.ar",
+      "query": "site:yamaha-motor.com.ar (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "AR",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "honda.com.ar",
+      "query": "site:honda.com.ar (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CL",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "ine.gob.cl",
+      "query": "site:ine.gob.cl (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CL",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "aduana.cl",
+      "query": "site:aduana.cl (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CL",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "anam.cl",
+      "query": "site:anam.cl (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CL",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "chileautos.cl",
+      "query": "site:chileautos.cl (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CL",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "autocosmos.cl",
+      "query": "site:autocosmos.cl (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CL",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "yamaha-motor.cl",
+      "query": "site:yamaha-motor.cl (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CL",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CO",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "dane.gov.co",
+      "query": "site:dane.gov.co (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CO",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "dian.gov.co",
+      "query": "site:dian.gov.co (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CO",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "andemos.org",
+      "query": "site:andemos.org (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CO",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "publimotos.com",
+      "query": "site:publimotos.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CO",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "autocosmos.com.co",
+      "query": "site:autocosmos.com.co (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CO",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "incolmotos-yamaha.com.co",
+      "query": "site:incolmotos-yamaha.com.co (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "CO",
+      "lang": "es",
+      "region": "Latin America",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+      "kind": "site"
+    },
+    {
+      "country": "ZA",
+      "lang": "en",
+      "region": "Africa",
+      "domain": "statssa.gov.za",
+      "query": "site:statssa.gov.za (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "ZA",
+      "lang": "en",
+      "region": "Africa",
+      "domain": "naamsa.net",
+      "query": "site:naamsa.net (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "ZA",
+      "lang": "en",
+      "region": "Africa",
+      "domain": "sars.gov.za",
+      "query": "site:sars.gov.za (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "ZA",
+      "lang": "en",
+      "region": "Africa",
+      "domain": "farmersweekly.co.za",
+      "query": "site:farmersweekly.co.za (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "ZA",
+      "lang": "en",
+      "region": "Africa",
+      "domain": "agriorbit.com",
+      "query": "site:agriorbit.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "ZA",
+      "lang": "en",
+      "region": "Africa",
+      "domain": "yamaha.co.za",
+      "query": "site:yamaha.co.za (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "ZA",
+      "lang": "en",
+      "region": "Africa",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "AE",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "fcsc.gov.ae",
+      "query": "site:fcsc.gov.ae (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "AE",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "moec.gov.ae",
+      "query": "site:moec.gov.ae (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "AE",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "drivearabia.com",
+      "query": "site:drivearabia.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "AE",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "arabgt.com",
+      "query": "site:arabgt.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "AE",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "AE",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "can-am.brp.com",
+      "query": "site:can-am.brp.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "SA",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "stats.gov.sa",
+      "query": "site:stats.gov.sa (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "SA",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "zatca.gov.sa",
+      "query": "site:zatca.gov.sa (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "SA",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "saso.gov.sa",
+      "query": "site:saso.gov.sa (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "SA",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "arabsauto.com",
+      "query": "site:arabsauto.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "SA",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "arabgt.com",
+      "query": "site:arabgt.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "SA",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "SA",
+      "lang": "ar",
+      "region": "Middle East",
+      "domain": "can-am.brp.com",
+      "query": "site:can-am.brp.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+      "kind": "site"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China",
+      "domain": "customs.gov.cn",
+      "query": "site:customs.gov.cn (ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车)",
+      "kind": "site"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China",
+      "domain": "caam.org.cn",
+      "query": "site:caam.org.cn (ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车)",
+      "kind": "site"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China",
+      "domain": "stats.gov.cn",
+      "query": "site:stats.gov.cn (ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车)",
+      "kind": "site"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China",
+      "domain": "chinamotorworld.com",
+      "query": "site:chinamotorworld.com (ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车)",
+      "kind": "site"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China",
+      "domain": "motorcycle.com.cn",
+      "query": "site:motorcycle.com.cn (ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车)",
+      "kind": "site"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China",
+      "domain": "cfmoto.com",
+      "query": "site:cfmoto.com (ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车)",
+      "kind": "site"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China",
+      "domain": "loncinindustries.com",
+      "query": "site:loncinindustries.com (ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车)",
+      "kind": "site"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China",
+      "domain": "segwaypowersports.com",
+      "query": "site:segwaypowersports.com (ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车)",
+      "kind": "site"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China",
+      "domain": "hisunmotor.com",
+      "query": "site:hisunmotor.com (ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车)",
+      "kind": "site"
+    },
+    {
+      "country": "CN",
+      "lang": "zh",
+      "region": "China",
+      "domain": "kayomoto.com",
+      "query": "site:kayomoto.com (ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车)",
+      "kind": "site"
+    },
+    {
+      "country": "JP",
+      "lang": "ja",
+      "region": "Asia",
+      "domain": "jama.or.jp",
+      "query": "site:jama.or.jp (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
+      "kind": "site"
+    },
+    {
+      "country": "JP",
+      "lang": "ja",
+      "region": "Asia",
+      "domain": "mlit.go.jp",
+      "query": "site:mlit.go.jp (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
+      "kind": "site"
+    },
+    {
+      "country": "JP",
+      "lang": "ja",
+      "region": "Asia",
+      "domain": "customs.go.jp",
+      "query": "site:customs.go.jp (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
+      "kind": "site"
+    },
+    {
+      "country": "JP",
+      "lang": "ja",
+      "region": "Asia",
+      "domain": "webike.net",
+      "query": "site:webike.net (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
+      "kind": "site"
+    },
+    {
+      "country": "JP",
+      "lang": "ja",
+      "region": "Asia",
+      "domain": "autoby.jp",
+      "query": "site:autoby.jp (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
+      "kind": "site"
+    },
+    {
+      "country": "JP",
+      "lang": "ja",
+      "region": "Asia",
+      "domain": "yamaha-motor.co.jp",
+      "query": "site:yamaha-motor.co.jp (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
+      "kind": "site"
+    },
+    {
+      "country": "JP",
+      "lang": "ja",
+      "region": "Asia",
+      "domain": "honda.co.jp",
+      "query": "site:honda.co.jp (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
+      "kind": "site"
+    },
+    {
+      "country": "JP",
+      "lang": "ja",
+      "region": "Asia",
+      "domain": "kawasaki-motors.com",
+      "query": "site:kawasaki-motors.com (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
+      "kind": "site"
+    },
+    {
+      "country": "JP",
+      "lang": "ja",
+      "region": "Asia",
+      "domain": "suzuki.co.jp",
+      "query": "site:suzuki.co.jp (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
+      "kind": "site"
+    },
+    {
+      "country": "IN",
+      "lang": "en",
+      "region": "Asia",
+      "domain": "siam.in",
+      "query": "site:siam.in (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "IN",
+      "lang": "en",
+      "region": "Asia",
+      "domain": "commerce.gov.in",
+      "query": "site:commerce.gov.in (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "IN",
+      "lang": "en",
+      "region": "Asia",
+      "domain": "autocarindia.com",
+      "query": "site:autocarindia.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "IN",
+      "lang": "en",
+      "region": "Asia",
+      "domain": "rushlane.com",
+      "query": "site:rushlane.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "IN",
+      "lang": "en",
+      "region": "Asia",
+      "domain": "polaris.com",
+      "query": "site:polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    },
+    {
+      "country": "IN",
+      "lang": "en",
+      "region": "Asia",
+      "domain": "can-am.brp.com",
+      "query": "site:can-am.brp.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+      "kind": "site"
+    }
+  ],
+  "lex": {
+    "en": [
+      "ATV|UTV|SSV|side-by-side|quad bike",
+      "sales|registrations|market share|imports|exports|retail demand",
+      "new model|launch|dealer|price|recall|regulation|patent|production"
+    ],
+    "de": [
+      "ATV|UTV|Quad|Quads|Side-by-Side",
+      "Zulassung|Absatz|Verkäufe|Marktanteil|Import",
+      "Neuheit|Modell|Händler|Preis|Rückruf|Produktion|Patent"
+    ],
+    "fr": [
+      "ATV|UTV|SSV|quad|quads",
+      "immatriculation|ventes|marché|importation",
+      "nouveau|modèle|concessionnaire|prix|rappel|homologation|production"
+    ],
+    "es": [
+      "ATV|UTV|cuatrimoto|cuatriciclo|quad",
+      "ventas|matriculaciones|mercado|importaciones",
+      "lanzamiento|modelo|distribuidor|precio|retirada|homologación|producción"
+    ],
+    "pt": [
+      "ATV|UTV|quadriciclo|quadriciclos",
+      "vendas|emplacamentos|mercado|importação",
+      "lançamento|modelo|concessionária|preço|recall|produção"
+    ],
+    "pl": [
+      "ATV|UTV|quad|quady|czterokołowce",
+      "rejestracj|sprzedaż|rynek|import",
+      "nowość|model|dealer|cena|homologacja|produkcja"
+    ],
+    "sv": [
+      "ATV|UTV|fyrhjuling|terränghjuling",
+      "registrering|försäljning|marknad|import",
+      "ny modell|återförsäljare|pris|återkallelse|produktion"
+    ],
+    "fi": [
+      "ATV|UTV|mönkijä|mönkijöiden|mönkijät",
+      "rekisteröin|myynti|markkina|tuonti",
+      "uusi|malli|jälleenmyyjä|hinta|takaisinveto|tuotanto"
+    ],
+    "no": [
+      "ATV|UTV|firehjuling|firehjulinger",
+      "registrering|salg|marked|import",
+      "ny modell|forhandler|pris|tilbakekalling|produksjon"
+    ],
+    "da": [
+      "ATV|UTV|quad|firehjuler",
+      "registrering|salg|marked|import",
+      "ny model|forhandler|pris|tilbagekaldelse|produktion"
+    ],
+    "nl": [
+      "ATV|UTV|quad|quads",
+      "registratie|verkoop|markt|import",
+      "nieuw model|dealer|prijs|terugroepactie|productie"
+    ],
+    "cs": [
+      "ATV|UTV|čtyřkolka|čtyřkolky|čtyřkolek",
+      "registrac|prodej|trh|dovoz",
+      "nový model|prodejce|cena|svolávací akce|výroba"
+    ],
+    "sk": [
+      "ATV|UTV|štvorkolka|štvorkolky|štvorkoliek",
+      "registráci|predaj|trh|dovoz",
+      "nový model|predajca|cena|výroba"
+    ],
+    "hu": [
+      "ATV|UTV|quad|kvad",
+      "regisztráció|értékesítés|piac|import",
+      "új modell|kereskedő|ár|visszahívás|gyártás"
+    ],
+    "ro": [
+      "ATV|UTV|quad",
+      "înmatricul|vânzări|piață|import",
+      "model nou|dealer|preț|rechemare|producție"
+    ],
+    "it": [
+      "ATV|UTV|quad|quadriciclo",
+      "immatricolazioni|vendite|mercato|importazioni",
+      "nuovo modello|lancio|concessionario|prezzo|richiamo|produzione"
+    ],
+    "el": [
+      "ATV|UTV|γουρούνα|τετράτροχο",
+      "πωλήσεις|ταξινομήσεις|αγορά|εισαγωγές",
+      "νέο μοντέλο|τιμή|ανάκληση|παραγωγή"
+    ],
+    "tr": [
+      "ATV|UTV|quad",
+      "satış|tescil|pazar|ithalat",
+      "yeni model|bayi|fiyat|geri çağırma|üretim"
+    ],
+    "ru": [
+      "ATV|UTV|квадроцикл|квадроциклы|мотовездеход",
+      "продаж|регистрац|рынок|импорт",
+      "новинк|модель|дилер|цена|отзыв|производств"
+    ],
+    "ar": [
+      "ATV|UTV|مركبات الطرق الوعرة|دراجات رباعية",
+      "مبيعات|تسجيل|سوق|استيراد",
+      "طراز جديد|وكيل|سعر|استدعاء|إنتاج"
+    ],
+    "zh": [
+      "ATV|UTV|SSV|全地形车|沙滩车|农夫车",
+      "销量|注册量|市场份额|进口|出口",
+      "新品|发布|经销商|价格|召回|法规|专利|产能"
+    ],
+    "ja": [
+      "ATV|UTV|四輪バギー|全地形対応車",
+      "販売|登録|市場|輸入",
+      "新型|発売|価格|リコール|生産"
+    ]
+  }
+}

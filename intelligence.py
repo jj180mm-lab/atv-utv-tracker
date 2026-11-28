@@ -191,7 +191,13 @@ def extract_facts(text,url,origin='body'):
 
 COUNTRY_MARKETS={'DE':('Europe',r'\b(?:Germany|German market|Deutschland|deutschen Markt)\b|德国'), 'US':('North America',r'\b(?:United States|U\.S\. market|US market|USA|American market)\b|美国'), 'CA':('North America',r'\b(?:Canada|Canadian market)\b|加拿大'), 'PL':('Europe',r'\b(?:Poland|Polska|polski rynek)\b|波兰'), 'SE':('Europe',r'\b(?:Sweden|Sverige)\b|瑞典'), 'FR':('Europe',r'\bFrance\b|法国'), 'RU':('Russia & CIS',r'\b(?:Russia|Russian market)\b|Россия|России|俄罗斯'), 'AU':('Oceania',r'\bAustralia\b|澳大利亚'), 'BR':('Latin America',r'\b(?:Brazil|Brasil)\b|巴西'), 'MX':('Latin America',r'\b(?:Mexico|México)\b|墨西哥'), 'CN':('China',r'\b(?:China|Chinese market)\b|中国')}
 COUNTRY_MARKETS.update({'GB':('Europe',r'\b(?:United Kingdom|UK market|British market)\b|英国'),'IT':('Europe',r'\b(?:Italy|Italia)\b|意大利'),'ES':('Europe',r'\b(?:Spain|España)\b|西班牙'),'FI':('Europe',r'\b(?:Finland|Suomi)\b|芬兰'),'NO':('Europe',r'\b(?:Norway|Norge)\b|挪威'),'NZ':('Oceania',r'\bNew Zealand\b|新西兰'),'KZ':('Russia & CIS',r'\bKazakhstan\b|Казахстан|哈萨克斯坦'),'AE':('Middle East',r'\b(?:United Arab Emirates|UAE|Dubai)\b|阿联酋'),'SA':('Middle East',r'\bSaudi Arabia\b|沙特阿拉伯'),'JP':('Asia',r'\bJapan\b|日本')})
-SCOPED={'quadwelt.de':('DE','Europe'),'kba.de':('DE','Europe'),'cpsc.gov':('US','North America'),'pzpm.org.pl':('PL','Europe'),'recalls-rappels.canada.ca':('CA','North America')}
+# Explicit country-name clues, not inference from the search edition.
+COUNTRY_MARKETS.update({
+ 'AT':('Europe',r'\b(?:Austria|Österreich)\b|奥地利'), 'CH':('Europe',r'\b(?:Switzerland|Schweiz|Suisse|Svizzera)\b|瑞士'), 'BE':('Europe',r'\b(?:Belgium|Belgique|België)\b|比利时'), 'NL':('Europe',r'\b(?:Netherlands|Nederland)\b|荷兰'), 'IE':('Europe',r'\b(?:Ireland|Irish market)\b|爱尔兰'), 'CZ':('Europe',r'\b(?:Czechia|Czech Republic|Česko|Česku|České republice)\b|捷克'), 'SK':('Europe',r'\b(?:Slovakia|Slovensko|Slovensku)\b|斯洛伐克'), 'HU':('Europe',r'\b(?:Hungary|Magyarország)\b|匈牙利'), 'RO':('Europe',r'\b(?:Romania|România)\b|罗马尼亚'), 'DK':('Europe',r'\b(?:Denmark|Danmark)\b|丹麦'), 'PT':('Europe',r'\bPortugal\b|葡萄牙'), 'GR':('Europe',r'\b(?:Greece|Ελλάδα)\b|希腊'), 'TR':('Asia',r'\b(?:Turkey|Türkiye)\b|土耳其'), 'AR':('Latin America',r'\bArgentina\b|阿根廷'), 'CL':('Latin America',r'\bChile\b|智利'), 'CO':('Latin America',r'\bColombia\b|哥伦比亚'), 'ZA':('Africa',r'\bSouth Africa\b|南非'), 'IN':('Asia',r'\bIndia\b|印度')})
+COUNTRY_MARKETS['SA']=('Middle East',r'\bSaudi Arabia\b|السعودية|沙特阿拉伯')
+COUNTRY_MARKETS['NO']=('Europe',r'\b(?:Norway|Norge)\b|挪威')
+COUNTRY_MARKETS['FI']=('Europe',r'\b(?:Finland|Suomi|Suomessa)\b|芬兰')
+SCOPED={'quadwelt.de':('DE','Europe'),'kba.de':('DE','Europe'),'cpsc.gov':('US','North America'),'pzpm.org.pl':('PL','Europe'),'recalls-rappels.canada.ca':('CA','North America'),'tieto.traficom.fi':('FI','Europe'),'productsafety.gov.au':('AU','Oceania'),'safeworkaustralia.gov.au':('AU','Oceania')}
 
 def market_fields(item,lead=''):
     # Publisher country is distinct from market. Only explicit country mentions and scoped datasets.
@@ -207,7 +213,7 @@ def market_fields(item,lead=''):
         for c,(_,pattern) in COUNTRY_MARKETS.items():
             if re.search(r'(?:market|sales|registrations|recall|sold|available|launch)[^.!?]{0,70}(?:'+pattern+r')|(?:'+pattern+r')[^.!?]{0,35}(?:market|sales|registrations|recall|launch)',lead,re.I):countries.append(c);basis='body_market_context'
     item['market_countries']=sorted(set(countries));item['market_basis']=basis
-    if countries and basis in {'market_scoped_source','body_market_context'}:
+    if countries and basis in {'market_scoped_source','body_market_context','title_country_mention'}:
         item['regions']=sorted({COUNTRY_MARKETS[c][0] for c in countries});item['region_basis']=basis
 
 ROLE_WEIGHTS={'Market':[95,95,30,95],'Pricing':[95,90,20,80],'Distribution':[95,70,10,85],'Product':[85,95,90,85],'Technical':[60,95,95,70],'Quality':[65,85,95,85],'Policy':[85,90,95,90],'Company':[70,75,30,95],'Procurement':[55,50,30,40],'Marketing':[35,40,35,30]}
