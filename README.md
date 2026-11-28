@@ -1,5 +1,5 @@
 # ATV & UTV Tracker V0.1
-全球 ATV / UTV 市场情报试验版。独立实现，与 WAICO Tracker 无关联。
+全球 ATV / UTV 市场情报试验版。。
 
 ## 云端部署（GitHub 免费公共仓库）
 1. 创建 public 仓库 `atv-utv-tracker`，默认分支 main。
