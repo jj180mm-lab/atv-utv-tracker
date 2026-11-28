@@ -216,11 +216,13 @@ def market_fields(item,lead=''):
     if countries and basis in {'market_scoped_source','body_market_context','title_country_mention'}:
         item['regions']=sorted({COUNTRY_MARKETS[c][0] for c in countries});item['region_basis']=basis
 
-ROLE_WEIGHTS={'Market':[95,95,30,95],'Pricing':[95,90,20,80],'Distribution':[95,70,10,85],'Product':[85,95,90,85],'Technical':[60,95,95,70],'Quality':[65,85,95,85],'Policy':[85,90,95,90],'Company':[70,75,30,95],'Procurement':[55,50,30,40],'Marketing':[35,40,35,30]}
-ROLES=['Sales','Product planning','Engineering','Management']
+# Role weights in order: Sales, Product planning, Engineering, Management, Marketing.
+ROLE_WEIGHTS={'Market':[95,95,30,95,80],'Pricing':[95,90,20,80,90],'Distribution':[95,70,10,85,80],'Product':[85,95,90,85,85],'Technical':[60,95,95,70,35],'Quality':[65,85,95,85,30],'Policy':[85,90,95,90,35],'Company':[70,75,30,95,45],'Procurement':[55,50,30,40,40],'Marketing':[65,65,30,65,95]}
+ROLES=['Sales','Product planning','Engineering','Management','Marketing']
 def role_scores(i):
-    cats=i.get('categories',[]); scores={r:max((ROLE_WEIGHTS.get(c,[0]*4)[n] for c in cats),default=0) for n,r in enumerate(ROLES)}
-    if re.search(r'\b(?:race car|race machine|racing|rally|dakar)\b',i['title'],re.I) and 'Technical' not in cats:scores={k:min(v,45) for k,v in scores.items()}
+    cats=i.get('categories',[]); scores={r:max((ROLE_WEIGHTS.get(c,[0]*len(ROLES))[n] for c in cats),default=0) for n,r in enumerate(ROLES)}
+    if re.search(r'\b(?:race car|race machine|racing|rally|dakar)\b',i['title'],re.I) and 'Technical' not in cats:
+        scores={k:(v if k=='Marketing' and 'Marketing' in cats else min(v,45)) for k,v in scores.items()}
     i['role_scores']=scores;i['roles']=[r for r,s in scores.items() if s>=60]
 
 def enrich_one(i,index):

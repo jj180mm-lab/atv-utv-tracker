@@ -1,5 +1,7 @@
 import difflib, html, argparse, concurrent.futures, csv, datetime as dt, email.utils, hashlib, json, pathlib, re, unicodedata, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from intelligence import enrich, extract_facts, role_scores, market_fields, parse_date, google
+from quality import page_rejection, canonical_brands, actual_language, translation_language_ok, diagnostics, EDITORIAL, LISTING_HOSTS
+NOISY_DOMAINS=set()
 ROOT=pathlib.Path(__file__).resolve().parent
 UTC=dt.timezone.utc
 CONFIG=json.loads((ROOT/'config.json').read_text(encoding='utf-8'))
@@ -7,6 +9,21 @@ EXPANSION=json.loads((ROOT/'sources_v05.json').read_text(encoding='utf-8'))
 # Existing custom configuration takes precedence. The expansion is an additive registry.
 _source_keys={(x['domain'],x['country'],x['lang']) for x in CONFIG['sources']}
 CONFIG['sources'] += [x for x in EXPANSION['sources'] if (x['domain'],x['country'],x['lang']) not in _source_keys]
+MARKETING_QUERIES={
+ 'US':'(ATV OR UTV OR SSV OR "side-by-side") ("marketing campaign" OR "brand ambassador" OR "sponsorship agreement" OR "dealer promotion" OR "trade show" OR "test drive event")',
+ 'AU':'(ATV OR UTV OR "quad bike") ("marketing campaign" OR "brand ambassador" OR sponsorship OR "dealer promotion" OR "field days")',
+ 'DE':'(ATV OR UTV OR Quad) (Marketingkampagne OR Werbekampagne OR Markenbotschafter OR Sponsoring OR Messeauftritt OR Händleraktion)',
+ 'FR':'(quad OR ATV OR SSV) ("campagne marketing" OR "ambassadeur de marque" OR sponsoring OR "salon professionnel" OR "offre promotionnelle")',
+ 'PL':'(quad OR ATV OR UTV) ("kampania marketingowa" OR "ambasador marki" OR sponsoring OR targi OR promocja)',
+ 'RU':'(квадроциклы OR мотовездеходы OR UTV) ("рекламная кампания" OR "амбассадор бренда" OR спонсорство OR выставка OR "дилерская акция")',
+ 'CN':'(全地形车 OR 沙滩车 OR ATV OR UTV) (品牌营销 OR 营销活动 OR 品牌代言 OR 品牌推广 OR 展会 OR 试驾活动 OR 整车促销)',
+ 'BR':'(quadriciclo OR UTV OR ATV) ("campanha de marketing" OR "embaixador da marca" OR patrocínio OR feira OR promoção)',
+ 'MX':'(cuatrimoto OR UTV OR ATV) ("campaña de marketing" OR "embajador de marca" OR patrocinio OR feria OR promoción)',
+ 'JP':'(ATV OR UTV OR 四輪バギー) (販促キャンペーン OR ブランドアンバサダー OR スポンサー契約 OR 展示会 OR 試乗会)',
+}
+def marketing_feeds():
+    return [dict(m,query=MARKETING_QUERIES[m['country']],kind='marketing') for m in EXPANSION['markets'] if m['country'] in MARKETING_QUERIES]
+
 def scheduled_feeds(bootstrap=False,at=None):
     at=at or dt.datetime.now(UTC)
     core=CONFIG['feeds']+[x for x in EXPANSION['feeds'] if x['kind']=='discovery']
@@ -14,7 +31,7 @@ def scheduled_feeds(bootstrap=False,at=None):
     # Keep a stable daily quarter per domain-edition. All markets have discovery each run.
     if not bootstrap:extra=[x for x in extra if int(hashlib.sha256((x['domain']+'|'+x['country']+'|'+x['lang']).encode()).hexdigest(),16)%4==at.hour//6]
     seen=set();out=[]
-    for x in core+extra:
+    for x in core+extra+marketing_feeds():
         key=(x['country'],x['lang'],x.get('url') or x['query'])
         if key not in seen:
             seen.add(key);out.append(dict(x,lookback_days=90 if bootstrap else CONFIG['lookback_days']))
@@ -62,7 +79,7 @@ def merge(old,fresh):
         else: byid[i['id']]=i; byurl[i['url']]=i
     return sorted(byid.values(),key=lambda i:i['published'] or i['first_seen'],reverse=True)
 # Translation v3: never publish unchecked legacy machine translations.
-TRANSLATION_REV=4
+TRANSLATION_REV=5
 GLOSSARY={
  'zh':{'Honda':'本田','Yamaha':'雅马哈','Suzuki':'铃木','Kawasaki':'川崎','Polaris':'Polaris','Can-Am':'Can-Am','CFMOTO':'CFMOTO','Massimo':'Massimo','KYMCO':'KYMCO','Arctic Cat':'Arctic Cat','John Deere':'John Deere','Segway':'Segway','ATV':'ATV','UTV':'UTV','SSV':'SSV','SxS':'SxS','RZR':'RZR','Outlander':'Outlander','Pioneer':'Pioneer','Defender':'Defender','Ranger':'Ranger','CFORCE':'CFORCE','UFORCE':'UFORCE','ZFORCE':'ZFORCE','HVAC':'HVAC（冷暖空调）','CVT':'CVT','MSRP':'建议零售价','Inventory':'库存','Safety Recall':'安全召回','recalls':'召回','recall':'召回','Zulassungen':'注册量','flooring extensions':'延长经销商库存融资期限','retail incentives':'零售激励政策','twin-cylinder engine':'双缸发动机','horsepower':'马力','Crew':'Crew（多座版）','Factory Boost':'Factory Boost','Highland':'Highland'},
  'en':{'Zulassungen':'registrations','квадроциклы':'ATVs','全地形车':'ATV','沙滩车':'ATV'} }
@@ -91,6 +108,11 @@ def restore_title(output,protected,original):
 
 MONTHS={'januar':'1','februar':'2','märz':'3','april':'4','mai':'5','juni':'6','juli':'7','august':'8','september':'9','oktober':'10','november':'11','dezember':'12'}
 def template_translation(title,dest):
+    m=re.fullmatch(r'Продажи квадроциклов в России (выросли|снизились)(?: на (\d+(?:[.,]\d+)?)\s*%)?',title,re.I)
+    if m:
+        up=m.group(1).casefold()=='выросли'; suffix=m.group(2)
+        if dest=='zh':return '俄罗斯ATV销量'+('增长' if up else '下降')+((suffix+'%') if suffix else '')
+        if dest=='en':return 'ATV sales in Russia '+('rose' if up else 'fell')+((' by '+suffix+'%') if suffix else '')
     if dest=='zh':
         for pat,fmt in [
             (r'(CFMOTO CFORCE C7 PRO) REVEALED WITH NEW TWIN-CYLINDER ENGINE',r'\1 搭载全新双缸发动机亮相'),
@@ -113,6 +135,9 @@ def template_translation(title,dest):
 
 def prepare_translations(items):
     for i in items:
+        corrected=actual_language(i['title'],i['lang'])
+        if corrected!=i['lang']:
+            i['lang']=corrected;i.pop('translation_rev',None)
         if i.get('translation_rev')!=TRANSLATION_REV:
             i['translations']={i['lang']:i['title']};i['translation_rev']=TRANSLATION_REV;i['translation_status']={}
         i.setdefault('translation_status',{})
@@ -145,7 +170,7 @@ def translate(items):
                     with torch.inference_mode(): generated=model.generate(**inputs,forced_bos_token_id=tok.get_lang_id(dest),max_new_tokens=180,num_beams=2)
                     for i,(_,tokens),t in zip(batch,prepared,tok.batch_decode(generated,skip_special_tokens=True)):
                         result=restore_title(t,tokens,i['title'])
-                        if result and result!=i['title']:
+                        if result and translation_language_ok(result,dest,i['title']):
                             i['translations'][dest]=result;i['translation_status'][dest]='token_checked';validated+=1
                         else:
                             i['translation_status'][dest]='fallback_original';fallback+=1
@@ -183,7 +208,7 @@ MARKET_REAL=r'\b(?:registration\w*|zulassung\w*|sales|market share|retail demand
 CORP_REAL=r'\b(?:financial results|quarterly results|earnings|annual report|revenue|joint venture|manufacturing partner\w*|fertigungspartner|partnership|acquisition|investment|capacity|production|retail demand|inventory financing)\b|财报|制造合作|并购|产能|производств|инвестици'
 SOURCE_REGIONS={'cpsc.gov':'North America','quadwelt.de':'Europe','kba.de':'Europe','pzpm.org.pl':'Europe','ivm-ev.de':'Europe','cfmotousa.com':'North America','atvmag.se':'Europe','recalls-rappels.canada.ca':'North America'}
 SOURCE_ALIASES={'cpsc.gov':'North America','cfmoto usa':'North America','quadwelt':'Europe','quadwelt.de':'Europe'}
-ROLE_MAP={'Market':['Sales','Product planning','Management'],'Pricing':['Sales','Product planning'],'Distribution':['Sales','Management'],'Company':['Management','Sales'],'Product':['Product planning','Engineering','Sales'],'Technical':['Engineering','Product planning'],'Quality':['Engineering','Product planning'],'Policy':['Sales','Engineering'],'Procurement':['Sales'],'Marketing':['Sales']}
+ROLE_MAP={'Market':['Sales','Product planning','Management'],'Pricing':['Sales','Product planning'],'Distribution':['Sales','Management'],'Company':['Management','Sales'],'Product':['Product planning','Engineering','Sales'],'Technical':['Engineering','Product planning'],'Quality':['Engineering','Product planning'],'Policy':['Sales','Engineering'],'Procurement':['Sales'],'Marketing':['Marketing']}
 # Local terminology is scoped to the actual headline. Search locale alone is never geographic evidence.
 LOCAL_VEHICLE=r"mönkij|firehjul|čtyřkol|štvorkol|\bkvad\b|γουρούν|τετράτροχ|مركبات الطرق الوعرة|دراجات رباعية|四輪バギー|全地形対応車|quadricicl|quatricicl|quads?"
 LOCAL_MARKET=r"rekisteröin|myynti|registrering|\bsalg\b|registratie|verkoop|registrac|prodej|registráci|predaj|regisztráció|értékesítés|înmatricul|vânzări|πωλήσεις|ταξινομήσεις|satış|tescil|مبيعات|تسجيل|販売|登録|emplacamento|sprzedaż|rejestrac|försäljning|immatricul|продаж|регистрац|Zulassung|Absatz|Verkäufe|ventas|matricul|vendas|vendite|销量|注册量|市场份额|进口量|出口量"
@@ -192,17 +217,29 @@ LOCAL_CHANNEL=r"jälleenmyyj|återförsäljar|concessionnair|concessionari|conce
 LOCAL_QUALITY=r"takaisinveto|tilbakekalling|tilbagekaldelse|terugroepactie|svolávací akce|visszahívás|rechemare|ανάκληση|geri çağırma|استدعاء|リコール|återkallelse|Rückruf|rappel|richiamo|召回|отзыв"
 LOCAL_POLICY=r"mandatory standard|safety reform|safety standard|homologation|homologacja|homologación|homologação|типовое одобрение|认证标准|强制标准"
 LOCAL_NOISE=r"mopoauto|voiture sans permis|voiturette|microcar|ATV television|ATV channel|ATV network|Austrian television|all-terrain crane|Citroën Ami|Fiat Topolino|Ligier|Aixam|山地自行车|maastopyör|horská kola|horský bicykel|\b(?:bike crash|quad bike crash)\b|нештатн|ДТП|смертельн|ukrad|nehod|tragick|wywrot|smrteln|onnettomuu|ulykke|ulykk|dodelijk|accident mortel|baleset|θανατηφόρ|حادث وفاة"
+# Marketing is a professional role, not a blanket exemption for event noise.
+MARKETING_ACTION=r"\b(?:marketing campaign|advertising campaign|brand campaign|brand ambassador|sponsorship agreement|sponsorship deal|title sponsor|official sponsor|marketing partnership|dealer promotion|retail campaign|test drive event|demo tour|roadshow|trade show|product showcase|customer survey|consumer research|brand positioning|brand strategy|market positioning|field days|marketingkampagne|werbekampagne|markenbotschafter|sponsoring|messeauftritt|händleraktion)\b|campagne (?:marketing|publicitaire)|ambassadeur de marque|salon professionnel|offre promotionnelle|kampania marketingowa|ambasador marki|рекламн\w* кампани\w*|амбассадор\w* бренд\w*|спонсорск\w* (?:контракт|соглашени)\w*|дилерск\w* акци\w*|品牌营销|营销活动|品牌代言|品牌推广|试驾活动|整车促销|品牌战略|用户调研|campanha de marketing|embaixador da marca|campaña de marketing|embajador de marca|patrocínio oficial|patrocinio oficial|販促キャンペーン|ブランドアンバサダー|スポンサー契約|試乗会"
+MARKETING_EXPO=r"\b(?:SEMA|EICMA|Equip Expo|AIMExpo|Intermot|Agritechnica|trade show|exhibition|expo|messe|targi|salon professionnel)\b|展会|博览会|выставк|展示会"
+MARKETING_EXPO_ACTION=r"\b(?:launch\w*|unveil\w*|reveal\w*|announc\w*|showcase\w*|exhibit\w*|present\w*|debut\w*|display\w*|participat\w*)\b|发布|亮相|参展|展示|представ\w*|показ\w*|展示|出展"
+MARKETING_NOISE=r"\b(?:giveaway|club|trail ride|charity ride|race recap|race results|podium|winner|wins|sweeps|strong showings|aftermarket accessories|audio kit)\b|抽奖|俱乐部|赛事成绩"
+def professional_marketing(i,vehicle,model,tier):
+    text=i['title']
+    if not (vehicle or model) or not (i['companies'] or tier in {'official','trade','specialist','data'}):return False
+    if hits(MARKETING_NOISE,text):return False
+    return hits(MARKETING_ACTION,text) or (hits(MARKETING_EXPO,text) and hits(MARKETING_EXPO_ACTION,text) and bool(i['companies']))
+
 def classify(i):
     i.pop('duplicate_of',None);i.pop('related_sources',None)
     if 'query_regions' not in i: i['query_regions']=list(i.get('regions',[]))
     text=i['title']; source=source_info(i);tier=source.get('tier','general')
     i['source_tier']=tier;i['source_search_edition']=source.get('country');i['source_country']=source.get('country') if len({x['country'] for x in CONFIG['sources'] if x['domain']==source.get('domain')})<=1 else None
-    i['companies']=list(dict.fromkeys(w for w in CONFIG['companies'] if match(text,w)))
+    i['companies']=canonical_brands(w for w in CONFIG['companies'] if match(text,w))
     model=hits(MODELS,text) or hits(r'\b(?:cforce|uforce|zforce)\w*|\b(?:x-bow arrow|ranger nordic|cfmoto cforce)\b',text);vehicle=hits(VEHICLE,text) or hits(LOCAL_VEHICLE,text)
     corp=hits(CORP_REAL,text) and any(x in i['companies'] for x in ['Polaris','BRP','CFMOTO','Massimo'])
     cats=[k for k,words in CONFIG['categories'].items() if any(match(text,w) for w in words)]
-    if (hits(MARKET_REAL,text) or hits(LOCAL_MARKET,text)) and 'Market' not in cats:cats.append('Market')
-    if not (hits(MARKET_REAL,text) or hits(LOCAL_MARKET,text)) and 'Market' in cats:cats.remove('Market')
+    market_signal=hits(MARKET_REAL+'|'+LOCAL_MARKET+r'|\bmarket (?:report|analysis|study|size|research|trend\w*)\b',text)
+    if market_signal and 'Market' not in cats:cats.append('Market')
+    if not market_signal and 'Market' in cats:cats.remove('Market')
     if vehicle or model:
         for pat,cat in [(LOCAL_PRODUCT,'Product'),(LOCAL_QUALITY,'Quality'),(LOCAL_POLICY,'Policy')]:
             if hits(pat,text) and cat not in cats:cats.append(cat)
@@ -211,10 +248,13 @@ def classify(i):
     if hits(CORP_REAL,text) and 'Company' not in cats:cats.append('Company')
     if hits(r'\b(?:flooring extensions|retail incentives)\b',text):cats=list(dict.fromkeys(cats+['Distribution','Pricing']));cats=[x for x in cats if x!='Product']
     if hits(r'\b(?:manufacturing partner|fertigungspartner)\w*',text):cats=list(dict.fromkeys(cats+['Company']))
-    if model and hits(r'\b(?:announc\w*|reveal\w*|unveil\w*|launch\w*|debut\w*|release\w*)\b',text):cats=list(dict.fromkeys(cats+['Product']))
+    if (model or (vehicle and i['companies'])) and hits(r'\b(?:announc\w*|reveal\w*|unveil\w*|launch\w*|debut\w*|release\w*)\b',text):cats=list(dict.fromkeys(cats+['Product']))
     if hits(r'\b(?:twin-cylinder|dual-cylinder|engine|patent)\b',text) and (model or vehicle):cats=list(dict.fromkeys(cats+['Technical']))
     if hits(r'\bzulassung\w*',text) and 'Policy' in cats and not hits(r'\b(?:regulation|homologation|certification)\b',text):cats.remove('Policy')
     if hits(RECALL+'|'+LOCAL_QUALITY,text):cats=list(dict.fromkeys(cats+['Quality']))
+    marketing=professional_marketing(i,vehicle,model,tier)
+    cats=[c for c in cats if c!='Marketing']
+    if marketing:cats.append('Marketing')
     i['categories']=cats or ['Other'];i['roles']=sorted({r for c in cats for r in ROLE_MAP.get(c,[])})
     i['regions']=[k for k,v in GEOS.items() if hits(v,text)] or ['Unknown'];i['region_basis']='title' if i['regions']!=['Unknown'] else 'unknown'
     d=(i.get('source_domain') or source.get('domain') or '').lower(); name=i.get('source','').lower()
@@ -222,24 +262,31 @@ def classify(i):
     if i['regions']==['Unknown'] and scoped and (hits(RECALL,text) or hits(MARKET_REAL,text) or 'cfmoto' in name):i['regions']=[scoped];i['region_basis']='market_scoped_source'
     i['facts']=[m.group().strip() for m in re.finditer(r'(?:[$€£¥]\s*\d+(?:[,.]\d+)*(?:\s*(?:billion|million|thousand|bn))?|\b\d+(?:[,.]\d+)*\s*(?:cc|cm³|kWh|kW|hp|horsepower|Nm|%|units|tys\.\s*zł)\b)',text,re.I)]
     i['reason']='';i['score']=0
+    rejected=page_rejection(i)
+    if rejected:i['reason']=rejected;return False
     if hits(r'\b(?:boat holdings|boat manufacturer|pontoon boats?|marine division|boat business|marine acquisition|watercraft)\b',text) and not (vehicle or model):i['reason']='unrelated_business';return False
     if (hits(OUTSIDE,text) or hits(r"\b(?:ATV television|ATV channel|ATV network|microcar|Citroën Ami|Fiat Topolino)\b",text) or hits(LOCAL_NOISE,text) and not hits(RECALL+'|'+LOCAL_QUALITY+'|'+LOCAL_POLICY,text)) or not (vehicle or model or corp):i['reason']='outside_product_scope';return False
     if hits(NEGATIVE,text) and not (hits(RECALL+'|'+LOCAL_QUALITY+'|'+LOCAL_POLICY,text) and (vehicle or model)):i['reason']='incident_or_out_of_scope';return False
     if hits(STATIC,text) and not hits(r'\b(?:launch\w*|unveil\w*|recall\w*|announc\w*|price cut|price increase)\b',text):i['reason']='static_page';return False
     if hits(r'\b(?:five[- ]driver lineup|race driver lineup|announce\w*.*driver lineup|rally driver lineup)\b',text) and not hits(r'\b(?:new platform|engine|horsepower|hp|new model)\b',text):i['reason']='race_team_only';return False
-    if hits(RACE_RESULT,text) and not hits(r'\b(?:unveil\w*|launch\w*|new platform|patent|engine|horsepower|hp)\b',text):i['reason']='race_result';return False
-    useful=set(cats)-{'Marketing','Other'}
+    if hits(RACE_RESULT,text) and not marketing and not hits(r'\b(?:unveil\w*|launch\w*|new platform|patent|engine|horsepower|hp)\b',text):i['reason']='race_result';return False
+    useful=set(cats)-{'Other'}
     if 'Pricing' in useful and hits(r'\b(?:black friday|accessories|aftermarket|youtube)\b',text) and not hits(r'\b(?:MSRP|whole vehicle|vehicle discount|vehicle rebate)\b',text): useful.remove('Pricing')
     if event_key(i) and i['facts'] and not useful:
         cats=list(dict.fromkeys(cats+['Technical']));i['categories']=cats;i['roles']=sorted({r for c in cats for r in ROLE_MAP.get(c,[])});useful={'Technical'}
-    if not useful or not (hits(EVENT+'|'+LOCAL_MARKET+'|'+LOCAL_PRODUCT+'|'+LOCAL_QUALITY+'|'+LOCAL_POLICY,text) or (event_key(i) and i['facts'])):i['reason']='no_professional_event';return False
-    if hits(LOW,text) and not (useful & {'Market','Company','Quality','Policy','Procurement','Technical'} or ('Product' in useful and hits(r'\b(?:launch\w*|unveil\w*|lineup|new model)\b',text))):i['reason']='consumer_or_event_noise';return False
-    weights={'Market':48,'Company':46,'Product':44,'Technical':44,'Quality':46,'Policy':45,'Pricing':36,'Distribution':42,'Procurement':28}
+    if not useful or not (marketing or hits(EVENT+'|'+LOCAL_MARKET+'|'+LOCAL_PRODUCT+'|'+LOCAL_QUALITY+'|'+LOCAL_POLICY,text) or market_signal or (event_key(i) and i['facts'])):i['reason']='no_professional_event';return False
+    if hits(LOW,text) and not marketing and not (useful & {'Market','Company','Quality','Policy','Procurement','Technical'} or ('Product' in useful and hits(r'\b(?:launch\w*|unveil\w*|lineup|new model)\b',text))):i['reason']='consumer_or_event_noise';return False
+    weights={'Market':48,'Company':46,'Product':44,'Technical':44,'Quality':46,'Policy':45,'Pricing':36,'Distribution':42,'Procurement':28,'Marketing':43}
     score=20+{'official':12,'regulator':15,'data':15,'trade':12,'specialist':8,'general':0}.get(tier,0)+max(weights.get(k,0) for k in useful)+min(8,(len(useful)-1)*4)
     score+=5 if i['companies'] or model else 0;score+=8 if i['facts'] else 0
     if hits(r'\b(?:forecast|by 20\d\d)\b',text) and not hits(r'\b(?:registration|sales figures)\b',text):score-=10
     if hits(r'\b(?:race machine|race car|racing)\b',text):score-=8
-    i['score']=min(100,score);i['reason']='accepted' if score>=60 else 'low_score';return score>=60
+    # Observed listing-heavy domains are downweighted only for weak non-editorial signals.
+    # Clear market reports, product launches, safety recalls and official policy are exempt.
+    host=(i.get('source_domain') or source.get('domain') or '').lower()
+    if (host in NOISY_DOMAINS or any(host==d or host.endswith('.'+d) for d in LISTING_HOSTS)) and not marketing and not hits(EDITORIAL+'|'+LOCAL_PRODUCT+'|'+LOCAL_QUALITY+'|'+LOCAL_POLICY+r'|\b(?:launch\w*|unveil\w*|reveal\w*|announc\w*)\b',text):
+        score-=8
+    i['score']=max(0,min(100,score));i['reason']='accepted' if score>=60 else 'low_score';return score>=60
 
 def event_key(i):
     t=i['title'].casefold()
@@ -281,21 +328,22 @@ def main():
     old=json.loads((ROOT/'data/archive.json').read_text(encoding='utf-8')); fresh=[]; logs=[]
     try: previous=json.loads((ROOT/'site/items.json').read_text(encoding='utf-8')).get('report',{})
     except (OSError,ValueError): previous={}
+    NOISY_DOMAINS.clear();NOISY_DOMAINS.update(x['domain'] for x in previous.get('quality',{}).get('sources',[]) if x.get('review'))
     bootstrap=args.backfill or not previous.get('backfill_complete',False)
     feeds=scheduled_feeds(bootstrap)
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
         for rows,log in pool.map(fetch,feeds): fresh.extend(rows); logs.append(log); print(log,flush=True)
     items=merge(old,fresh)
-    prepare_translations(items)
     if args.retry_translation:
         for i in items:
-            i['translation_status']={k:v for k,v in i['translation_status'].items() if v!='fallback_original'}
+            i['translation_status']={k:v for k,v in i.get('translation_status',{}).items() if v!='fallback_original'}
     candidates=event_dedupe([i for i in items if i.get('title') and urllib.parse.urlsplit(i.get('url','')).scheme in ('http','https') and urllib.parse.urlsplit(i.get('url','')).hostname and classify(i)])
     accepted=candidates
+    prepare_translations(accepted)
     detail_status=enrich(accepted)
     status={'processed':0,'error':'disabled'} if args.no_translate else translate(sorted(accepted,key=lambda i:i.get('event_published') or i.get('first_seen',''),reverse=True))
     old_ids={i['id'] for i in old}
-    report={'updated':now(),'new':sum(i['id'] not in old_ids for i in accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'0.5','backfill':bootstrap,'backfill_complete':(previous.get('backfill_complete',False) or (bootstrap and bool(logs) and sum(l['status']=='ok' for l in logs)/len(logs)>=0.8)), 'coverage':{'configured_markets':len(EXPANSION['markets']),'candidate_targets':len(CONFIG['sources']),'candidate_domains':len({x['domain'] for x in CONFIG['sources']}),'publishers_with_accepted_items':len({i.get('source_domain') or i.get('source') for i in accepted}),'market_countries_with_evidence':sorted({c for i in accepted for c in i.get('market_countries',[])}),'source_countries_with_items':sorted({i['source_country'] for i in accepted if i.get('source_country')})},'enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh','en')) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh','en')) for i in accepted),'site_url':args.site_url}
+    report={'updated':now(),'new':sum(i['id'] not in old_ids for i in accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'0.6','quality':diagnostics(items,accepted,logs,fresh),'backfill':bootstrap,'backfill_complete':(previous.get('backfill_complete',False) or (bootstrap and bool(logs) and sum(l['status']=='ok' for l in logs)/len(logs)>=0.8)), 'coverage':{'configured_markets':len(EXPANSION['markets']),'candidate_targets':len(CONFIG['sources']),'candidate_domains':len({x['domain'] for x in CONFIG['sources']}),'publishers_with_accepted_items':len({i.get('source_domain') or i.get('source') for i in accepted}),'market_countries_with_evidence':sorted({c for i in accepted for c in i.get('market_countries',[])}),'source_countries_with_items':sorted({i['source_country'] for i in accepted if i.get('source_country')})},'enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh','en')) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh','en')) for i in accepted),'site_url':args.site_url}
     dump(ROOT/'data/archive.json',items); publish(accepted,report); print(json.dumps(report,ensure_ascii=False),flush=True)
     if not any(log['status']=='ok' for log in logs): print('WARNING: all feeds failed; previous data retained.',flush=True)
 if __name__=='__main__': main()
