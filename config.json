@@ -1,0 +1,347 @@
+{
+  "lookback_days": 7,
+  "max_translation_items": 160,
+  "feeds": [
+    {
+      "region": "Global",
+      "lang": "en",
+      "country": "US",
+      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+    },
+    {
+      "region": "North America",
+      "lang": "en",
+      "country": "CA",
+      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+    },
+    {
+      "region": "Europe",
+      "lang": "en",
+      "country": "GB",
+      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+    },
+    {
+      "region": "Oceania",
+      "lang": "en",
+      "country": "AU",
+      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+    },
+    {
+      "region": "Oceania",
+      "lang": "en",
+      "country": "NZ",
+      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+    },
+    {
+      "region": "Africa",
+      "lang": "en",
+      "country": "ZA",
+      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+    },
+    {
+      "region": "Middle East",
+      "lang": "en",
+      "country": "AE",
+      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+    },
+    {
+      "region": "Asia",
+      "lang": "en",
+      "country": "IN",
+      "query": "\"all-terrain vehicle\" OR \"utility terrain vehicle\" OR \"side-by-side vehicle\" OR (ATV OR UTV OR SxS) (off-road OR powersports OR quad OR \"side-by-side\")"
+    },
+    {
+      "region": "North America",
+      "lang": "en",
+      "country": "US",
+      "query": "(Polaris OR \"Can-Am\" OR CFMOTO OR \"Arctic Cat\" OR Yamaha OR Kawasaki OR Honda OR Segway OR Suzuki) (ATV OR UTV OR \"side-by-side\" OR quad)"
+    },
+    {
+      "region": "North America",
+      "lang": "fr",
+      "country": "CA",
+      "query": "quad OR \"véhicule tout-terrain\" OR \"véhicule côte à côte\" (VTT OR Polaris OR Can-Am OR CFMOTO)"
+    },
+    {
+      "region": "Europe",
+      "lang": "de",
+      "country": "DE",
+      "query": "(Quad OR ATV OR UTV OR Side-by-Side) (Geländefahrzeug OR Zulassung OR CFMOTO OR Polaris OR Markt OR Händler)"
+    },
+    {
+      "region": "Europe",
+      "lang": "fr",
+      "country": "FR",
+      "query": "(quad OR SSV OR UTV) (tout-terrain OR Polaris OR CFMOTO OR immatriculations OR marché OR concessionnaire)"
+    },
+    {
+      "region": "Europe",
+      "lang": "pl",
+      "country": "PL",
+      "query": "quad OR quady OR \"pojazd terenowy\" (ATV OR UTV OR CFMOTO OR Polaris)"
+    },
+    {
+      "region": "Europe",
+      "lang": "sv",
+      "country": "SE",
+      "query": "fyrhjuling OR fyrhjulingar OR terränghjuling OR (ATV OR UTV) (Polaris OR CFMOTO OR försäljning)"
+    },
+    {
+      "region": "Europe",
+      "lang": "es",
+      "country": "ES",
+      "query": "cuadriciclo OR \"quad todoterreno\" OR (ATV OR UTV) (Polaris OR CFMOTO OR mercado)"
+    },
+    {
+      "region": "Europe",
+      "lang": "it",
+      "country": "IT",
+      "query": "quadriciclo OR \"quad fuoristrada\" OR (ATV OR UTV) (Polaris OR CFMOTO OR mercato)"
+    },
+    {
+      "region": "Russia & CIS",
+      "lang": "ru",
+      "country": "RU",
+      "query": "квадроцикл OR квадроциклы OR мотовездеход OR мотовездеходы OR (UTV OR SSV) (вездеход OR CFMOTO OR Polaris)"
+    },
+    {
+      "region": "Russia & CIS",
+      "lang": "ru",
+      "country": "KZ",
+      "query": "квадроцикл OR квадроциклы OR мотовездеход OR мотовездеходы OR (UTV OR SSV) (вездеход OR CFMOTO OR Polaris)"
+    },
+    {
+      "region": "China",
+      "lang": "zh",
+      "country": "CN",
+      "query": "全地形车 OR 沙滩车 OR 农夫车 OR (ATV OR UTV) (春风动力 OR 全地形 OR 越野)"
+    },
+    {
+      "region": "Latin America",
+      "lang": "pt",
+      "country": "BR",
+      "query": "quadriciclo OR quadriciclos OR (UTV OR ATV) (Polaris OR CFMOTO OR \"fora de estrada\")"
+    },
+    {
+      "region": "Latin America",
+      "lang": "es",
+      "country": "MX",
+      "query": "cuatrimoto OR cuatrimotos OR (UTV OR ATV) (Polaris OR CFMOTO OR todoterreno)"
+    },
+    {
+      "region": "Asia",
+      "lang": "ja",
+      "country": "JP",
+      "query": "四輪バギー OR 全地形対応車 OR (ATV OR UTV) (ヤマハ OR ホンダ OR オフロード)"
+    },
+    {
+      "region": "Middle East",
+      "lang": "ar",
+      "country": "SA",
+      "query": "\"دراجة رباعية\" OR \"مركبات لجميع التضاريس\" OR (ATV OR UTV) (بولاريس OR كان آم)"
+    }
+  ],
+  "companies": [
+    "Polaris",
+    "Can-Am",
+    "BRP",
+    "CFMOTO",
+    "春风动力",
+    "Segway",
+    "Honda",
+    "Yamaha",
+    "Kawasaki",
+    "Suzuki",
+    "Kymco",
+    "TGB",
+    "Linhai",
+    "Hisun",
+    "Arctic Cat",
+    "STELS",
+    "Русская механика",
+    "AODES",
+    "Odes",
+    "GOES",
+    "Loncin",
+    "Voge",
+    "Kayo",
+    "Access Motor",
+    "Aeon",
+    "Textron",
+    "John Deere",
+    "Kubota",
+    "Massimo",
+    "Tracker Off Road"
+  ],
+  "categories": {
+    "Market": [
+      "sales",
+      "registration",
+      "registrations",
+      "market share",
+      "imports",
+      "exports",
+      "deliveries",
+      "volume",
+      "sales figures",
+      "销量",
+      "注册量",
+      "进口量",
+      "出口量",
+      "市场份额",
+      "продажи",
+      "регистрац",
+      "импорт",
+      "ventes",
+      "immatriculation",
+      "Zulassung",
+      "Verkäufe",
+      "sprzedaż",
+      "rejestrac",
+      "försäljning",
+      "ventas",
+      "matriculaciones",
+      "vendas",
+      "vendite",
+      "販売"
+    ],
+    "Product": [
+      "launch",
+      "unveil",
+      "new model",
+      "model year",
+      "engine",
+      "horsepower",
+      "specification",
+      "electric",
+      "发布",
+      "新车",
+      "排量",
+      "动力",
+      "новинк",
+      "новая модель",
+      "двигатель",
+      "lancement",
+      "nouveau modèle",
+      "Neues Modell",
+      "silnik",
+      "lançamento",
+      "nueva versión"
+    ],
+    "Pricing": [
+      "price",
+      "pricing",
+      "msrp",
+      "discount",
+      "rebate",
+      "promotion",
+      "clearance",
+      "价格",
+      "售价",
+      "促销",
+      "折扣",
+      "цен",
+      "скидк",
+      "prix",
+      "Preis",
+      "cena",
+      "precio",
+      "preço"
+    ],
+    "Distribution": [
+      "dealer",
+      "dealership",
+      "distributor",
+      "retailer",
+      "network",
+      "showroom",
+      "经销商",
+      "代理商",
+      "渠道",
+      "дилер",
+      "дистрибьютор",
+      "concessionnaire",
+      "Händler",
+      "dystrybutor",
+      "concesionario",
+      "revendedor"
+    ],
+    "Company": [
+      "earnings",
+      "revenue",
+      "investment",
+      "funding",
+      "acquisition",
+      "factory",
+      "partnership",
+      "production",
+      "financial results",
+      "财报",
+      "投资",
+      "并购",
+      "工厂",
+      "产能",
+      "производств",
+      "инвестици",
+      "usine",
+      "financement",
+      "Unternehmen",
+      "fábrica"
+    ],
+    "Policy": [
+      "regulation",
+      "tariff",
+      "import duty",
+      "certification",
+      "road legal",
+      "homologation",
+      "subsidy",
+      "legislation",
+      "政策",
+      "法规",
+      "关税",
+      "认证",
+      "пошлин",
+      "сертификац",
+      "réglementation",
+      "homologation",
+      "Zulassung",
+      "arancel"
+    ],
+    "Marketing": [
+      "expo",
+      "show",
+      "racing",
+      "race",
+      "rally",
+      "event",
+      "sponsor",
+      "exhibition",
+      "展会",
+      "赛事",
+      "营销",
+      "выставк",
+      "гонк",
+      "salon",
+      "Messe",
+      "targi",
+      "feria"
+    ],
+    "Quality": [
+      "recall",
+      "safety notice",
+      "defect",
+      "fire hazard",
+      "repair campaign",
+      "召回",
+      "故障",
+      "安全通报",
+      "отзыв",
+      "дефект",
+      "rappel",
+      "Rückruf",
+      "recall",
+      "retirada"
+    ]
+  }
+}
