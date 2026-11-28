@@ -543,7 +543,8 @@
       "editions": [
         "CL",
         "CO",
-        "ES"
+        "ES",
+        "MX"
       ],
       "source_domain": "www.polaris.com",
       "query_regions": [
@@ -2312,15 +2313,6 @@
       "facts": [],
       "reason": "accepted",
       "score": 81,
-      "related_sources": [
-        {
-          "title": "Yamaha Motor and John Deere Announce Collaboration on Future Side-by-Side Vehicles",
-          "source": "UTV Action Magazine",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFVFdklPUUgyQ0ZaOGQ5NWdlbmJydGtmLU5JRjVMOEVEdjN4cl9aWWZ0RXFpeURjOFNGVmJkVElyUXBQbElGUE9PYmZBRGxJNzlmc09JWlhkQ2VpUDBEak9RbEhQeTFlU3ZyMWhDSWt2R0tfdlN6LTlzQVRmLWwwamdOSEVGUF93Vm02RFV0WHBOX1BMdnlKaUdDRFROSEZ1N1RVRWdleUVEaDNx?oc=5",
-          "published": "2026-10-06T07:00:00+00:00",
-          "facts": []
-        }
-      ],
       "market_countries": [],
       "market_basis": "unknown",
       "role_scores": {
@@ -2336,7 +2328,16 @@
         "reason": "outside recent window or run budget"
       },
       "event_published": "2026-10-06T07:00:00+00:00",
-      "date_basis": "feed"
+      "date_basis": "feed",
+      "related_sources": [
+        {
+          "title": "Yamaha Motor and John Deere Announce Collaboration on Future Side-by-Side Vehicles",
+          "source": "UTV Action Magazine",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFVFdklPUUgyQ0ZaOGQ5NWdlbmJydGtmLU5JRjVMOEVEdjN4cl9aWWZ0RXFpeURjOFNGVmJkVElyUXBQbElGUE9PYmZBRGxJNzlmc09JWlhkQ2VpUDBEak9RbEhQeTFlU3ZyMWhDSWt2R0tfdlN6LTlzQVRmLWwwamdOSEVGUF93Vm02RFV0WHBOX1BMdnlKaUdDRFROSEZ1N1RVRWdleUVEaDNx?oc=5",
+          "published": "2026-10-06T07:00:00+00:00",
+          "facts": []
+        }
+      ]
     },
     {
       "id": "9f24b5b764310f110c5dc4c6",
@@ -3595,6 +3596,73 @@
       "related_sources": []
     },
     {
+      "id": "9fd11d222b5a7eb5750d75f7",
+      "title": "Około 120 ratowników z całej Polski, psy poszukiwawcze, drony, quady i specjalistyczny sprzęt. Gmina Stary Sącz stała się miejscem dużych ćwiczeń ratowniczych!",
+      "lang": "pl",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNbEVmc1ZZTkx1WjlzaDFRaXBJaWhZT3hJdTJKSkFkb01KYTdDNW5SZlZaQVMzZThvNjV5VjN6aVhJTEdqYVpZaFdJZVhxbnkyLTlRenJVa2VpTEVWUHY1cThTYW1vMUpuV0hFUTB4Zk9UWThtYWpCemZBaTNNeThOY1Z0YUlmN3hzS0hYaXh1NGc5aWE5ZThWNFhHR1l3QmFERF8tWlJIemlyQzBHZDhrWGFNRFZiQ2V2R09DcmZYZUF4Z25Lb0FNbkhUS0JMZGRDM2kzbHpocXg2TkQtMGljYTB4VS0wcURjMHFwTmc1eUJsZW9lSm9RUG9yU0tIMFliSlBHSGpJaER0dzhHbmllckxaWTF4US1XVVFfRUxDYw?oc=5",
+      "source": "Gmina Stary Sącz",
+      "published": "2026-11-27T11:41:00+00:00",
+      "first_seen": "2026-11-28T20:32:09+00:00",
+      "regions": [
+        "Unknown"
+      ],
+      "editions": [
+        "PL"
+      ],
+      "source_domain": "starysacz.um.gov.pl",
+      "query_regions": [
+        "Europe"
+      ],
+      "query_kinds": [
+        "site"
+      ],
+      "translations": {
+        "pl": "Około 120 ratowników z całej Polski, psy poszukiwawcze, drony, quady i specjalistyczny sprzęt. Gmina Stary Sącz stała się miejscem dużych ćwiczeń ratowniczych!",
+        "zh": "周围120来自波兰的救援人员,搜索狗,无人机,Quady和专业设备。",
+        "en": "Around 120 rescuers from all over Poland, search dogs, drones, quady and specialized equipment."
+      },
+      "source_tier": "data",
+      "source_search_edition": "PL",
+      "source_country": "PL",
+      "companies": [],
+      "categories": [
+        "Procurement"
+      ],
+      "roles": [],
+      "region_basis": "unknown",
+      "facts": [],
+      "reason": "accepted",
+      "score": 63,
+      "related_sources": [],
+      "translation_rev": 5,
+      "translation_status": {
+        "zh": "token_checked",
+        "en": "token_checked"
+      },
+      "market_countries": [],
+      "market_basis": "unknown",
+      "role_scores": {
+        "Sales": 55,
+        "Product planning": 50,
+        "Engineering": 30,
+        "Management": 40,
+        "Marketing": 40
+      },
+      "enrichment": {
+        "revision": 4,
+        "status": "body_extracted",
+        "checked": "2026-11-28T20:32:15+00:00",
+        "article_url": "https://starysacz.um.gov.pl/aktualnosci/okolo-120-ratownikow-z-calej-polski-psy-poszukiwawcze-drony-quady-i-specjalistyczny-sprzet-gmina-stary-sacz-stala-sie-miejscem-duzych-cwiczen-ratowniczych",
+        "article_published": "2026-11-27T12:41:00+00:00",
+        "facts": [],
+        "reason": "",
+        "market_countries": [],
+        "market_basis": "unknown"
+      },
+      "event_published": "2026-11-27T12:41:00+00:00",
+      "date_basis": "publisher"
+    },
+    {
       "id": "7064ebdb2d3f77ce09c3bb80",
       "title": "Lubliniec: OSP otrzymała quad ratowniczy Polaris za 100 tys. zł",
       "lang": "pl",
@@ -4834,7 +4902,6 @@
       "facts": [],
       "reason": "accepted",
       "score": 77,
-      "related_sources": [],
       "market_countries": [],
       "market_basis": "unknown",
       "role_scores": {
@@ -4850,24 +4917,25 @@
         "reason": "outside recent window or run budget"
       },
       "event_published": "2026-08-31T07:00:00+00:00",
-      "date_basis": "feed"
+      "date_basis": "feed",
+      "related_sources": []
     }
   ],
   "report": {
-    "updated": "2026-11-28T11:14:49+00:00",
-    "new": 0,
-    "total": 65,
-    "raw_total": 5452,
-    "excluded": 5387,
+    "updated": "2026-11-28T20:32:24+00:00",
+    "new": 1,
+    "total": 66,
+    "raw_total": 5651,
+    "excluded": 5585,
     "version": "0.6",
     "quality": {
       "reasons": {
-        "no_professional_event": 595,
-        "outside_product_scope": 4462,
-        "transaction_listing": 221,
+        "outside_product_scope": 4655,
+        "no_professional_event": 599,
+        "transaction_listing": 222,
         "marketplace_non_event": 34,
         "static_page": 18,
-        "accepted": 65,
+        "accepted": 66,
         "incident_or_out_of_scope": 11,
         "race_result": 9,
         "near_duplicate": 16,
@@ -4967,11 +5035,11 @@
         },
         {
           "domain": "www.polaris.com",
-          "candidates": 301,
+          "candidates": 312,
           "accepted": 2,
           "listings": 3,
           "duplicates": 2,
-          "acceptance_rate": 0.007,
+          "acceptance_rate": 0.006,
           "listing_rate": 0.01,
           "review": false
         },
@@ -4996,6 +5064,16 @@
           "review": false
         },
         {
+          "domain": "lonestardelrio.dz.cfmotousa.com",
+          "candidates": 2,
+          "accepted": 0,
+          "listings": 2,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 1.0,
+          "review": false
+        },
+        {
           "domain": "hallstrussville.dz.cfmotousa.com",
           "candidates": 2,
           "accepted": 0,
@@ -5007,7 +5085,7 @@
         },
         {
           "domain": "powersportsbusiness.com",
-          "candidates": 137,
+          "candidates": 138,
           "accepted": 5,
           "listings": 1,
           "duplicates": 5,
@@ -5027,7 +5105,7 @@
         },
         {
           "domain": "www.maaseuduntulevaisuus.fi",
-          "candidates": 76,
+          "candidates": 77,
           "accepted": 0,
           "listings": 1,
           "duplicates": 0,
@@ -5057,22 +5135,12 @@
         },
         {
           "domain": "www.gov.pl",
-          "candidates": 31,
+          "candidates": 32,
           "accepted": 0,
           "listings": 1,
           "duplicates": 0,
           "acceptance_rate": 0.0,
-          "listing_rate": 0.032,
-          "review": false
-        },
-        {
-          "domain": "lonestardelrio.dz.cfmotousa.com",
-          "candidates": 1,
-          "accepted": 0,
-          "listings": 1,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 1.0,
+          "listing_rate": 0.031,
           "review": false
         },
         {
@@ -5097,11 +5165,11 @@
         },
         {
           "domain": "www.yamaha-motor.eu",
-          "candidates": 345,
+          "candidates": 365,
           "accepted": 3,
           "listings": 0,
           "duplicates": 0,
-          "acceptance_rate": 0.009,
+          "acceptance_rate": 0.008,
           "listing_rate": 0.0,
           "review": false
         },
@@ -5126,8 +5194,8 @@
           "review": false
         },
         {
-          "domain": "tengrinews.kz",
-          "candidates": 100,
+          "domain": "www.schweizerbauer.ch",
+          "candidates": 127,
           "accepted": 0,
           "listings": 0,
           "duplicates": 0,
@@ -5136,7 +5204,27 @@
           "review": false
         },
         {
-          "domain": "www.schweizerbauer.ch",
+          "domain": "www.quattroruote.it",
+          "candidates": 106,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.arcticcat.com",
+          "candidates": 101,
+          "accepted": 1,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.01,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "tengrinews.kz",
           "candidates": 100,
           "accepted": 0,
           "listings": 0,
@@ -5176,28 +5264,8 @@
           "review": false
         },
         {
-          "domain": "www.arcticcat.com",
-          "candidates": 99,
-          "accepted": 1,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.01,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
           "domain": "www.kawasaki.com",
-          "candidates": 89,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
-          "domain": "www.quattroruote.it",
-          "candidates": 81,
+          "candidates": 90,
           "accepted": 0,
           "listings": 0,
           "duplicates": 0,
@@ -5216,8 +5284,18 @@
           "review": false
         },
         {
+          "domain": "www.1000ps.at",
+          "candidates": 73,
+          "accepted": 2,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.027,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "www.scb.se",
-          "candidates": 67,
+          "candidates": 69,
           "accepted": 0,
           "listings": 0,
           "duplicates": 0,
@@ -5266,8 +5344,28 @@
           "review": false
         },
         {
+          "domain": "www.yamaha-motor.com.au",
+          "candidates": 63,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "formulamoto.es",
           "candidates": 59,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "it.yamaha-motor.eu",
+          "candidates": 56,
           "accepted": 0,
           "listings": 0,
           "duplicates": 0,
@@ -5286,18 +5384,8 @@
           "review": false
         },
         {
-          "domain": "www.1000ps.at",
-          "candidates": 53,
-          "accepted": 2,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.038,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
-          "domain": "www.yamaha-motor.com.au",
-          "candidates": 51,
+          "domain": "cfmoto.ca",
+          "candidates": 46,
           "accepted": 0,
           "listings": 0,
           "duplicates": 0,
@@ -5306,8 +5394,8 @@
           "review": false
         },
         {
-          "domain": "cfmoto.ca",
-          "candidates": 46,
+          "domain": "www.farmer.pl",
+          "candidates": 45,
           "accepted": 0,
           "listings": 0,
           "duplicates": 0,
@@ -5327,16 +5415,6 @@
         },
         {
           "domain": "www.kawasaki.co.uk",
-          "candidates": 44,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
-          "domain": "www.farmer.pl",
           "candidates": 44,
           "accepted": 0,
           "listings": 0,
@@ -5436,16 +5514,6 @@
           "review": false
         },
         {
-          "domain": "it.yamaha-motor.eu",
-          "candidates": 31,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
           "domain": "www.autostat.ru",
           "candidates": 28,
           "accepted": 0,
@@ -5471,6 +5539,16 @@
           "accepted": 1,
           "listings": 0,
           "duplicates": 3,
+          "acceptance_rate": 0.037,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.deere.com",
+          "candidates": 27,
+          "accepted": 1,
+          "listings": 0,
+          "duplicates": 0,
           "acceptance_rate": 0.037,
           "listing_rate": 0.0,
           "review": false
@@ -5526,8 +5604,8 @@
           "review": false
         },
         {
-          "domain": "powersports.honda.com",
-          "candidates": 22,
+          "domain": "cfmoto.cz",
+          "candidates": 23,
           "accepted": 0,
           "listings": 0,
           "duplicates": 0,
@@ -5536,12 +5614,12 @@
           "review": false
         },
         {
-          "domain": "www.deere.com",
+          "domain": "powersports.honda.com",
           "candidates": 22,
-          "accepted": 1,
+          "accepted": 0,
           "listings": 0,
           "duplicates": 0,
-          "acceptance_rate": 0.045,
+          "acceptance_rate": 0.0,
           "listing_rate": 0.0,
           "review": false
         },
@@ -5557,16 +5635,6 @@
         },
         {
           "domain": "www.ruralnewsgroup.co.nz",
-          "candidates": 21,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
-          "domain": "cfmoto.cz",
           "candidates": 21,
           "accepted": 0,
           "listings": 0,
@@ -5686,6 +5754,16 @@
           "review": false
         },
         {
+          "domain": "mazowiecka.policja.gov.pl",
+          "candidates": 16,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "www.automarket.ro",
           "candidates": 15,
           "accepted": 0,
@@ -5746,6 +5824,16 @@
           "review": false
         },
         {
+          "domain": "www.statistikdatabasen.scb.se",
+          "candidates": 14,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "can-am-shop.brp.com",
           "candidates": 13,
           "accepted": 0,
@@ -5796,8 +5884,8 @@
           "review": false
         },
         {
-          "domain": "www.statistikdatabasen.scb.se",
-          "candidates": 13,
+          "domain": "motocykel.sk",
+          "candidates": 12,
           "accepted": 0,
           "listings": 0,
           "duplicates": 0,
@@ -5836,16 +5924,6 @@
           "review": false
         },
         {
-          "domain": "motocykel.sk",
-          "candidates": 11,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
           "domain": "trekkeronline.nl",
           "candidates": 11,
           "accepted": 0,
@@ -5867,6 +5945,16 @@
         },
         {
           "domain": "www.vezess.hu",
+          "candidates": 11,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "shop.yamaha-motor.com.au",
           "candidates": 11,
           "accepted": 0,
           "listings": 0,
@@ -5946,6 +6034,26 @@
           "review": false
         },
         {
+          "domain": "www.suzuki.co.jp",
+          "candidates": 8,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "swiebodzin.policja.gov.pl",
+          "candidates": 8,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "www.cfmoto.co.nz",
           "candidates": 8,
           "accepted": 1,
@@ -5968,16 +6076,6 @@
         {
           "domain": "www.traficom.fi",
           "candidates": 8,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
-          "domain": "www.suzuki.co.jp",
-          "candidates": 7,
           "accepted": 0,
           "listings": 0,
           "duplicates": 0,
@@ -6076,22 +6174,22 @@
           "review": false
         },
         {
-          "domain": "swiebodzin.policja.gov.pl",
-          "candidates": 6,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
           "domain": "www.gov.br",
           "candidates": 6,
           "accepted": 1,
           "listings": 0,
           "duplicates": 0,
           "acceptance_rate": 0.167,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "veriportali.tuik.gov.tr",
+          "candidates": 6,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
           "listing_rate": 0.0,
           "review": false
         },
@@ -6167,16 +6265,6 @@
         },
         {
           "domain": "www.canalrural.com.br",
-          "candidates": 5,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
-          "domain": "veriportali.tuik.gov.tr",
           "candidates": 5,
           "accepted": 0,
           "listings": 0,
@@ -6526,6 +6614,16 @@
           "review": false
         },
         {
+          "domain": "www.agriland.co.uk",
+          "candidates": 3,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "www.drom.ru",
           "candidates": 3,
           "accepted": 0,
@@ -6636,16 +6734,6 @@
           "review": false
         },
         {
-          "domain": "shop.yamaha-motor.com.au",
-          "candidates": 3,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
           "domain": "www.cbs.nl",
           "candidates": 3,
           "accepted": 0,
@@ -6706,16 +6794,6 @@
           "review": false
         },
         {
-          "domain": "mazowiecka.policja.gov.pl",
-          "candidates": 3,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
           "domain": "www.kba.de",
           "candidates": 3,
           "accepted": 0,
@@ -6732,6 +6810,16 @@
           "listings": 0,
           "duplicates": 0,
           "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "starysacz.um.gov.pl",
+          "candidates": 2,
+          "accepted": 1,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.5,
           "listing_rate": 0.0,
           "review": false
         },
@@ -6806,6 +6894,16 @@
           "review": false
         },
         {
+          "domain": "bialystok.so.gov.pl",
+          "candidates": 2,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "www.statcan.gc.ca",
           "candidates": 2,
           "accepted": 0,
@@ -6837,16 +6935,6 @@
         },
         {
           "domain": "elmarques.gob.mx",
-          "candidates": 2,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
-          "domain": "www.agriland.co.uk",
           "candidates": 2,
           "accepted": 0,
           "listings": 0,
@@ -7158,6 +7246,26 @@
         {
           "domain": "www.atvmag.se",
           "candidates": 2,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "mzbmtychy.bip.gov.pl",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "pimot.lukasiewicz.gov.pl",
+          "candidates": 1,
           "accepted": 0,
           "listings": 0,
           "duplicates": 0,
@@ -7676,16 +7784,6 @@
           "review": false
         },
         {
-          "domain": "bialystok.so.gov.pl",
-          "candidates": 1,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
           "domain": "www.municipiojicayan.gob.mx",
           "candidates": 1,
           "accepted": 0,
@@ -7946,6 +8044,16 @@
           "review": false
         },
         {
+          "domain": "starogardgdanski.praca.gov.pl",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "agrointel.ro",
           "candidates": 1,
           "accepted": 0,
@@ -8007,6 +8115,16 @@
         },
         {
           "domain": "xviii.comondu.gob.mx",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "pszczyna.policja.gov.pl",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -8087,6 +8205,16 @@
         },
         {
           "domain": "sinaloa.gob.mx",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.umgdy.gov.pl",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -8447,6 +8575,16 @@
         },
         {
           "domain": "tequiero.guadalajara.gob.mx",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "archiwum.starysacz.um.gov.pl",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -9316,6 +9454,16 @@
           "review": false
         },
         {
+          "domain": "isap.sejm.gov.pl",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "www.hart.gov.uk",
           "candidates": 1,
           "accepted": 0,
@@ -9337,6 +9485,36 @@
         },
         {
           "domain": "retys.bajacalifornia.gob.mx",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "zachodniopomorska.bip.policja.gov.pl",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "bip.skw.gov.pl",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "spn.gov.pl",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -9534,90 +9712,100 @@
           "acceptance_rate": 0.0,
           "listing_rate": 0.0,
           "review": false
+        },
+        {
+          "domain": "ostrow.warszawa.lasy.gov.pl",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
         }
       ],
       "markets": [
         {
           "country": "AE",
-          "queries": 7,
-          "successful": 7,
+          "queries": 5,
+          "successful": 5,
           "returned_rows": 0
         },
         {
           "country": "AR",
           "queries": 3,
-          "successful": 3,
+          "successful": 2,
           "returned_rows": 0
         },
         {
           "country": "AT",
-          "queries": 3,
-          "successful": 3,
-          "returned_rows": 75,
+          "queries": 5,
+          "successful": 5,
+          "returned_rows": 78,
+          "matched_archive_records": 2,
           "publisher_records": 2
         },
         {
           "country": "AU",
-          "queries": 8,
-          "successful": 8,
-          "returned_rows": 7
+          "queries": 10,
+          "successful": 9,
+          "returned_rows": 53
         },
         {
           "country": "BE",
-          "queries": 4,
-          "successful": 4,
-          "returned_rows": 15
+          "queries": 3,
+          "successful": 2,
+          "returned_rows": 3
         },
         {
           "country": "BR",
           "queries": 9,
-          "successful": 8,
-          "returned_rows": 0,
+          "successful": 9,
+          "returned_rows": 4,
           "publisher_records": 1
         },
         {
           "country": "CA",
           "queries": 16,
           "successful": 15,
-          "returned_rows": 42
+          "returned_rows": 123,
+          "matched_archive_records": 1
         },
         {
           "country": "CH",
-          "queries": 4,
-          "successful": 4,
-          "returned_rows": 31
+          "queries": 6,
+          "successful": 5,
+          "returned_rows": 69
         },
         {
           "country": "CL",
           "queries": 4,
-          "successful": 4,
-          "returned_rows": 35,
-          "matched_archive_records": 1
+          "successful": 3,
+          "returned_rows": 4
         },
         {
           "country": "CN",
-          "queries": 5,
-          "successful": 5,
+          "queries": 7,
+          "successful": 7,
           "returned_rows": 0
         },
         {
           "country": "CO",
-          "queries": 4,
-          "successful": 3,
-          "returned_rows": 35,
-          "matched_archive_records": 1
+          "queries": 5,
+          "successful": 4,
+          "returned_rows": 0
         },
         {
           "country": "CZ",
-          "queries": 4,
-          "successful": 3,
-          "returned_rows": 2
+          "queries": 5,
+          "successful": 5,
+          "returned_rows": 4
         },
         {
           "country": "DE",
-          "queries": 14,
-          "successful": 14,
-          "returned_rows": 100,
+          "queries": 10,
+          "successful": 9,
+          "returned_rows": 48,
           "matched_archive_records": 3,
           "market_evidence": 2,
           "publisher_records": 14
@@ -9625,75 +9813,75 @@
         {
           "country": "DK",
           "queries": 4,
-          "successful": 3,
-          "returned_rows": 0
+          "successful": 4,
+          "returned_rows": 7
         },
         {
           "country": "ES",
           "queries": 7,
-          "successful": 7,
-          "returned_rows": 12
+          "successful": 6,
+          "returned_rows": 1
         },
         {
           "country": "FI",
           "queries": 4,
-          "successful": 4,
-          "returned_rows": 17
+          "successful": 2,
+          "returned_rows": 33
         },
         {
           "country": "FR",
           "queries": 11,
-          "successful": 10,
-          "returned_rows": 31
+          "successful": 8,
+          "returned_rows": 1
         },
         {
           "country": "GB",
-          "queries": 8,
-          "successful": 6,
-          "returned_rows": 21,
+          "queries": 10,
+          "successful": 10,
+          "returned_rows": 47,
           "publisher_records": 1
         },
         {
           "country": "GR",
-          "queries": 2,
-          "successful": 2,
-          "returned_rows": 0
+          "queries": 3,
+          "successful": 3,
+          "returned_rows": 9
         },
         {
           "country": "HU",
           "queries": 3,
           "successful": 3,
-          "returned_rows": 7
+          "returned_rows": 0
         },
         {
           "country": "IE",
-          "queries": 4,
-          "successful": 4,
+          "queries": 2,
+          "successful": 2,
           "returned_rows": 0,
           "publisher_records": 2
         },
         {
           "country": "IN",
-          "queries": 5,
-          "successful": 4,
-          "returned_rows": 0,
+          "queries": 7,
+          "successful": 6,
+          "returned_rows": 36,
           "publisher_records": 1
         },
         {
           "country": "IT",
-          "queries": 5,
-          "successful": 4,
-          "returned_rows": 0
+          "queries": 7,
+          "successful": 7,
+          "returned_rows": 152
         },
         {
           "country": "JP",
-          "queries": 6,
-          "successful": 6,
-          "returned_rows": 12
+          "queries": 5,
+          "successful": 3,
+          "returned_rows": 7
         },
         {
           "country": "KZ",
-          "queries": 4,
+          "queries": 5,
           "successful": 4,
           "returned_rows": 0,
           "publisher_records": 7
@@ -9702,90 +9890,93 @@
           "country": "MX",
           "queries": 6,
           "successful": 5,
-          "returned_rows": 0
+          "returned_rows": 36,
+          "matched_archive_records": 1
         },
         {
           "country": "NL",
-          "queries": 3,
-          "successful": 3,
-          "returned_rows": 3
+          "queries": 5,
+          "successful": 5,
+          "returned_rows": 2
         },
         {
           "country": "NO",
-          "queries": 3,
-          "successful": 3,
-          "returned_rows": 0
+          "queries": 5,
+          "successful": 4,
+          "returned_rows": 2
         },
         {
           "country": "NZ",
           "queries": 5,
-          "successful": 4,
-          "returned_rows": 3,
+          "successful": 5,
+          "returned_rows": 4,
           "market_evidence": 1,
           "publisher_records": 1
         },
         {
           "country": "PL",
-          "queries": 8,
-          "successful": 8,
-          "returned_rows": 100
+          "queries": 10,
+          "successful": 10,
+          "returned_rows": 104,
+          "matched_archive_records": 1,
+          "publisher_records": 1
         },
         {
           "country": "PT",
-          "queries": 3,
-          "successful": 3,
-          "returned_rows": 10
+          "queries": 4,
+          "successful": 4,
+          "returned_rows": 0
         },
         {
           "country": "RO",
-          "queries": 5,
-          "successful": 5,
-          "returned_rows": 48
+          "queries": 3,
+          "successful": 3,
+          "returned_rows": 7
         },
         {
           "country": "RU",
-          "queries": 10,
-          "successful": 9,
-          "returned_rows": 20,
+          "queries": 12,
+          "successful": 11,
+          "returned_rows": 19,
           "publisher_records": 1
         },
         {
           "country": "SA",
-          "queries": 4,
-          "successful": 2,
-          "returned_rows": 0
+          "queries": 7,
+          "successful": 7,
+          "returned_rows": 1
         },
         {
           "country": "SE",
-          "queries": 10,
-          "successful": 10,
-          "returned_rows": 79
+          "queries": 8,
+          "successful": 7,
+          "returned_rows": 57
         },
         {
           "country": "SK",
-          "queries": 2,
-          "successful": 2,
-          "returned_rows": 0
+          "queries": 6,
+          "successful": 6,
+          "returned_rows": 18
         },
         {
           "country": "TR",
-          "queries": 2,
-          "successful": 2,
-          "returned_rows": 0
+          "queries": 5,
+          "successful": 5,
+          "returned_rows": 13
         },
         {
           "country": "US",
-          "queries": 38,
-          "successful": 37,
-          "returned_rows": 521,
-          "matched_archive_records": 16,
+          "queries": 42,
+          "successful": 40,
+          "returned_rows": 688,
+          "matched_archive_records": 15,
           "market_evidence": 3,
           "publisher_records": 29
         },
         {
           "country": "ZA",
-          "queries": 6,
-          "successful": 6,
+          "queries": 4,
+          "successful": 4,
           "returned_rows": 0
         }
       ]
@@ -9796,7 +9987,7 @@
       "configured_markets": 39,
       "candidate_targets": 332,
       "candidate_domains": 279,
-      "publishers_with_accepted_items": 22,
+      "publishers_with_accepted_items": 23,
       "market_countries_with_evidence": [
         "DE",
         "NZ",
@@ -9811,16 +10002,17 @@
         "IN",
         "KZ",
         "NZ",
+        "PL",
         "RU",
         "US"
       ]
     },
     "enrichment": {
-      "attempted": 0,
-      "body_extracted": 4,
+      "attempted": 1,
+      "body_extracted": 5,
       "title_only": 28,
-      "publisher_feeds_matched": 0,
-      "publisher_feeds_attempted": 0
+      "publisher_feeds_matched": 1,
+      "publisher_feeds_attempted": 1
     },
     "feeds": [
       {
@@ -9870,8 +10062,8 @@
         "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (sales OR registrations OR \"market share\" OR inventory)",
         "kind": "discovery",
         "domain": "",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "ok",
+        "items": 0
       },
       {
         "region": "Europe",
@@ -9920,8 +10112,8 @@
         "query": "(ATV OR UTV OR SSV OR \"side-by-side\") (\"new model\" OR lineup OR MSRP OR dealer OR recall OR tariff)",
         "kind": "discovery",
         "domain": "",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "ok",
+        "items": 0
       },
       {
         "region": "Africa",
@@ -10010,8 +10202,8 @@
         "query": "(ATV OR Quad OR UTV) (Zulassungen OR Absatz OR Markt)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Europe",
@@ -10040,8 +10232,8 @@
         "query": "(quad OR SSV OR \"quadricycle\") (modèle OR prix OR concessionnaire OR rappel)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Europe",
@@ -10130,8 +10322,8 @@
         "query": "(квадроцикл OR квадроциклы OR мотовездеход OR UTV) (продажи OR рынок OR регистрации)",
         "kind": "discovery",
         "domain": "",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "ok",
+        "items": 0
       },
       {
         "region": "Russia & CIS",
@@ -10160,8 +10352,8 @@
         "query": "(квадроцикл OR квадроциклы OR мотовездеход OR UTV) (модель OR цена OR дилер)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "China",
@@ -10210,8 +10402,8 @@
         "query": "(ATV OR UTV OR cuatriciclo OR cuatrimoto) (ventas OR matriculaciones OR mercado)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Latin America",
@@ -10230,8 +10422,8 @@
         "query": "(ATV OR UTV OR 四輪バギー) (販売 OR 新型 OR 価格)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Middle East",
@@ -10240,8 +10432,8 @@
         "query": "(ATV OR UTV OR دراجة رباعية) (sales OR market OR dealer OR model)",
         "kind": "discovery",
         "domain": "",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "ok",
+        "items": 0
       },
       {
         "region": "Unknown",
@@ -10291,7 +10483,7 @@
         "kind": "site",
         "domain": "polaris.com",
         "status": "ok",
-        "items": 46
+        "items": 100
       },
       {
         "region": "Unknown",
@@ -10311,7 +10503,7 @@
         "kind": "site",
         "domain": "can-am.brp.com",
         "status": "ok",
-        "items": 18
+        "items": 17
       },
       {
         "region": "Unknown",
@@ -10360,8 +10552,8 @@
         "query": "site:powersports.honda.com (ATV OR UTV OR SSV OR \"side-by-side\")",
         "kind": "site",
         "domain": "powersports.honda.com",
-        "status": "ok",
-        "items": 8
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Unknown",
@@ -10371,7 +10563,7 @@
         "kind": "site",
         "domain": "yamahamotorsports.com",
         "status": "ok",
-        "items": 50
+        "items": 59
       },
       {
         "region": "Unknown",
@@ -10381,7 +10573,7 @@
         "kind": "site",
         "domain": "kawasaki.com",
         "status": "ok",
-        "items": 30
+        "items": 28
       },
       {
         "region": "Unknown",
@@ -10401,7 +10593,7 @@
         "kind": "site",
         "domain": "arcticcat.com",
         "status": "ok",
-        "items": 16
+        "items": 27
       },
       {
         "region": "Unknown",
@@ -10431,7 +10623,7 @@
         "kind": "site",
         "domain": "deere.com",
         "status": "ok",
-        "items": 15
+        "items": 16
       },
       {
         "region": "Unknown",
@@ -10491,7 +10683,7 @@
         "kind": "site",
         "domain": "dirtwheelsmag.com",
         "status": "ok",
-        "items": 38
+        "items": 36
       },
       {
         "region": "Unknown",
@@ -10501,7 +10693,7 @@
         "kind": "site",
         "domain": "atv.com",
         "status": "ok",
-        "items": 44
+        "items": 43
       },
       {
         "region": "Unknown",
@@ -10571,7 +10763,7 @@
         "kind": "site",
         "domain": "scb.se",
         "status": "ok",
-        "items": 29
+        "items": 30
       },
       {
         "region": "Unknown",
@@ -10620,8 +10812,8 @@
         "query": "site:ancma.it (quad OR ATV OR UTV)",
         "kind": "site",
         "domain": "ancma.it",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "ok",
+        "items": 0
       },
       {
         "region": "Unknown",
@@ -10630,8 +10822,8 @@
         "query": "site:mcia.co.uk (ATV OR UTV OR SSV OR \"side-by-side\")",
         "kind": "site",
         "domain": "mcia.co.uk",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "ok",
+        "items": 0
       },
       {
         "region": "Unknown",
@@ -10670,8 +10862,8 @@
         "query": "site:rm.ru (квадроцикл OR квадроциклы OR мотовездеход OR UTV)",
         "kind": "site",
         "domain": "rm.ru",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Unknown",
@@ -10721,7 +10913,7 @@
         "kind": "site",
         "domain": "ec.europa.eu",
         "status": "ok",
-        "items": 13
+        "items": 14
       },
       {
         "region": "Unknown",
@@ -10731,7 +10923,7 @@
         "kind": "site",
         "domain": "transportstyrelsen.se",
         "status": "ok",
-        "items": 16
+        "items": 15
       },
       {
         "region": "Unknown",
@@ -10810,8 +11002,8 @@
         "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (sales OR registrations OR \"market share\" OR imports OR exports OR \"retail demand\")",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "North America",
@@ -10820,91 +11012,91 @@
         "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (\"new model\" OR launch OR dealer OR price OR recall OR regulation OR patent OR production)",
         "kind": "discovery",
         "domain": "",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "DE",
+        "lang": "de",
+        "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Zulassung OR Absatz OR Verkäufe OR Marktanteil OR Import)",
+        "kind": "discovery",
+        "domain": "",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "DE",
+        "lang": "de",
+        "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Neuheit OR Modell OR Händler OR Preis OR Rückruf OR Produktion OR Patent)",
+        "kind": "discovery",
+        "domain": "",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "AT",
+        "lang": "de",
+        "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Zulassung OR Absatz OR Verkäufe OR Marktanteil OR Import)",
+        "kind": "discovery",
+        "domain": "",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "AT",
+        "lang": "de",
+        "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Neuheit OR Modell OR Händler OR Preis OR Rückruf OR Produktion OR Patent)",
+        "kind": "discovery",
+        "domain": "",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "CH",
+        "lang": "de",
+        "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Zulassung OR Absatz OR Verkäufe OR Marktanteil OR Import)",
+        "kind": "discovery",
+        "domain": "",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "CH",
+        "lang": "de",
+        "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Neuheit OR Modell OR Händler OR Preis OR Rückruf OR Produktion OR Patent)",
+        "kind": "discovery",
+        "domain": "",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "FR",
+        "lang": "fr",
+        "query": "(ATV OR UTV OR SSV OR quad OR quads) (immatriculation OR ventes OR marché OR importation)",
+        "kind": "discovery",
+        "domain": "",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "FR",
+        "lang": "fr",
+        "query": "(ATV OR UTV OR SSV OR quad OR quads) (nouveau OR modèle OR concessionnaire OR prix OR rappel OR homologation OR production)",
+        "kind": "discovery",
+        "domain": "",
         "status": "error",
         "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Europe",
-        "country": "DE",
-        "lang": "de",
-        "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Zulassung OR Absatz OR Verkäufe OR Marktanteil OR Import)",
-        "kind": "discovery",
-        "domain": "",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "DE",
-        "lang": "de",
-        "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Neuheit OR Modell OR Händler OR Preis OR Rückruf OR Produktion OR Patent)",
-        "kind": "discovery",
-        "domain": "",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "AT",
-        "lang": "de",
-        "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Zulassung OR Absatz OR Verkäufe OR Marktanteil OR Import)",
-        "kind": "discovery",
-        "domain": "",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "AT",
-        "lang": "de",
-        "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Neuheit OR Modell OR Händler OR Preis OR Rückruf OR Produktion OR Patent)",
-        "kind": "discovery",
-        "domain": "",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "CH",
-        "lang": "de",
-        "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Zulassung OR Absatz OR Verkäufe OR Marktanteil OR Import)",
-        "kind": "discovery",
-        "domain": "",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "CH",
-        "lang": "de",
-        "query": "(ATV OR UTV OR Quad OR Quads OR Side-by-Side) (Neuheit OR Modell OR Händler OR Preis OR Rückruf OR Produktion OR Patent)",
-        "kind": "discovery",
-        "domain": "",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "FR",
-        "lang": "fr",
-        "query": "(ATV OR UTV OR SSV OR quad OR quads) (immatriculation OR ventes OR marché OR importation)",
-        "kind": "discovery",
-        "domain": "",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "FR",
-        "lang": "fr",
-        "query": "(ATV OR UTV OR SSV OR quad OR quads) (nouveau OR modèle OR concessionnaire OR prix OR rappel OR homologation OR production)",
-        "kind": "discovery",
-        "domain": "",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
         "country": "BE",
         "lang": "fr",
         "query": "(ATV OR UTV OR SSV OR quad OR quads) (immatriculation OR ventes OR marché OR importation)",
@@ -10920,8 +11112,8 @@
         "query": "(ATV OR UTV OR SSV OR quad OR quads) (nouveau OR modèle OR concessionnaire OR prix OR rappel OR homologation OR production)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Europe",
@@ -11010,8 +11202,8 @@
         "query": "(ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek) (registrac OR prodej OR trh OR dovoz)",
         "kind": "discovery",
         "domain": "",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "ok",
+        "items": 0
       },
       {
         "region": "Europe",
@@ -11090,8 +11282,8 @@
         "query": "(ATV OR UTV OR fyrhjuling OR terränghjuling) (registrering OR försäljning OR marknad OR import)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Europe",
@@ -11110,8 +11302,8 @@
         "query": "(ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät) (rekisteröin OR myynti OR markkina OR tuonti)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Europe",
@@ -11150,8 +11342,8 @@
         "query": "(ATV OR UTV OR quad OR firehjuler) (registrering OR salg OR marked OR import)",
         "kind": "discovery",
         "domain": "",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "ok",
+        "items": 0
       },
       {
         "region": "Europe",
@@ -11430,8 +11622,8 @@
         "query": "(ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad) (ventas OR matriculaciones OR mercado OR importaciones)",
         "kind": "discovery",
         "domain": "",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "ok",
+        "items": 0
       },
       {
         "region": "Latin America",
@@ -11530,8 +11722,8 @@
         "query": "(ATV OR UTV OR 四輪バギー OR 全地形対応車) (販売 OR 登録 OR 市場 OR 輸入)",
         "kind": "discovery",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Asia",
@@ -11550,8 +11742,8 @@
         "query": "(ATV OR UTV OR SSV OR side-by-side OR \"quad bike\") (sales OR registrations OR \"market share\" OR imports OR exports OR \"retail demand\")",
         "kind": "discovery",
         "domain": "",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "ok",
+        "items": 0
       },
       {
         "region": "Asia",
@@ -11567,9 +11759,29 @@
         "region": "North America",
         "country": "US",
         "lang": "en",
-        "query": "site:ir.polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "query": "site:powersportsbusiness.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
         "kind": "site",
-        "domain": "ir.polaris.com",
+        "domain": "powersportsbusiness.com",
+        "status": "ok",
+        "items": 88
+      },
+      {
+        "region": "North America",
+        "country": "US",
+        "lang": "en",
+        "query": "site:polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "polaris.com",
+        "status": "ok",
+        "items": 46
+      },
+      {
+        "region": "North America",
+        "country": "CA",
+        "lang": "en",
+        "query": "site:investors.brp.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "investors.brp.com",
         "status": "ok",
         "items": 0
       },
@@ -11577,19 +11789,9 @@
         "region": "North America",
         "country": "US",
         "lang": "en",
-        "query": "site:cfmoto.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "query": "site:segwaypowersports.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
         "kind": "site",
-        "domain": "cfmoto.com",
-        "status": "ok",
-        "items": 5
-      },
-      {
-        "region": "North America",
-        "country": "US",
-        "lang": "en",
-        "query": "site:massimo-motor.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
-        "kind": "site",
-        "domain": "massimo-motor.com",
+        "domain": "segwaypowersports.com",
         "status": "ok",
         "items": 0
       },
@@ -11597,79 +11799,69 @@
         "region": "North America",
         "country": "US",
         "lang": "en",
-        "query": "site:hisunmotors.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "query": "site:kawasaki.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
         "kind": "site",
-        "domain": "hisunmotors.com",
+        "domain": "kawasaki.com",
         "status": "ok",
-        "items": 0
+        "items": 26
       },
       {
         "region": "North America",
         "country": "US",
         "lang": "en",
-        "query": "site:deere.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "query": "site:arcticcat.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
         "kind": "site",
-        "domain": "deere.com",
+        "domain": "arcticcat.com",
         "status": "ok",
-        "items": 16
+        "items": 27
       },
       {
         "region": "North America",
         "country": "US",
         "lang": "en",
-        "query": "site:dirtwheelsmag.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "query": "site:cpsc.gov (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
         "kind": "site",
-        "domain": "dirtwheelsmag.com",
+        "domain": "cpsc.gov",
         "status": "ok",
-        "items": 38
+        "items": 9
       },
       {
         "region": "North America",
         "country": "US",
         "lang": "en",
-        "query": "site:atv.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "query": "site:utvdriver.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
         "kind": "site",
-        "domain": "atv.com",
-        "status": "ok",
-        "items": 44
-      },
-      {
-        "region": "Europe",
-        "country": "DE",
-        "lang": "de",
-        "query": "site:ivm-ev.de (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
-        "kind": "site",
-        "domain": "ivm-ev.de",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "PL",
-        "lang": "pl",
-        "query": "site:pzpm.org.pl (ATV OR UTV OR quad OR quady OR czterokołowce)",
-        "kind": "site",
-        "domain": "pzpm.org.pl",
+        "domain": "utvdriver.com",
         "status": "ok",
         "items": 0
       },
       {
         "region": "Europe",
-        "country": "SE",
-        "lang": "sv",
-        "query": "site:scb.se (ATV OR UTV OR fyrhjuling OR terränghjuling)",
+        "country": "FR",
+        "lang": "fr",
+        "query": "site:mobilians.fr (ATV OR UTV OR SSV OR quad OR quads)",
         "kind": "site",
-        "domain": "scb.se",
+        "domain": "mobilians.fr",
         "status": "ok",
-        "items": 29
+        "items": 0
       },
       {
-        "region": "Latin America",
-        "country": "BR",
-        "lang": "pt",
-        "query": "site:abraciclo.com.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
+        "region": "Russia & CIS",
+        "country": "RU",
+        "lang": "ru",
+        "query": "site:rm.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
         "kind": "site",
-        "domain": "abraciclo.com.br",
+        "domain": "rm.ru",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Russia & CIS",
+        "country": "RU",
+        "lang": "ru",
+        "query": "site:cfmoto.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+        "kind": "site",
+        "domain": "cfmoto.ru",
         "status": "ok",
         "items": 0
       },
@@ -11677,79 +11869,99 @@
         "region": "North America",
         "country": "CA",
         "lang": "en",
-        "query": "site:statcan.gc.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "query": "site:atvans.org (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
         "kind": "site",
-        "domain": "statcan.gc.ca",
-        "status": "ok",
-        "items": 3
-      },
-      {
-        "region": "North America",
-        "country": "CA",
-        "lang": "en",
-        "query": "site:tc.canada.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
-        "kind": "site",
-        "domain": "tc.canada.ca",
+        "domain": "atvans.org",
         "status": "ok",
         "items": 1
       },
       {
         "region": "North America",
-        "country": "CA",
+        "country": "US",
         "lang": "en",
-        "query": "site:kawasaki.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "query": "site:usitc.gov (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
         "kind": "site",
-        "domain": "kawasaki.ca",
+        "domain": "usitc.gov",
         "status": "ok",
-        "items": 2
+        "items": 0
+      },
+      {
+        "region": "North America",
+        "country": "US",
+        "lang": "en",
+        "query": "site:census.gov (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "census.gov",
+        "status": "ok",
+        "items": 1
+      },
+      {
+        "region": "North America",
+        "country": "US",
+        "lang": "en",
+        "query": "site:farmprogress.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "farmprogress.com",
+        "status": "ok",
+        "items": 11
+      },
+      {
+        "region": "North America",
+        "country": "US",
+        "lang": "en",
+        "query": "site:segwaypowersports.us (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "segwaypowersports.us",
+        "status": "ok",
+        "items": 0
       },
       {
         "region": "North America",
         "country": "CA",
         "lang": "en",
-        "query": "site:suzuki.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "query": "site:polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
         "kind": "site",
-        "domain": "suzuki.ca",
+        "domain": "polaris.com",
         "status": "ok",
-        "items": 17
+        "items": 100
+      },
+      {
+        "region": "North America",
+        "country": "CA",
+        "lang": "en",
+        "query": "site:yamaha-motor.ca (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "yamaha-motor.ca",
+        "status": "ok",
+        "items": 4
       },
       {
         "region": "Europe",
         "country": "DE",
         "lang": "de",
-        "query": "site:destatis.de (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+        "query": "site:yamaha-motor.eu (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
         "kind": "site",
-        "domain": "destatis.de",
+        "domain": "yamaha-motor.eu",
         "status": "ok",
-        "items": 0
+        "items": 35
       },
       {
         "region": "Europe",
-        "country": "DE",
+        "country": "AT",
         "lang": "de",
-        "query": "site:agrarheute.com (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+        "query": "site:1000ps.at (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
         "kind": "site",
-        "domain": "agrarheute.com",
+        "domain": "1000ps.at",
         "status": "ok",
-        "items": 12
+        "items": 55
       },
       {
         "region": "Europe",
-        "country": "DE",
+        "country": "AT",
         "lang": "de",
-        "query": "site:topagrar.com (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+        "query": "site:cfmoto.at (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
         "kind": "site",
-        "domain": "topagrar.com",
-        "status": "ok",
-        "items": 75
-      },
-      {
-        "region": "Europe",
-        "country": "DE",
-        "lang": "de",
-        "query": "site:polarisgermany.de (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
-        "kind": "site",
-        "domain": "polarisgermany.de",
+        "domain": "cfmoto.at",
         "status": "ok",
         "items": 0
       },
@@ -11757,239 +11969,339 @@
         "region": "Europe",
         "country": "AT",
         "lang": "de",
-        "query": "site:landwirt.com (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
-        "kind": "site",
-        "domain": "landwirt.com",
-        "status": "ok",
-        "items": 75
-      },
-      {
-        "region": "Europe",
-        "country": "CH",
-        "lang": "de",
-        "query": "site:astra.admin.ch (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
-        "kind": "site",
-        "domain": "astra.admin.ch",
-        "status": "ok",
-        "items": 1
-      },
-      {
-        "region": "Europe",
-        "country": "CH",
-        "lang": "de",
         "query": "site:polaris.com (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
         "kind": "site",
         "domain": "polaris.com",
         "status": "ok",
-        "items": 30
+        "items": 23
       },
       {
         "region": "Europe",
-        "country": "FR",
-        "lang": "fr",
-        "query": "site:moto-station.com (ATV OR UTV OR SSV OR quad OR quads)",
+        "country": "CH",
+        "lang": "de",
+        "query": "site:bfs.admin.ch (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
         "kind": "site",
-        "domain": "moto-station.com",
+        "domain": "bfs.admin.ch",
         "status": "ok",
-        "items": 8
+        "items": 0
       },
       {
         "region": "Europe",
-        "country": "FR",
-        "lang": "fr",
-        "query": "site:terre-net.fr (ATV OR UTV OR SSV OR quad OR quads)",
+        "country": "CH",
+        "lang": "de",
+        "query": "site:auto.swiss (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
         "kind": "site",
-        "domain": "terre-net.fr",
+        "domain": "auto.swiss",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "CH",
+        "lang": "de",
+        "query": "site:landtechnik.ch (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
+        "kind": "site",
+        "domain": "landtechnik.ch",
         "status": "error",
         "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Europe",
-        "country": "FR",
-        "lang": "fr",
-        "query": "site:yamaha-motor.eu (ATV OR UTV OR SSV OR quad OR quads)",
+        "country": "CH",
+        "lang": "de",
+        "query": "site:schweizerbauer.ch (ATV OR UTV OR Quad OR Quads OR Side-by-Side)",
         "kind": "site",
-        "domain": "yamaha-motor.eu",
+        "domain": "schweizerbauer.ch",
         "status": "ok",
-        "items": 22
+        "items": 69
       },
       {
         "region": "Europe",
-        "country": "BE",
+        "country": "FR",
         "lang": "fr",
-        "query": "site:moto.be (ATV OR UTV OR SSV OR quad OR quads)",
+        "query": "site:statistiques.developpement-durable.gouv.fr (ATV OR UTV OR SSV OR quad OR quads)",
         "kind": "site",
-        "domain": "moto.be",
+        "domain": "statistiques.developpement-durable.gouv.fr",
         "status": "ok",
         "items": 0
       },
       {
         "region": "Europe",
+        "country": "FR",
+        "lang": "fr",
+        "query": "site:douane.gouv.fr (ATV OR UTV OR SSV OR quad OR quads)",
+        "kind": "site",
+        "domain": "douane.gouv.fr",
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "region": "Europe",
         "country": "BE",
         "lang": "fr",
-        "query": "site:yamaha-motor.eu (ATV OR UTV OR SSV OR quad OR quads)",
+        "query": "site:mobilit.belgium.be (ATV OR UTV OR SSV OR quad OR quads)",
         "kind": "site",
-        "domain": "yamaha-motor.eu",
+        "domain": "mobilit.belgium.be",
         "status": "ok",
-        "items": 15
+        "items": 3
       },
       {
         "region": "Europe",
         "country": "NL",
         "lang": "nl",
-        "query": "site:cbs.nl (ATV OR UTV OR quad OR quads)",
+        "query": "site:rdw.nl (ATV OR UTV OR quad OR quads)",
         "kind": "site",
-        "domain": "cbs.nl",
-        "status": "ok",
-        "items": 3
-      },
-      {
-        "region": "Europe",
-        "country": "GB",
-        "lang": "en",
-        "query": "site:farmersguide.co.uk (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
-        "kind": "site",
-        "domain": "farmersguide.co.uk",
-        "status": "ok",
-        "items": 8
-      },
-      {
-        "region": "Europe",
-        "country": "IE",
-        "lang": "en",
-        "query": "site:rsa.ie (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
-        "kind": "site",
-        "domain": "rsa.ie",
+        "domain": "rdw.nl",
         "status": "ok",
         "items": 0
       },
       {
         "region": "Europe",
-        "country": "IE",
-        "lang": "en",
-        "query": "site:simi.ie (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "country": "NL",
+        "lang": "nl",
+        "query": "site:raivereniging.nl (ATV OR UTV OR quad OR quads)",
         "kind": "site",
-        "domain": "simi.ie",
+        "domain": "raivereniging.nl",
         "status": "ok",
         "items": 0
       },
       {
         "region": "Europe",
-        "country": "PL",
-        "lang": "pl",
-        "query": "site:scigacz.pl (ATV OR UTV OR quad OR quady OR czterokołowce)",
+        "country": "NL",
+        "lang": "nl",
+        "query": "site:trekkeronline.nl (ATV OR UTV OR quad OR quads)",
         "kind": "site",
-        "domain": "scigacz.pl",
-        "status": "ok",
-        "items": 100
-      },
-      {
-        "region": "Europe",
-        "country": "CZ",
-        "lang": "cs",
-        "query": "site:md.gov.cz (ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek)",
-        "kind": "site",
-        "domain": "md.gov.cz",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "CZ",
-        "lang": "cs",
-        "query": "site:aspgroup.cz (ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek)",
-        "kind": "site",
-        "domain": "aspgroup.cz",
+        "domain": "trekkeronline.nl",
         "status": "ok",
         "items": 2
       },
       {
         "region": "Europe",
+        "country": "GB",
+        "lang": "en",
+        "query": "site:ons.gov.uk (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "ons.gov.uk",
+        "status": "ok",
+        "items": 1
+      },
+      {
+        "region": "Europe",
+        "country": "GB",
+        "lang": "en",
+        "query": "site:agriland.co.uk (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "agriland.co.uk",
+        "status": "ok",
+        "items": 2
+      },
+      {
+        "region": "Europe",
+        "country": "GB",
+        "lang": "en",
+        "query": "site:yamaha-motor.eu (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "yamaha-motor.eu",
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "region": "Europe",
+        "country": "PL",
+        "lang": "pl",
+        "query": "site:gov.pl (ATV OR UTV OR quad OR quady OR czterokołowce)",
+        "kind": "site",
+        "domain": "gov.pl",
+        "status": "ok",
+        "items": 87
+      },
+      {
+        "region": "Europe",
+        "country": "PL",
+        "lang": "pl",
+        "query": "site:farmer.pl (ATV OR UTV OR quad OR quady OR czterokołowce)",
+        "kind": "site",
+        "domain": "farmer.pl",
+        "status": "ok",
+        "items": 16
+      },
+      {
+        "region": "Europe",
+        "country": "PL",
+        "lang": "pl",
+        "query": "site:cfmoto.pl (ATV OR UTV OR quad OR quady OR czterokołowce)",
+        "kind": "site",
+        "domain": "cfmoto.pl",
+        "status": "ok",
+        "items": 1
+      },
+      {
+        "region": "Europe",
+        "country": "PL",
+        "lang": "pl",
+        "query": "site:polaris.com (ATV OR UTV OR quad OR quady OR czterokołowce)",
+        "kind": "site",
+        "domain": "polaris.com",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "CZ",
+        "lang": "cs",
+        "query": "site:czso.cz (ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek)",
+        "kind": "site",
+        "domain": "czso.cz",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "CZ",
+        "lang": "cs",
+        "query": "site:agrarnikomora.cz (ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek)",
+        "kind": "site",
+        "domain": "agrarnikomora.cz",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "CZ",
+        "lang": "cs",
+        "query": "site:cfmoto.cz (ATV OR UTV OR čtyřkolka OR čtyřkolky OR čtyřkolek)",
+        "kind": "site",
+        "domain": "cfmoto.cz",
+        "status": "ok",
+        "items": 4
+      },
+      {
+        "region": "Europe",
+        "country": "SK",
+        "lang": "sk",
+        "query": "site:statistics.sk (ATV OR UTV OR štvorkolka OR štvorkolky OR štvorkoliek)",
+        "kind": "site",
+        "domain": "statistics.sk",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "SK",
+        "lang": "sk",
+        "query": "site:motocykel.sk (ATV OR UTV OR štvorkolka OR štvorkolky OR štvorkoliek)",
+        "kind": "site",
+        "domain": "motocykel.sk",
+        "status": "ok",
+        "items": 9
+      },
+      {
+        "region": "Europe",
+        "country": "SK",
+        "lang": "sk",
+        "query": "site:aspgroup.sk (ATV OR UTV OR štvorkolka OR štvorkolky OR štvorkoliek)",
+        "kind": "site",
+        "domain": "aspgroup.sk",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "SK",
+        "lang": "sk",
+        "query": "site:yamaha-motor.eu (ATV OR UTV OR štvorkolka OR štvorkolky OR štvorkoliek)",
+        "kind": "site",
+        "domain": "yamaha-motor.eu",
+        "status": "ok",
+        "items": 9
+      },
+      {
+        "region": "Europe",
         "country": "HU",
         "lang": "hu",
-        "query": "site:vezess.hu (ATV OR UTV OR quad OR kvad)",
+        "query": "site:ksh.hu (ATV OR UTV OR quad OR kvad)",
         "kind": "site",
-        "domain": "vezess.hu",
+        "domain": "ksh.hu",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "RO",
+        "lang": "ro",
+        "query": "site:rarom.ro (ATV OR UTV OR quad)",
+        "kind": "site",
+        "domain": "rarom.ro",
         "status": "ok",
         "items": 7
       },
       {
         "region": "Europe",
-        "country": "RO",
-        "lang": "ro",
-        "query": "site:insse.ro (ATV OR UTV OR quad)",
+        "country": "SE",
+        "lang": "sv",
+        "query": "site:yamaha-motor.eu (ATV OR UTV OR fyrhjuling OR terränghjuling)",
         "kind": "site",
-        "domain": "insse.ro",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "RO",
-        "lang": "ro",
-        "query": "site:automarket.ro (ATV OR UTV OR quad)",
-        "kind": "site",
-        "domain": "automarket.ro",
+        "domain": "yamaha-motor.eu",
         "status": "ok",
         "items": 10
       },
       {
         "region": "Europe",
-        "country": "RO",
-        "lang": "ro",
-        "query": "site:atvrom.ro (ATV OR UTV OR quad)",
+        "country": "FI",
+        "lang": "fi",
+        "query": "site:maaseuduntulevaisuus.fi (ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät)",
         "kind": "site",
-        "domain": "atvrom.ro",
+        "domain": "maaseuduntulevaisuus.fi",
         "status": "ok",
-        "items": 38
-      },
-      {
-        "region": "Europe",
-        "country": "SE",
-        "lang": "sv",
-        "query": "site:trafa.se (ATV OR UTV OR fyrhjuling OR terränghjuling)",
-        "kind": "site",
-        "domain": "trafa.se",
-        "status": "ok",
-        "items": 3
-      },
-      {
-        "region": "Europe",
-        "country": "SE",
-        "lang": "sv",
-        "query": "site:landlantbruk.se (ATV OR UTV OR fyrhjuling OR terränghjuling)",
-        "kind": "site",
-        "domain": "landlantbruk.se",
-        "status": "ok",
-        "items": 0
+        "items": 33
       },
       {
         "region": "Europe",
         "country": "FI",
         "lang": "fi",
-        "query": "site:koneviesti.fi (ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät)",
+        "query": "site:polaris.com (ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät)",
         "kind": "site",
-        "domain": "koneviesti.fi",
-        "status": "ok",
-        "items": 6
-      },
-      {
-        "region": "Europe",
-        "country": "FI",
-        "lang": "fi",
-        "query": "site:yamaha-motor.eu (ATV OR UTV OR mönkijä OR mönkijöiden OR mönkijät)",
-        "kind": "site",
-        "domain": "yamaha-motor.eu",
-        "status": "ok",
-        "items": 11
+        "domain": "polaris.com",
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Europe",
         "country": "NO",
         "lang": "no",
-        "query": "site:bedregardsdrift.no (ATV OR UTV OR firehjuling OR firehjulinger)",
+        "query": "site:ofv.no (ATV OR UTV OR firehjuling OR firehjulinger)",
         "kind": "site",
-        "domain": "bedregardsdrift.no",
+        "domain": "ofv.no",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "NO",
+        "lang": "no",
+        "query": "site:ssb.no (ATV OR UTV OR firehjuling OR firehjulinger)",
+        "kind": "site",
+        "domain": "ssb.no",
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "region": "Europe",
+        "country": "NO",
+        "lang": "no",
+        "query": "site:vegvesen.no (ATV OR UTV OR firehjuling OR firehjulinger)",
+        "kind": "site",
+        "domain": "vegvesen.no",
+        "status": "ok",
+        "items": 2
+      },
+      {
+        "region": "Europe",
+        "country": "DK",
+        "lang": "da",
+        "query": "site:landbrugsavisen.dk (ATV OR UTV OR quad OR firehjuler)",
+        "kind": "site",
+        "domain": "landbrugsavisen.dk",
         "status": "ok",
         "items": 0
       },
@@ -11997,47 +12309,107 @@
         "region": "Europe",
         "country": "DK",
         "lang": "da",
-        "query": "site:dst.dk (ATV OR UTV OR quad OR firehjuler)",
-        "kind": "site",
-        "domain": "dst.dk",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "DK",
-        "lang": "da",
-        "query": "site:motorst.dk (ATV OR UTV OR quad OR firehjuler)",
-        "kind": "site",
-        "domain": "motorst.dk",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "ES",
-        "lang": "es",
-        "query": "site:agroinformacion.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
-        "kind": "site",
-        "domain": "agroinformacion.com",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Europe",
-        "country": "ES",
-        "lang": "es",
-        "query": "site:yamaha-motor.eu (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+        "query": "site:yamaha-motor.eu (ATV OR UTV OR quad OR firehjuler)",
         "kind": "site",
         "domain": "yamaha-motor.eu",
         "status": "ok",
-        "items": 11
+        "items": 7
+      },
+      {
+        "region": "Europe",
+        "country": "ES",
+        "lang": "es",
+        "query": "site:dgt.es (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+        "kind": "site",
+        "domain": "dgt.es",
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "region": "Europe",
+        "country": "ES",
+        "lang": "es",
+        "query": "site:solomoto.es (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+        "kind": "site",
+        "domain": "solomoto.es",
+        "status": "ok",
+        "items": 0
       },
       {
         "region": "Europe",
         "country": "PT",
         "lang": "pt",
-        "query": "site:yamaha-motor.eu (ATV OR UTV OR quadriciclo OR quadriciclos)",
+        "query": "site:imt-ip.pt (ATV OR UTV OR quadriciclo OR quadriciclos)",
+        "kind": "site",
+        "domain": "imt-ip.pt",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "PT",
+        "lang": "pt",
+        "query": "site:ine.pt (ATV OR UTV OR quadriciclo OR quadriciclos)",
+        "kind": "site",
+        "domain": "ine.pt",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Europe",
+        "country": "IT",
+        "lang": "it",
+        "query": "site:quattroruote.it (ATV OR UTV OR quad OR quadriciclo)",
+        "kind": "site",
+        "domain": "quattroruote.it",
+        "status": "ok",
+        "items": 100
+      },
+      {
+        "region": "Europe",
+        "country": "IT",
+        "lang": "it",
+        "query": "site:yamaha-motor.eu (ATV OR UTV OR quad OR quadriciclo)",
+        "kind": "site",
+        "domain": "yamaha-motor.eu",
+        "status": "ok",
+        "items": 52
+      },
+      {
+        "region": "Europe",
+        "country": "GR",
+        "lang": "el",
+        "query": "site:yamaha-motor.eu (ATV OR UTV OR γουρούνα OR τετράτροχο)",
+        "kind": "site",
+        "domain": "yamaha-motor.eu",
+        "status": "ok",
+        "items": 9
+      },
+      {
+        "region": "Asia",
+        "country": "TR",
+        "lang": "tr",
+        "query": "site:tuik.gov.tr (ATV OR UTV OR quad)",
+        "kind": "site",
+        "domain": "tuik.gov.tr",
+        "status": "ok",
+        "items": 3
+      },
+      {
+        "region": "Asia",
+        "country": "TR",
+        "lang": "tr",
+        "query": "site:otomobil.com.tr (ATV OR UTV OR quad)",
+        "kind": "site",
+        "domain": "otomobil.com.tr",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Asia",
+        "country": "TR",
+        "lang": "tr",
+        "query": "site:yamaha-motor.eu (ATV OR UTV OR quad)",
         "kind": "site",
         "domain": "yamaha-motor.eu",
         "status": "ok",
@@ -12047,29 +12419,19 @@
         "region": "Russia & CIS",
         "country": "RU",
         "lang": "ru",
-        "query": "site:customs.gov.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
+        "query": "site:rosstat.gov.ru (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
         "kind": "site",
-        "domain": "customs.gov.ru",
+        "domain": "rosstat.gov.ru",
         "status": "ok",
-        "items": 1
+        "items": 0
       },
       {
-        "region": "Oceania",
-        "country": "AU",
-        "lang": "en",
-        "query": "site:fcai.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "region": "Russia & CIS",
+        "country": "KZ",
+        "lang": "ru",
+        "query": "site:kgd.gov.kz (ATV OR UTV OR квадроцикл OR квадроциклы OR мотовездеход)",
         "kind": "site",
-        "domain": "fcai.com.au",
-        "status": "ok",
-        "items": 1
-      },
-      {
-        "region": "Oceania",
-        "country": "AU",
-        "lang": "en",
-        "query": "site:farmonline.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
-        "kind": "site",
-        "domain": "farmonline.com.au",
+        "domain": "kgd.gov.kz",
         "status": "ok",
         "items": 0
       },
@@ -12077,79 +12439,129 @@
         "region": "Oceania",
         "country": "AU",
         "lang": "en",
-        "query": "site:agtrader.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "query": "site:productsafety.gov.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
         "kind": "site",
-        "domain": "agtrader.com.au",
+        "domain": "productsafety.gov.au",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Oceania",
+        "country": "AU",
+        "lang": "en",
+        "query": "site:safeworkaustralia.gov.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "safeworkaustralia.gov.au",
+        "status": "ok",
+        "items": 4
+      },
+      {
+        "region": "Oceania",
+        "country": "AU",
+        "lang": "en",
+        "query": "site:cfmoto.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "cfmoto.com.au",
         "status": "ok",
         "items": 6
       },
       {
         "region": "Oceania",
+        "country": "AU",
+        "lang": "en",
+        "query": "site:yamaha-motor.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "yamaha-motor.com.au",
+        "status": "ok",
+        "items": 26
+      },
+      {
+        "region": "Oceania",
+        "country": "AU",
+        "lang": "en",
+        "query": "site:kawasaki.com.au (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "kawasaki.com.au",
+        "status": "ok",
+        "items": 17
+      },
+      {
+        "region": "Oceania",
         "country": "NZ",
         "lang": "en",
-        "query": "site:cfmoto.co.nz (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "query": "site:worksafe.govt.nz (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
         "kind": "site",
-        "domain": "cfmoto.co.nz",
+        "domain": "worksafe.govt.nz",
         "status": "ok",
-        "items": 3
+        "items": 4
       },
       {
         "region": "Latin America",
         "country": "BR",
         "lang": "pt",
-        "query": "site:polaris.com (ATV OR UTV OR quadriciclo OR quadriciclos)",
+        "query": "site:yamaha-motor.com.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
         "kind": "site",
-        "domain": "polaris.com",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "domain": "yamaha-motor.com.br",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Latin America",
+        "country": "BR",
+        "lang": "pt",
+        "query": "site:honda.com.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
+        "kind": "site",
+        "domain": "honda.com.br",
+        "status": "ok",
+        "items": 4
       },
       {
         "region": "Latin America",
         "country": "MX",
         "lang": "es",
-        "query": "site:yamaha-motor.com.mx (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+        "query": "site:polaris.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
         "kind": "site",
-        "domain": "yamaha-motor.com.mx",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "domain": "polaris.com",
+        "status": "ok",
+        "items": 36
       },
       {
         "region": "Latin America",
         "country": "AR",
         "lang": "es",
-        "query": "site:acara.org.ar (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+        "query": "site:argentina.gob.ar (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
         "kind": "site",
-        "domain": "acara.org.ar",
-        "status": "ok",
-        "items": 0
+        "domain": "argentina.gob.ar",
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Latin America",
         "country": "CL",
         "lang": "es",
-        "query": "site:ine.gob.cl (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+        "query": "site:chileautos.cl (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
         "kind": "site",
-        "domain": "ine.gob.cl",
+        "domain": "chileautos.cl",
         "status": "ok",
-        "items": 0
+        "items": 4
       },
       {
         "region": "Latin America",
         "country": "CL",
         "lang": "es",
-        "query": "site:polaris.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+        "query": "site:autocosmos.cl (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
         "kind": "site",
-        "domain": "polaris.com",
-        "status": "ok",
-        "items": 35
+        "domain": "autocosmos.cl",
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Latin America",
         "country": "CO",
         "lang": "es",
-        "query": "site:incolmotos-yamaha.com.co (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+        "query": "site:dane.gov.co (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
         "kind": "site",
-        "domain": "incolmotos-yamaha.com.co",
+        "domain": "dane.gov.co",
         "status": "ok",
         "items": 0
       },
@@ -12157,59 +12569,29 @@
         "region": "Latin America",
         "country": "CO",
         "lang": "es",
-        "query": "site:polaris.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+        "query": "site:dian.gov.co (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+        "kind": "site",
+        "domain": "dian.gov.co",
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "region": "Latin America",
+        "country": "CO",
+        "lang": "es",
+        "query": "site:publimotos.com (ATV OR UTV OR cuatrimoto OR cuatriciclo OR quad)",
+        "kind": "site",
+        "domain": "publimotos.com",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Middle East",
+        "country": "AE",
+        "lang": "ar",
+        "query": "site:polaris.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
         "kind": "site",
         "domain": "polaris.com",
-        "status": "ok",
-        "items": 35
-      },
-      {
-        "region": "Africa",
-        "country": "ZA",
-        "lang": "en",
-        "query": "site:farmersweekly.co.za (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
-        "kind": "site",
-        "domain": "farmersweekly.co.za",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Africa",
-        "country": "ZA",
-        "lang": "en",
-        "query": "site:yamaha.co.za (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
-        "kind": "site",
-        "domain": "yamaha.co.za",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Middle East",
-        "country": "AE",
-        "lang": "ar",
-        "query": "site:fcsc.gov.ae (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
-        "kind": "site",
-        "domain": "fcsc.gov.ae",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Middle East",
-        "country": "AE",
-        "lang": "ar",
-        "query": "site:moec.gov.ae (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
-        "kind": "site",
-        "domain": "moec.gov.ae",
-        "status": "ok",
-        "items": 0
-      },
-      {
-        "region": "Middle East",
-        "country": "AE",
-        "lang": "ar",
-        "query": "site:can-am.brp.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
-        "kind": "site",
-        "domain": "can-am.brp.com",
         "status": "ok",
         "items": 0
       },
@@ -12217,41 +12599,101 @@
         "region": "Middle East",
         "country": "SA",
         "lang": "ar",
-        "query": "site:arabsauto.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+        "query": "site:zatca.gov.sa (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
         "kind": "site",
-        "domain": "arabsauto.com",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
-      },
-      {
-        "region": "Asia",
-        "country": "JP",
-        "lang": "ja",
-        "query": "site:autoby.jp (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
-        "kind": "site",
-        "domain": "autoby.jp",
+        "domain": "zatca.gov.sa",
         "status": "ok",
-        "items": 11
+        "items": 0
       },
       {
-        "region": "Asia",
-        "country": "JP",
-        "lang": "ja",
-        "query": "site:honda.co.jp (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
+        "region": "Middle East",
+        "country": "SA",
+        "lang": "ar",
+        "query": "site:saso.gov.sa (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
         "kind": "site",
-        "domain": "honda.co.jp",
+        "domain": "saso.gov.sa",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Middle East",
+        "country": "SA",
+        "lang": "ar",
+        "query": "site:arabgt.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+        "kind": "site",
+        "domain": "arabgt.com",
         "status": "ok",
         "items": 1
+      },
+      {
+        "region": "Middle East",
+        "country": "SA",
+        "lang": "ar",
+        "query": "site:polaris.com (ATV OR UTV OR \"مركبات الطرق الوعرة\" OR \"دراجات رباعية\")",
+        "kind": "site",
+        "domain": "polaris.com",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "China",
+        "country": "CN",
+        "lang": "zh",
+        "query": "site:segwaypowersports.com (ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车)",
+        "kind": "site",
+        "domain": "segwaypowersports.com",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "China",
+        "country": "CN",
+        "lang": "zh",
+        "query": "site:hisunmotor.com (ATV OR UTV OR SSV OR 全地形车 OR 沙滩车 OR 农夫车)",
+        "kind": "site",
+        "domain": "hisunmotor.com",
+        "status": "ok",
+        "items": 0
+      },
+      {
+        "region": "Asia",
+        "country": "JP",
+        "lang": "ja",
+        "query": "site:suzuki.co.jp (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
+        "kind": "site",
+        "domain": "suzuki.co.jp",
+        "status": "ok",
+        "items": 7
       },
       {
         "region": "Asia",
         "country": "IN",
         "lang": "en",
-        "query": "site:commerce.gov.in (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "query": "site:siam.in (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
         "kind": "site",
-        "domain": "commerce.gov.in",
+        "domain": "siam.in",
         "status": "ok",
         "items": 0
+      },
+      {
+        "region": "Asia",
+        "country": "IN",
+        "lang": "en",
+        "query": "site:autocarindia.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "autocarindia.com",
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "region": "Asia",
+        "country": "IN",
+        "lang": "en",
+        "query": "site:polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
+        "kind": "site",
+        "domain": "polaris.com",
+        "status": "ok",
+        "items": 36
       },
       {
         "region": "North America",
@@ -12310,8 +12752,8 @@
         "query": "(ATV OR UTV OR \"quad bike\") (\"marketing campaign\" OR \"brand ambassador\" OR sponsorship OR \"dealer promotion\" OR \"field days\")",
         "kind": "marketing",
         "domain": "",
-        "status": "ok",
-        "items": 0
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "region": "Latin America",
@@ -12355,9 +12797,9 @@
       }
     ],
     "translation": {
-      "processed": 54,
-      "validated": 71,
-      "fallback": 10,
+      "processed": 1,
+      "validated": 2,
+      "fallback": 0,
       "error": null
     },
     "pending": 0,
