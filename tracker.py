@@ -1,6 +1,8 @@
 import difflib, html, argparse, concurrent.futures, csv, datetime as dt, email.utils, hashlib, json, pathlib, re, unicodedata, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from intelligence import enrich, extract_facts, role_scores, market_fields, parse_date, google
 from quality import page_rejection, canonical_brands, actual_language, translation_language_ok, diagnostics, EDITORIAL, LISTING_HOSTS
+from direct import SOURCES, fetch_direct
+from run_diagnostics import diagnostics_run
 NOISY_DOMAINS=set()
 ROOT=pathlib.Path(__file__).resolve().parent
 UTC=dt.timezone.utc
@@ -61,7 +63,7 @@ def fetch(feed):
     try:
         req=urllib.request.Request(feed_url(feed),headers={'User-Agent':'Mozilla/5.0 (compatible; ATVUTVTracker/0.1)'})
         with urllib.request.urlopen(req,timeout=18) as response: data=parse_feed(response.read(4_000_000),feed)
-        return data,{'region':feed['region'],'country':feed['country'],'lang':feed['lang'],'query':feed['query'],'kind':feed.get('kind','discovery'),'domain':feed.get('domain',''),'status':'ok','items':len(data)}
+        return data,{'region':feed['region'],'country':feed['country'],'lang':feed['lang'],'query':feed['query'],'kind':feed.get('kind','discovery'),'domain':feed.get('domain',''),'status':'ok','items':len(data),'channel':'search','latest_published':max((i['published'] for i in data if i['published']),default=None)}
     except Exception as e: return [],{'region':feed['region'],'country':feed['country'],'lang':feed['lang'],'query':feed['query'],'kind':feed.get('kind','discovery'),'domain':feed.get('domain',''),'status':'error','error':str(e)[:300]}
 def merge(old,fresh):
     byid={i['id']:i for i in old}; byurl={i['url']:i for i in old}
@@ -71,10 +73,12 @@ def merge(old,fresh):
             for k in ['editions','query_regions','query_kinds']:
                 prev[k]=sorted(set(prev.get(k,[])+i.get(k,[])))
             if not prev.get('source_domain'): prev['source_domain']=i.get('source_domain','')
+            if i.get('published') and (not prev.get('published') or i.get('publisher_date_basis') in ('publisher','publisher_feed')):
+                prev['published']=i['published'];prev['publisher_date_basis']=i.get('publisher_date_basis')
             # Keep the original search link for provenance and prefer a matching publisher RSS link.
-            if google(prev['url']) and not google(i['url']) and 'direct_rss' in i.get('query_kinds',[]):
+            if google(prev['url']) and not google(i['url']) and any(k in i.get('query_kinds',[]) for k in ('direct_rss','direct_newsroom')):
                 prev['discovery_url']=prev['url'];prev['url']=i['url'];byurl[i['url']]=prev
-                if i.get('published'):prev['published']=i['published']
+                if i.get('published'):prev['published']=i['published'];prev['publisher_date_basis']=i.get('publisher_date_basis')
                 prev.pop('enrichment',None)
         else: byid[i['id']]=i; byurl[i['url']]=i
     return sorted(byid.values(),key=lambda i:i['published'] or i['first_seen'],reverse=True)
@@ -262,6 +266,7 @@ def classify(i):
     if i['regions']==['Unknown'] and scoped and (hits(RECALL,text) or hits(MARKET_REAL,text) or 'cfmoto' in name):i['regions']=[scoped];i['region_basis']='market_scoped_source'
     i['facts']=[m.group().strip() for m in re.finditer(r'(?:[$€£¥]\s*\d+(?:[,.]\d+)*(?:\s*(?:billion|million|thousand|bn))?|\b\d+(?:[,.]\d+)*\s*(?:cc|cm³|kWh|kW|hp|horsepower|Nm|%|units|tys\.\s*zł)\b)',text,re.I)]
     i['reason']='';i['score']=0
+    if hits(r'ćwiczeni[a-ząćęłńóśźż]* ratownicz|rescue drill|rescue exercise|rettungsübung|учени[яе].*спасател',text) and not hits(r'procurement|purchase|zakup|contract|tender|recall',text):i['reason']='routine_rescue_exercise';return False
     rejected=page_rejection(i)
     if rejected:i['reason']=rejected;return False
     if hits(r'\b(?:boat holdings|boat manufacturer|pontoon boats?|marine division|boat business|marine acquisition|watercraft)\b',text) and not (vehicle or model):i['reason']='unrelated_business';return False
@@ -332,7 +337,9 @@ def main():
     bootstrap=args.backfill or not previous.get('backfill_complete',False)
     feeds=scheduled_feeds(bootstrap)
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
-        for rows,log in pool.map(fetch,feeds): fresh.extend(rows); logs.append(log); print(log,flush=True)
+        for rows,log in pool.map(fetch,feeds): fresh.extend(rows); log['candidate_keys']=[(i['id'],i['url']) for i in rows]; logs.append(log); print({k:v for k,v in log.items() if k!='candidate_keys'},flush=True)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        for rows,log in pool.map(fetch_direct,SOURCES): fresh.extend(rows); log['candidate_keys']=[(i['id'],i['url']) for i in rows]; logs.append(log); print({k:v for k,v in log.items() if k!='candidate_keys'},flush=True)
     items=merge(old,fresh)
     if args.retry_translation:
         for i in items:
@@ -343,7 +350,14 @@ def main():
     detail_status=enrich(accepted)
     status={'processed':0,'error':'disabled'} if args.no_translate else translate(sorted(accepted,key=lambda i:i.get('event_published') or i.get('first_seen',''),reverse=True))
     old_ids={i['id'] for i in old}
-    report={'updated':now(),'new':sum(i['id'] not in old_ids for i in accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'0.6','quality':diagnostics(items,accepted,logs,fresh),'backfill':bootstrap,'backfill_complete':(previous.get('backfill_complete',False) or (bootstrap and bool(logs) and sum(l['status']=='ok' for l in logs)/len(logs)>=0.8)), 'coverage':{'configured_markets':len(EXPANSION['markets']),'candidate_targets':len(CONFIG['sources']),'candidate_domains':len({x['domain'] for x in CONFIG['sources']}),'publishers_with_accepted_items':len({i.get('source_domain') or i.get('source') for i in accepted}),'market_countries_with_evidence':sorted({c for i in accepted for c in i.get('market_countries',[])}),'source_countries_with_items':sorted({i['source_country'] for i in accepted if i.get('source_country')})},'enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh','en')) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh','en')) for i in accepted),'site_url':args.site_url}
+    accepted_ids={i['id'] for i in accepted}; accepted_urls={i['url'] for i in accepted}
+    previous_logs={(l.get('kind'),l.get('country'),l.get('lang'),l.get('query')):l for l in previous.get('feeds',[])}
+    for l in logs:
+        keys=l.pop('candidate_keys',[])
+        l['matched_accepted']=len({a for a,b in keys if a in accepted_ids or b in accepted_urls})
+        key=(l.get('kind'),l.get('country'),l.get('lang'),l.get('query'))
+        l['last_success']=now() if l['status']=='ok' else previous_logs.get(key,{}).get('last_success')
+    report={'updated':now(),'new':sum(i['id'] not in old_ids for i in accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'0.7','collection_diagnostics':diagnostics_run(items,accepted,fresh,logs,old_ids,now()),'quality':diagnostics(items,accepted,logs,fresh),'backfill':bootstrap,'backfill_complete':(previous.get('backfill_complete',False) or (bootstrap and bool(logs) and sum(l['status']=='ok' for l in logs)/len(logs)>=0.8)), 'coverage':{'configured_markets':len(EXPANSION['markets']),'candidate_targets':len(CONFIG['sources']),'candidate_domains':len({x['domain'] for x in CONFIG['sources']}),'publishers_with_accepted_items':len({i.get('source_domain') or i.get('source') for i in accepted}),'market_countries_with_evidence':sorted({c for i in accepted for c in i.get('market_countries',[])}),'source_countries_with_items':sorted({i['source_country'] for i in accepted if i.get('source_country')})},'enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh','en')) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh','en')) for i in accepted),'site_url':args.site_url}
     dump(ROOT/'data/archive.json',items); publish(accepted,report); print(json.dumps(report,ensure_ascii=False),flush=True)
     if not any(log['status']=='ok' for log in logs): print('WARNING: all feeds failed; previous data retained.',flush=True)
 if __name__=='__main__': main()

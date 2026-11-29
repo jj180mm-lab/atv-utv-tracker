@@ -278,5 +278,5 @@ def enrich(items):
         e=i.get('enrichment',{});
         if not e:
             i['enrichment']={'status':'not_attempted','facts':extract_facts(i['title'],i['url'],'title'),'reason':'outside recent window or run budget'}
-        i['event_published']=e.get('article_published') or i.get('published');i['date_basis']='publisher' if e.get('article_published') else 'feed' if i.get('published') else 'unknown'
+        i['event_published']=e.get('article_published') or i.get('published');i['date_basis']='publisher' if e.get('article_published') or i.get('publisher_date_basis')=='publisher' else 'publisher_feed' if i.get('publisher_date_basis')=='publisher_feed' else 'feed' if i.get('published') else 'unknown'
     return {'attempted':len(queue),'body_extracted':sum(i.get('enrichment',{}).get('status')=='body_extracted' for i in items),'title_only':sum(i.get('enrichment',{}).get('status')=='title_only' for i in items),'publisher_feeds_matched':sum(bool(v) for v in index.values()),'publisher_feeds_attempted':len(index)}
