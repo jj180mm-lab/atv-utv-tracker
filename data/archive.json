@@ -6003,7 +6003,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
@@ -6750,7 +6750,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
@@ -6796,7 +6796,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
@@ -7415,7 +7415,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
@@ -8123,7 +8123,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
@@ -16023,7 +16023,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "marketplace_non_event",
     "score": 0
   },
   {
@@ -19081,11 +19081,13 @@
     "categories": [
       "Procurement"
     ],
-    "roles": [],
+    "roles": [
+      "Sales"
+    ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "accepted",
-    "score": 63,
+    "reason": "routine_rescue_exercise",
+    "score": 0,
     "translation_rev": 5,
     "translation_status": {
       "zh": "token_checked",
@@ -19112,8 +19114,7 @@
       "market_basis": "unknown"
     },
     "event_published": "2026-11-27T12:41:00+00:00",
-    "date_basis": "publisher",
-    "related_sources": []
+    "date_basis": "publisher"
   },
   {
     "id": "7f3879a291aaf0c15eb3d14b",
@@ -21578,6 +21579,43 @@
     ],
     "translations": {
       "pt": "Câmara de Cláudio aprova sistema municipal de cultura com duas emendas no projeto"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "ec9ae8e5d02a25dbc33e56a2",
+    "title": "Irmandade de Monsenhor João Alexandre pede apoio da Câmara para retomar construção do salão do reinado",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT3ZkZDhKODdrYk0xX2pVVnNjZzhIckNmcWVsU1JzU0tJbGM2T2U5b19FTFJ5aUtELVZEd050M2NIZ3FUWHJBVGZGTHdWXzZqVFdSTGVwWFA3eW4tbHBmX3ZLamZJYkQyVjV5OHo0TzBGdXBWT1lrMmpnUTlBazd5MmI1SzUwdTcwWlE4WlQ3MG9lX2Nua0sxQ2FINllOdWZBV2E5Y2xKWjRJT2FaM1BuUU5yM1pzY1BxWlhhWWxlczI3cV93TTJXUW1KeDMtZ2ZFSnVxWk9XUnhKSzBIZG4xQ2pLZ0VtQXg0cC1xRkpn?oc=5",
+    "source": "Câmara Municipal de Cláudio - MG",
+    "published": "2026-11-27T09:28:46+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "camaraclaudio.mg.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "Irmandade de Monsenhor João Alexandre pede apoio da Câmara para retomar construção do salão do reinado"
     },
     "source_tier": "data",
     "source_search_edition": "BR",
@@ -26647,10 +26685,12 @@
     ],
     "source_domain": "dirtwheelsmag.com",
     "query_regions": [
-      "North America"
+      "North America",
+      "Unknown"
     ],
     "query_kinds": [
-      "direct_rss"
+      "direct_rss",
+      "site"
     ],
     "translations": {
       "en": "CHRISTMAS FOR BIG BOYS WITH SXS AND ATV TOYS"
@@ -28258,6 +28298,43 @@
     "source_tier": "data",
     "source_search_edition": "PL",
     "source_country": "PL",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "a3b0c43eb40b2c82ac8a98f8",
+    "title": "Throttle Body Assembly",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOajVKVG1LMnNKdEt4ekpaVDMxQkNrMTJyZmo5TUYzOGhJWi1GTjZRMXhjTU1SaHg5VkJTOUdPREpSZHZsaS14cE9IUEM4Uy1qeVYyb2pUVEZpWmlWM0xlN0t6Vkh0RWhET3V5U1dRS1d6NC1hTVN3SXhzRXRiTm9pOFVB?oc=5",
+    "source": "BRP Official Website",
+    "published": "2026-11-26T12:10:58+00:00",
+    "first_seen": "2026-11-29T01:37:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CA"
+    ],
+    "source_domain": "can-am-shop.brp.com",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Throttle Body Assembly"
+    },
+    "source_tier": "official",
+    "source_search_edition": "CA",
+    "source_country": "CA",
     "companies": [],
     "categories": [
       "Other"
@@ -30847,6 +30924,43 @@
     "translation_status": {},
     "roles": [],
     "facts": []
+  },
+  {
+    "id": "37bc4686813cead78a13246c",
+    "title": "Hex. Screw M10 X 70",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObmE4ellxYjg5OEtOVlJsWGpNQjQ5enlvNUR5X0xiT0tQS1ZzQzl0NDJBRXBLamE5eXRjTXhoXzhpLW40ZnRJYUxuSWZqZ2NNWWtJbzdDdHVMUnlIZnFzMTJzYmphNHFlcFZQQml3US02Rmp0elFXWEROc1hzeFNwaw?oc=5",
+    "source": "BRP Official Website",
+    "published": "2026-11-26T01:34:14+00:00",
+    "first_seen": "2026-11-29T01:37:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CA"
+    ],
+    "source_domain": "can-am-shop.brp.com",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Hex. Screw M10 X 70"
+    },
+    "source_tier": "official",
+    "source_search_edition": "CA",
+    "source_country": "CA",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
   },
   {
     "id": "304b8a7be24037e57c1bd302",
@@ -33561,6 +33675,43 @@
     "source_tier": "trade",
     "source_search_edition": "AT",
     "source_country": "AT",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "a596691c5e099b1777436f2d",
+    "title": "Sempi intensifica combate à violência contra mulheres com mobilização em Teresina; programação segue até 10 de dezembro",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdEFnODBUTnBhdW8xNnZEQ2ttODU1OFZHcUxoR2dzdHhUWFlEczR1c2dselVRTEhZUnRsOHp0MDhBd091T3B3bm5HQ05MaEFfemFJMjloQ18wQ2pISnhSMmdIZmMtQ0podG8wenRWVlhjOTJscVhBdkdCak5nRE9iNlZKb3lOQVV1QWJEcXlsZ3N2V0lPMm5JbUFiajJQUXJuTW1EOVB2blpjVFRDMWVfZWFWRjU3THhyLVZRd2ljaVpkcVFycnFJakI1UUJfMDY0Um1pN2lTY1A?oc=5",
+    "source": "Governo do Piauí",
+    "published": "2026-11-25T15:56:03+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "www.pi.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "Sempi intensifica combate à violência contra mulheres com mobilização em Teresina; programação segue até 10 de dezembro"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
     "companies": [],
     "categories": [
       "Other"
@@ -36581,7 +36732,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "marketplace_non_event",
     "score": 0
   },
   {
@@ -37890,6 +38041,43 @@
     "score": 0
   },
   {
+    "id": "ad8ab4b964807f11b73afb19",
+    "title": "RH Front Underbody Panel",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVG9FczhhdW04X0NEUVdKUWVmWmhwWVZOUF8yTXR5WHBpWDVTbkIxTHZWTlFVblBndWJCU3VERFhuMkphTGpqaUN6OTcybVYzdWNydWxFMlNLczhLUnd1alU5TEtTYUVLRl94UXdxMTEtNGZnZjlHei11V0RWd1FjdmswT2NMTGlZ?oc=5",
+    "source": "BRP Official Website",
+    "published": "2026-11-25T02:41:00+00:00",
+    "first_seen": "2026-11-29T01:37:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CA"
+    ],
+    "source_domain": "can-am-shop.brp.com",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "RH Front Underbody Panel"
+    },
+    "source_tier": "official",
+    "source_search_edition": "CA",
+    "source_country": "CA",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "a56e1b6827c68b0b59799ded",
     "title": "Hex. Flange Screw M5 X 30",
     "lang": "en",
@@ -37949,6 +38137,43 @@
     ],
     "translations": {
       "en": "Sealant Loctite 648"
+    },
+    "source_tier": "official",
+    "source_search_edition": "CA",
+    "source_country": "CA",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "b51b42bf2777399d83df1f3c",
+    "title": "Hex. Screw M8 X 45",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DbDU4TGhXT0xXZUk3VGVSMGdYcDU2dlFBSnh2Q25GT2NMQ0F2QzJfYzBCdkF1NjBzb1RhRnQxSHRKU2kteHlXY3ZUcHk4UnVDTWVlbldCN2R6UGNrLWVOTi1SUllLRmtUaTJlaWdoakpUbWRlRWNHcC1JLWZ1d28?oc=5",
+    "source": "BRP Official Website",
+    "published": "2026-11-25T02:38:55+00:00",
+    "first_seen": "2026-11-29T01:37:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CA"
+    ],
+    "source_domain": "can-am-shop.brp.com",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Hex. Screw M8 X 45"
     },
     "source_tier": "official",
     "source_search_edition": "CA",
@@ -38082,6 +38307,43 @@
     "translation_status": {},
     "roles": [],
     "facts": []
+  },
+  {
+    "id": "fe731e018547dd0b43cf2557",
+    "title": "Hex. Screw M8 X 70",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyMXgxcXVZelU4OGRSU2tWRWFwMThlZWt1eTdfSnJjM0E3Q19nbWJQWHEtb3lWZWNpZGJMY0R0enZGb1I1N0tydTF1czNIWDNibExjTkl5WVo3Vl9zTTdsaXRHSHkteFpweDBBVnc2SzhiQjlNR3lfYWJHZVlrRVE?oc=5",
+    "source": "BRP Official Website",
+    "published": "2026-11-25T02:07:58+00:00",
+    "first_seen": "2026-11-29T01:37:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CA"
+    ],
+    "source_domain": "can-am-shop.brp.com",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Hex. Screw M8 X 70"
+    },
+    "source_tier": "official",
+    "source_search_edition": "CA",
+    "source_country": "CA",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
   },
   {
     "id": "d90520dcaeb1290eb3982673",
@@ -39326,10 +39588,12 @@
     ],
     "source_domain": "utvactionmag.com",
     "query_regions": [
-      "North America"
+      "North America",
+      "Unknown"
     ],
     "query_kinds": [
-      "direct_rss"
+      "direct_rss",
+      "site"
     ],
     "translations": {
       "en": "POLARIS’ GLAMIS CAMP RZR 2026"
@@ -42733,10 +42997,12 @@
     "editions": [
       "GB",
       "IE",
-      "US"
+      "US",
+      "ZA"
     ],
     "source_domain": "www.polaris.com",
     "query_regions": [
+      "Africa",
       "Europe",
       "Unknown"
     ],
@@ -43292,10 +43558,12 @@
     ],
     "source_domain": "dirtwheelsmag.com",
     "query_regions": [
-      "North America"
+      "North America",
+      "Unknown"
     ],
     "query_kinds": [
-      "direct_rss"
+      "direct_rss",
+      "site"
     ],
     "translations": {
       "en": "VALOR’S NEW F1 FORGED WHEELS BRING MUSCLE AND CUSTOM STYLE TO YOUR SXS"
@@ -44943,10 +45211,12 @@
     ],
     "editions": [
       "CA",
-      "US"
+      "US",
+      "ZA"
     ],
     "source_domain": "www.polaris.com",
     "query_regions": [
+      "Africa",
       "North America",
       "Unknown"
     ],
@@ -45503,6 +45773,43 @@
     "source_tier": "trade",
     "source_search_edition": "DE",
     "source_country": "DE",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "7e0c3c51e6f145019eacab92",
+    "title": "Hex.Flange Threadlock Screw M8 X 20",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHRKcFFuMEdiZVRFWEo4b2NYYkltV2xqOTlTVWJZdDNGeTkwUW55dVFnU0EzV0lYbEx4Nmg1Mk9NS3VzRTd3QThpaFR2MUFvRW1XeElXZHZVLUJ5VjFfZ0xtZ0djRjVmM2ZUcEZtVWJxdVA3TWxCMjJHWmhyMmRfMmpQcmMwcEtJWHBPbjR2bVNPSWVkNWpv?oc=5",
+    "source": "BRP Official Website",
+    "published": "2026-11-24T08:55:39+00:00",
+    "first_seen": "2026-11-29T01:37:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CA"
+    ],
+    "source_domain": "can-am-shop.brp.com",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Hex.Flange Threadlock Screw M8 X 20"
+    },
+    "source_tier": "official",
+    "source_search_edition": "CA",
+    "source_country": "CA",
     "companies": [],
     "categories": [
       "Other"
@@ -48474,10 +48781,12 @@
     ],
     "source_domain": "dirtwheelsmag.com",
     "query_regions": [
-      "North America"
+      "North America",
+      "Unknown"
     ],
     "query_kinds": [
-      "direct_rss"
+      "direct_rss",
+      "site"
     ],
     "translations": {
       "en": "ITP HOLESHOT XCR SPORT ATV TIRES: RACE TESTED"
@@ -50992,15 +51301,14 @@
       "Pricing"
     ],
     "roles": [
-      "Sales",
-      "Product planning",
       "Management",
-      "Marketing"
+      "Product planning",
+      "Sales"
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "accepted",
-    "score": 89,
+    "reason": "transaction_listing",
+    "score": 0,
     "market_countries": [],
     "market_basis": "unknown",
     "role_scores": {
@@ -51022,8 +51330,7 @@
       "market_basis": "unknown"
     },
     "event_published": "2026-11-23T08:00:00+00:00",
-    "date_basis": "feed",
-    "related_sources": []
+    "date_basis": "feed"
   },
   {
     "id": "b1198c487811455005e10b91",
@@ -53819,15 +54126,14 @@
       "Pricing"
     ],
     "roles": [
-      "Sales",
-      "Product planning",
       "Management",
-      "Marketing"
+      "Product planning",
+      "Sales"
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "accepted",
-    "score": 89,
+    "reason": "transaction_listing",
+    "score": 0,
     "market_countries": [],
     "market_basis": "unknown",
     "role_scores": {
@@ -53849,8 +54155,7 @@
       "market_basis": "unknown"
     },
     "event_published": "2026-11-22T08:00:00+00:00",
-    "date_basis": "feed",
-    "related_sources": []
+    "date_basis": "feed"
   },
   {
     "id": "e0f8a2b9a3d5b917788cd800",
@@ -54436,15 +54741,14 @@
       "Pricing"
     ],
     "roles": [
-      "Sales",
-      "Product planning",
       "Management",
-      "Marketing"
+      "Product planning",
+      "Sales"
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "accepted",
-    "score": 84,
+    "reason": "transaction_listing",
+    "score": 0,
     "market_countries": [],
     "market_basis": "unknown",
     "role_scores": {
@@ -54466,8 +54770,7 @@
       "market_basis": "unknown"
     },
     "event_published": "2026-11-21T22:37:53+00:00",
-    "date_basis": "feed",
-    "related_sources": []
+    "date_basis": "feed"
   },
   {
     "id": "c50b58df3f461a3fcc5f66ba",
@@ -57505,6 +57808,43 @@
     "score": 0
   },
   {
+    "id": "635e10644b93bad8aeb856fd",
+    "title": "1000R Side Decal - Fiery Red",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTzJFNFJvc0dHaWNVTzRMbUc5d3ZvekR1U2lGb29QcmJyb0drbWNTUkZYdGUwUlN2NjZ5Q1ZNYmszYW9XSkJKVFFZY2g4LUxyQjV4Si1jNkxVemdmcHh3a3ppNmN6UUh6UmhHamFCdVJLamN4TlczcktNX0w1bWw5NThMNGp5OFI5X2VuUQ?oc=5",
+    "source": "BRP Official Website",
+    "published": "2026-11-20T19:10:37+00:00",
+    "first_seen": "2026-11-29T01:37:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CA"
+    ],
+    "source_domain": "can-am-shop.brp.com",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "1000R Side Decal - Fiery Red"
+    },
+    "source_tier": "official",
+    "source_search_edition": "CA",
+    "source_country": "CA",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "f16ef20db6783ce894a585ee",
     "title": "Stiga Club Garden CG 98H! Lagerabverkauf!, 16 PS, 2025 Baujahr",
     "lang": "de",
@@ -58168,10 +58508,12 @@
     ],
     "source_domain": "utvactionmag.com",
     "query_regions": [
-      "North America"
+      "North America",
+      "Unknown"
     ],
     "query_kinds": [
-      "direct_rss"
+      "direct_rss",
+      "site"
     ],
     "translations": {
       "en": "LOEB FRAYMÉDIA MOTORSPORT – RZR FACTORY RACING REVEALS DAKAR PLANS"
@@ -62280,10 +62622,12 @@
     ],
     "source_domain": "dirtwheelsmag.com",
     "query_regions": [
-      "North America"
+      "North America",
+      "Unknown"
     ],
     "query_kinds": [
-      "direct_rss"
+      "direct_rss",
+      "site"
     ],
     "translations": {
       "en": "POLARIS SWEEPS BAJA 1000 UTV PODIUM AFTER HEGER’S DRAMATIC CHARGE"
@@ -64657,6 +65001,13 @@
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSjZlOVdWeHY0aGlXLU04Um9YZ296Y2Z4dXdicVZJYjRNSDhfb3FuQ2RpUmFOWUsyUDFtYS1oZEdqeFZILTdTdUtFX20wZ3BRMl9CT3Q2Unh6dXBZTXRablNLYmVDNFFVVTBHRzRoeDlXR3NNX2ltUjBCYlpTeTlfWFNGemRWaHJzcjF3ag?oc=5",
         "published": "2026-11-19T08:00:00+00:00",
         "facts": []
+      },
+      {
+        "title": "Z-26-03 RZR Safety Recall | Polaris Off-Road US",
+        "source": "Polaris",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR1lacVRiMEhpbkZGLTJIZzB6TEN0MU01NkFJLU9iVzdYa3FaWDdvUEphd2lFbXNiSHEwaWMxSXh0aW9aOHJiWGlpbFo1UXdGVlRDcHM5SGgtQkRwbmV4YjZSdGRyLTJlVlVIU21pRzQyZWxwMzJrcW5PelVwUlBqbXVEeVFQXzBoQU1Zcg?oc=5",
+        "published": "2026-11-19T08:00:00+00:00",
+        "facts": []
       }
     ]
   },
@@ -65078,14 +65429,12 @@
       "Quality"
     ],
     "roles": [
-      "Sales",
-      "Product planning",
       "Engineering",
-      "Management"
+      "Product planning"
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "accepted",
+    "reason": "near_duplicate",
     "score": 83,
     "market_countries": [],
     "market_basis": "unknown",
@@ -65109,7 +65458,7 @@
     },
     "event_published": "2026-11-19T08:00:00+00:00",
     "date_basis": "feed",
-    "related_sources": []
+    "duplicate_of": "bfc28f42debc3304cc5a2272"
   },
   {
     "id": "49076a84f81f4f91c3012a30",
@@ -65851,6 +66200,45 @@
     "roles": [],
     "region_basis": "unknown",
     "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "5df4dca3b389d3491028a468",
+    "title": "Tractor Agrinar T90-4 90 HP",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55elN1V0FNbExsSlVWY0d5TE9BeWRyYkxxWDBlWDU3X2prV1psdWFZOUxKeXJjT2xRMFZfQlV2VExhb1doQkpWZFloUHhyU1pSdVhHaGlTWDZVbGEtWFRtdDVRQkV4elMwSVE?oc=5",
+    "source": "Agrofy",
+    "published": "2026-11-19T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AR"
+    ],
+    "source_domain": "www.agrofy.com.ar",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "es": "Tractor Agrinar T90-4 90 HP"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AR",
+    "source_country": "AR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [
+      "90 HP"
+    ],
     "reason": "outside_product_scope",
     "score": 0
   },
@@ -66837,6 +67225,43 @@
     "score": 0
   },
   {
+    "id": "071fb68ce148f2fb8f72fe5d",
+    "title": "Hoods, Fenders & Panels",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU2VKRkpoOTV2WGtCRHdFSmNUZ3F4NW53emlKLTRFbTFhU3lxNF9JVzFGbkJYV2hseXZ1OEVRX0ZQbEUxRXBaS2xWejBRNWJEdHVScy12U3RhdThpdkpQa1BtMVJHNkV3REg5N21BMXNzOWNkV3YzQUU1MDdKYUNzdU1VRjcwWk1nZVRJdVp4MWU0eHZkRW1hZzV1eTc?oc=5",
+    "source": "BRP Official Website",
+    "published": "2026-11-18T23:44:16+00:00",
+    "first_seen": "2026-11-29T01:37:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CA"
+    ],
+    "source_domain": "can-am-shop.brp.com",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Hoods, Fenders & Panels"
+    },
+    "source_tier": "official",
+    "source_search_edition": "CA",
+    "source_country": "CA",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "feb6519f4ad6a1bbe8539ac5",
     "title": "Inzeráty motobazaru za den 19.11.2026",
     "lang": "cs",
@@ -67301,10 +67726,12 @@
     ],
     "source_domain": "utvactionmag.com",
     "query_regions": [
-      "North America"
+      "North America",
+      "Unknown"
     ],
     "query_kinds": [
-      "direct_rss"
+      "direct_rss",
+      "site"
     ],
     "translations": {
       "en": "Segway Powersports Claims One-Two Finish in SCORE Baja 1000 Debut"
@@ -75396,6 +75823,45 @@
     "score": 0
   },
   {
+    "id": "15de98af9528a3a49d6eaa47",
+    "title": "Cemig investe R$ 5,8 bilhões para preparar rede elétrica de MG para eventos climáticos severos",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQktQVDhRS2RsbnFPd2Z3NkhQeW5tSWNZekd2SndsMEZDRXlOUWx0TFBDd2lVOFQxb19SVUNINFBZTTgxczdrX2lRdGNBcUFQVzVzcDd3WUo2YmxNVmkwS0hlZ2J6MzQtWlFEMVc2VTZsVzVLbnc4LVhCSkxmdHpIV1JHWjh0NDh6NVdCeTAxUkZEbjQ?oc=5",
+    "source": "Secretaria de Estado de Desenvolvimento Econômico",
+    "published": "2026-11-17T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "desenvolvimento.mg.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "Cemig investe R$ 5,8 bilhões para preparar rede elétrica de MG para eventos climáticos severos"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [
+      "$ 5,8"
+    ],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "8e000375ed3cdfcf8fd8f6eb",
     "title": "Ökad upplåning i räntebärande värdepapper",
     "lang": "sv",
@@ -75626,6 +76092,43 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "b723b077412147dea634f469",
+    "title": "mil quatrocentos e noventa e cinco metros quadrados), com a finalidade de",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUJmTDlQOW1pZTYxY1d0OFl4ZGV5R2JlU2RJQ0tQUFM0bWFzaFpUcEZram11YVdtYkVEeWpuRElxX2JZMUlfS3ZHM01MU1NlOVdUSWhwVmRRdnMyS1V0QkRhcEJjMnVOb2RqQlJmZmtuaXhHbmtCS29GQi15Mkw4WjA4Q1hOU3lTdlBQT2szci0?oc=5",
+    "source": "camarauirauna.pb.gov.br",
+    "published": "2026-11-17T04:38:20+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "camarauirauna.pb.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "mil quatrocentos e noventa e cinco metros quadrados), com a finalidade de"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
     "score": 0
   },
   {
@@ -79909,6 +80412,80 @@
     "score": 0
   },
   {
+    "id": "6ca73a739053a55c1e351079",
+    "title": "New Holland TT4.65 4WD",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQkg3eHJlYkNydEY3am1pemRBdHN0MmJ5cDhlV1BRZ3ZnZkVGNE1BSl9xc2F0SWsxYWZ6cXVmVEFzQ0xoY2dIMlVNWEk5VWpsSTVDOW91WnZBWGx1SDFYNm1FMlVfQlhGRnlLQVFMVlNqVzFHRFRxMUU3M0NrZVJSNUxWTzVfY1RuTGJKaGdn?oc=5",
+    "source": "Agrofy",
+    "published": "2026-11-16T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AR"
+    ],
+    "source_domain": "www.agrofy.com.ar",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "es": "New Holland TT4.65 4WD"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AR",
+    "source_country": "AR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "804a5874908952ebecb65fa2",
+    "title": "Campo 5.000 hectareas Mixto Las Avispas- Dep.San Cristobal",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVzZkcndERmcwOEZ0UWVoSk5Ya005NndhNHAwRVlzTExDVHNzcUdoV3puWkhiWDJCV3U4cU9vWkQzRW1aaFczX2dENGRxR3RCUTFqd0NjOEhnNVJnaGRNcmxIRjZlczVXTmFqMXp2LUN5Y0dnUEtxcmRCUG1OWVdHc2RnY1NWcUFsbUJWQ1ZZYw?oc=5",
+    "source": "Agrofy",
+    "published": "2026-11-16T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AR"
+    ],
+    "source_domain": "www.agrofy.com.ar",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "es": "Campo 5.000 hectareas Mixto Las Avispas- Dep.San Cristobal"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AR",
+    "source_country": "AR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "2083a2c3c0eebf106156e7c5",
     "title": "2027 YFZ450R SE For Sale at- POWERSPORTS ST AUGUSTINE in ST AUGUSTINE, FL.",
     "lang": "en",
@@ -82644,15 +83221,14 @@
       "Pricing"
     ],
     "roles": [
-      "Sales",
-      "Product planning",
       "Management",
-      "Marketing"
+      "Product planning",
+      "Sales"
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "accepted",
-    "score": 89,
+    "reason": "transaction_listing",
+    "score": 0,
     "market_countries": [],
     "market_basis": "unknown",
     "role_scores": {
@@ -82674,8 +83250,7 @@
       "market_basis": "unknown"
     },
     "event_published": "2026-11-15T10:47:14+00:00",
-    "date_basis": "feed",
-    "related_sources": []
+    "date_basis": "feed"
   },
   {
     "id": "d7011acbd71a3e6ecec993bf",
@@ -84615,6 +85190,47 @@
     "score": 0
   },
   {
+    "id": "bffea3e38eb613654f0d8435",
+    "title": "Продажа BMW X5 2025, 15 800 000 руб",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxcG5oclFkZTB4YlNyb016MTRNSDZYNFFTNUtOT1hwbDhSTHFaQ0VZVWk1T3ByWVBUX0RsZ0RQdUNXR0ZRZHc5WTZROElYYnE5NnNvYlVhNk96eGtMT3c?oc=5",
+    "source": "Дром Авто",
+    "published": "2026-11-14T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RU"
+    ],
+    "source_domain": "auto.drom.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "Продажа BMW X5 2025, 15 800 000 руб"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RU",
+    "source_country": "RU",
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "marketplace_non_event",
+    "score": 0
+  },
+  {
     "id": "2d10ceefeb70c23150ca4bc3",
     "title": "Lower Left Body Panel - Legion Red",
     "lang": "en",
@@ -86027,7 +86643,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
@@ -87805,6 +88421,45 @@
     "score": 0
   },
   {
+    "id": "fb4023e8b65c0943cb340fb4",
+    "title": "Tractor Hanomag STARK AGR4 -25HP - 4WD Agrícola",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZG1GWmFnc3paamtFdkw2VU1Eeld2a19naXlIYTh6TmpoWnNMS0Q0VlItTG0zZWRHdGJ4cDYycWpaTnFNTzlZbDk1UGdhYzRmSkdqMUluNVhSMzhxX2E5MVYwdWVYQWlSMUZMWmZZN3pSbklMYXVrWmRzZV95bGgwdW1QX2w?oc=5",
+    "source": "Agrofy",
+    "published": "2026-11-13T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AR"
+    ],
+    "source_domain": "www.agrofy.com.ar",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "es": "Tractor Hanomag STARK AGR4 -25HP - 4WD Agrícola"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AR",
+    "source_country": "AR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [
+      "25HP"
+    ],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "54aa4f2aac33b8c55bb76e1b",
     "title": "上野動物園がヤマハランドカーをベースにした「アジアゾウカート」を導入",
     "lang": "ja",
@@ -88091,6 +88746,7 @@
     ],
     "source_domain": "powerhousemotors.dz.cfmotousa.com",
     "query_regions": [
+      "North America",
       "Unknown"
     ],
     "query_kinds": [
@@ -88294,6 +88950,43 @@
     "source_tier": "trade",
     "source_search_edition": "AT",
     "source_country": "AT",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "ff61061b59e540b5ec86137b",
+    "title": "Prefeitura de Senador Guiomard quase atinge selo de transparência em 2026 e inicia força-tarefa para ajustes técnicos",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRm84V2k0aEhqM2Z1LWtpLXlIUl9HTzVnbmhzSGpFZEpqb3ZqZ1hPQjZUc1B0ZHl6X2hsZFRQZ2NxTWl4Mnc1OWFLUS1LUU5PX0tVZUMyMnR6b01QRGdoMGg0UlBwMm9DWFlEcjJ1U19xenZkQVpYNWp3a2xuaUpnNTJ6eUZ3anNwakNFdlFWcWYtTm84ZjJsdnQ1MmlSNXRDWW1NX1VUQnZZVU9yTEhVZXVNeXkzSUhsa1UyUl9KRjRDdUZYNjJSZXVyUWRndmNpN2Y5LTNnc0lUUGp4RnN2Z3dFZWZ6enda?oc=5",
+    "source": "Prefeitura de Senador Guiomard",
+    "published": "2026-11-13T01:33:30+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "www.senadorguiomard.ac.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "Prefeitura de Senador Guiomard quase atinge selo de transparência em 2026 e inicia força-tarefa para ajustes técnicos"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
     "companies": [],
     "categories": [
       "Other"
@@ -92027,6 +92720,43 @@
     "score": 0
   },
   {
+    "id": "1bd27e567533e8fd1024a38c",
+    "title": "Pulverizador New Holland SP 3500",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFVENVT0o2bml2dXl1Q2RJZ20wSy03RzVCcC1ZYi1jaVA2MkJ5Wi01dExVWjl3emFUdE9YOVlhTkJqSldsT25pYUFtOEE0SHBwdEtQRkNLUXhjV2RfVUotZXhjZDNCbk5hQnBOdzhub3Y?oc=5",
+    "source": "Agrofy",
+    "published": "2026-11-12T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AR"
+    ],
+    "source_domain": "www.agrofy.com.ar",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "es": "Pulverizador New Holland SP 3500"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AR",
+    "source_country": "AR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "db51dcbd5bf4a7b1d80c1e7f",
     "title": "Howell Powersports",
     "lang": "en",
@@ -92947,6 +93677,43 @@
     "source_tier": "data",
     "source_search_edition": "NZ",
     "source_country": "NZ",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "5532a2a798f80c2874ac7139",
+    "title": "Feira da Agricultura Familiar movimenta Joaquim Gomes e valoriza produtores locais",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWGlzNEF6WWc5T2h2NE9mUUtkV3hyLWFEcld4TlZ4MGk4eTZBT0VheVhvdnFrV0ZSdU9GbXAyVmRyODJ5cHNtRGUyeDI5VDhFbkVzQXNrcTN6cThXUWNzZXZ6OFdkS3lnVEhUYjNJQXZBUzl4OUd0ZmlnVDJOcVRTRUFpS19fNlZQb2ozTVZQeEhwa1JyUEJnX2xzTHVUQVJvdmpZN3RDZ0JrNDNBa0lwRlVfZnc?oc=5",
+    "source": "Prefeitura de Joaquim Gomes AL",
+    "published": "2026-11-11T18:44:13+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "joaquimgomes.al.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "Feira da Agricultura Familiar movimenta Joaquim Gomes e valoriza produtores locais"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
     "companies": [],
     "categories": [
       "Other"
@@ -98158,10 +98925,12 @@
     ],
     "source_domain": "utvactionmag.com",
     "query_regions": [
-      "North America"
+      "North America",
+      "Unknown"
     ],
     "query_kinds": [
-      "direct_rss"
+      "direct_rss",
+      "site"
     ],
     "translations": {
       "en": "KTM X-BOW ANNOUNCES NEW 330 HORSEPOWER ARROW SXS"
@@ -101060,6 +101829,47 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "d4abdf0732ff90eebc70d26a",
+    "title": "Продажа Тойота Ленд Крузер Прадо 2008, 2 150 000 руб",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUGN1NVZkbDFzVjQ3a3pOc1hrbjR4czRxTFpQbC1zbEdNQWNFdVV1WWlfcFlvSWhsX3A3QjJVNmh0NEw0QzJGdzdhU0lNS2JKNThJNERXWFk5cUdRVzBCSWNZN1lwNXh1RVlTV3VuLWZOeEVZakZ2Tng1WjNabUotd3AwdVNsUQ?oc=5",
+    "source": "Дром Авто",
+    "published": "2026-11-10T00:42:13+00:00",
+    "first_seen": "2026-11-29T01:37:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RU"
+    ],
+    "source_domain": "auto.drom.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "Продажа Тойота Ленд Крузер Прадо 2008, 2 150 000 руб"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RU",
+    "source_country": "RU",
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "marketplace_non_event",
     "score": 0
   },
   {
@@ -104998,6 +105808,43 @@
     "score": 0
   },
   {
+    "id": "07a591b41b81c28303f4c01f",
+    "title": "IBGE abre inscrições para quatro vagas de recenseador em Joaquim Gomes",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOVA2Y2lTaXlXR2dKRVNiRWRJYUE5SkRJak1rSlZyazVYV3hfNGJsQmtNNkFXMkwxbE10SmJjUVg0eFIwajVjdnotTGRYMTlPRlE3ZDVSMVJhUFlQbVdIVHJJZndQc0M4NlhLY19EYU9LalJoMzJmOGdSRXJtN0p6dXgtRkxJcVZlWDhER1ZMZUxwVWJIU00yUmxsa2pmSU94UmRFYQ?oc=5",
+    "source": "Prefeitura de Joaquim Gomes AL",
+    "published": "2026-11-09T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "joaquimgomes.al.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "IBGE abre inscrições para quatro vagas de recenseador em Joaquim Gomes"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "753c26979204006f76857159",
     "title": "ATV and SxS promotions - Can-Am Off-Road",
     "lang": "en",
@@ -108039,6 +108886,88 @@
     "score": 0
   },
   {
+    "id": "e88d2aad580430aebe96c4f9",
+    "title": "Продажа Renault Duster 2014, 862 200 руб",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01aU1ZdllVbnh4bklzWk1uQ1F3cms4Q3NtdUJPT1FzbjhQb1BKNDFqOWstYWhGSEM0Tk9wM3NTOHpvRUQ2WXlWN0VNcGJtZG1fYUFrZDE4N3ZQNVV5Z2RKSlR0VXJnMWpN?oc=5",
+    "source": "Дром Авто",
+    "published": "2026-11-07T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RU"
+    ],
+    "source_domain": "auto.drom.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "Продажа Renault Duster 2014, 862 200 руб"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RU",
+    "source_country": "RU",
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "marketplace_non_event",
+    "score": 0
+  },
+  {
+    "id": "f8e4833ed368216afb931431",
+    "title": "Продажа Хавейл М6 2026, 2 349 000 руб",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVGdPSGVDQ0JLMzJ1UFE3QUJaMHdCMF9oRDBFcDlyTlNHSWJrTEZfcmlBbzY2VmdNc2tQd01Uc1BkdkJLb1FDNlFqMkZyLXRFSmdjckYzU1hNdVFM?oc=5",
+    "source": "Дром Авто",
+    "published": "2026-11-07T05:57:11+00:00",
+    "first_seen": "2026-11-29T01:37:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RU"
+    ],
+    "source_domain": "auto.drom.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "Продажа Хавейл М6 2026, 2 349 000 руб"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RU",
+    "source_country": "RU",
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "marketplace_non_event",
+    "score": 0
+  },
+  {
     "id": "fdb4b924a1c196417cb0cb04",
     "title": "Land Rover Range Rover Sport 2026 г.",
     "lang": "ru",
@@ -109301,15 +110230,14 @@
       "Pricing"
     ],
     "roles": [
-      "Sales",
-      "Product planning",
       "Management",
-      "Marketing"
+      "Product planning",
+      "Sales"
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "accepted",
-    "score": 84,
+    "reason": "transaction_listing",
+    "score": 0,
     "market_countries": [],
     "market_basis": "unknown",
     "role_scores": {
@@ -109331,8 +110259,7 @@
       "market_basis": "unknown"
     },
     "event_published": "2026-11-06T13:31:17+00:00",
-    "date_basis": "feed",
-    "related_sources": []
+    "date_basis": "feed"
   },
   {
     "id": "14111b1d97c77c92323611c1",
@@ -109371,6 +110298,47 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "18e5c4bdee84da5a7ef9f721",
+    "title": "Продажа Хавейл М6 2026, 2 325 510 руб",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pbkwyazNGV2tvczNtb2QtOGpJX1dxSVVBZ2FOVW5ZOUpwYlRHRTNVdjBjM1RKd25pdF95eHRKRWRGY05ta1psLWdiYTFOaWFNMkVLWWpRTnl6MUFf?oc=5",
+    "source": "Дром Авто",
+    "published": "2026-11-06T12:53:14+00:00",
+    "first_seen": "2026-11-29T01:37:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RU"
+    ],
+    "source_domain": "auto.drom.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "Продажа Хавейл М6 2026, 2 325 510 руб"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RU",
+    "source_country": "RU",
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "marketplace_non_event",
     "score": 0
   },
   {
@@ -111441,6 +112409,43 @@
     "score": 0
   },
   {
+    "id": "2f810868d64283bfe0fe11d6",
+    "title": "Ação integrada combate invasões e desmatamento em loteamento irregular no interior do Acre",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeGRvNmFaamN0MVVBNjBLYURHWVFzZVNLdjdKQXF0dHJqNzJMMFlTSVdGVXhuYUoxY0gtaFNBZUYyZXpNVmFDbkRaZWJkc1JXeThNcmNyM1M1ZzUwb2tmbjNVU1p2T0liSWNHaFA1N1Y2WHBpbS13Rm9EbkJ1c2lBaUdTWUE1bUJ4S0ZsS0tCbURKRjkyS0VKZG94bDRMcWZpV2Y1d2Vtblo0R2dDU1NtckY1a1pKaS1x?oc=5",
+    "source": "Agência de Notícias do Acre",
+    "published": "2026-11-06T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "agencia.ac.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "Ação integrada combate invasões e desmatamento em loteamento irregular no interior do Acre"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "a85a41d00cc706bce5dfe4e1",
     "title": "мотоциклы Suzuki GSX-8T по цене от 970 000 рублей - много объявлений",
     "lang": "ru",
@@ -111683,7 +112688,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
@@ -111742,6 +112747,7 @@
     ],
     "source_domain": "www.cfmotousa.com",
     "query_regions": [
+      "North America",
       "Unknown"
     ],
     "query_kinds": [
@@ -112294,10 +113300,12 @@
     ],
     "source_domain": "utvactionmag.com",
     "query_regions": [
-      "North America"
+      "North America",
+      "Unknown"
     ],
     "query_kinds": [
-      "direct_rss"
+      "direct_rss",
+      "site"
     ],
     "translations": {
       "en": "HONDA ANNOUNCES PRICE AND RELEASE OF HVAC PIONEER 1000",
@@ -112326,15 +113334,6 @@
     "facts": [],
     "reason": "accepted",
     "score": 85,
-    "related_sources": [
-      {
-        "title": "HONDA ANNOUNCES PRICE AND RELEASE OF HVAC PIONEER 1000",
-        "source": "UTV Action Magazine",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcTNrenA4elRaeW5rY1lNcE9PZE9PNUF2UE1EWGhuRWpjdUNlQ181Zmpuel9CUDg1cEQ0V3ZCMWVGcDJmYWVLbkFZeUVqMkltNlppeFo3Wm11ZS1QelVvT3hpQnhEbHpueWplUk5oNkJtbHAwbDRXRTAyNDlycTVsOVVPOW90Q00?oc=5",
-        "published": "2026-11-05T08:00:00+00:00",
-        "facts": []
-      }
-    ],
     "translation_rev": 5,
     "translation_status": {
       "zh": "rule_template"
@@ -112389,7 +113388,57 @@
       "market_basis": "unknown"
     },
     "event_published": "2026-11-05T18:40:16+00:00",
-    "date_basis": "publisher"
+    "date_basis": "publisher",
+    "related_sources": [
+      {
+        "title": "HONDA ANNOUNCES PRICE AND RELEASE OF HVAC PIONEER 1000",
+        "source": "UTV Action Magazine",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcTNrenA4elRaeW5rY1lNcE9PZE9PNUF2UE1EWGhuRWpjdUNlQ181Zmpuel9CUDg1cEQ0V3ZCMWVGcDJmYWVLbkFZeUVqMkltNlppeFo3Wm11ZS1QelVvT3hpQnhEbHpueWplUk5oNkJtbHAwbDRXRTAyNDlycTVsOVVPOW90Q00?oc=5",
+        "published": "2026-11-05T08:00:00+00:00",
+        "facts": []
+      }
+    ]
+  },
+  {
+    "id": "0651b8b05750a1d69ac5da99",
+    "title": "Продажа Renault Duster 2014, 829 000 руб",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ndFRUQ3JyeFRBM1dRNUIwSzRKYW9hRkItTjJBWVZYQ284czNORmlxMjBQX21wb3oyVEYyQjRwM2RKOUFBUTI0YUtKSlg2NC1iYUs0cGFUcEFMVnR4S1I5ZVpEQVRIdHJWUGFyVFhPRQ?oc=5",
+    "source": "Дром Авто",
+    "published": "2026-11-05T18:35:42+00:00",
+    "first_seen": "2026-11-29T01:37:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RU"
+    ],
+    "source_domain": "auto.drom.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "Продажа Renault Duster 2014, 829 000 руб"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RU",
+    "source_country": "RU",
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "marketplace_non_event",
+    "score": 0
   },
   {
     "id": "688200dbb18780ca2329b80e",
@@ -112669,6 +113718,7 @@
     ],
     "source_domain": "www.cfmotousa.com",
     "query_regions": [
+      "North America",
       "Unknown"
     ],
     "query_kinds": [
@@ -115482,6 +116532,82 @@
     "score": 0
   },
   {
+    "id": "7f666aa83a4555c52c653a28",
+    "title": "Governador Roberto Cidade destaca importância da Moto Honda para o desenvolvimento do Amazonas na celebração dos 50 anos da multinacional",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOcUZEX05CVkxJVFl5Z1l4S01rZWtBVlZ4Z2IwVmRmNU5CR0sydzQ3SUJDdHI3aTZ2ZzhxdFBCUFJ4WVdtbXUtakFyQUNnbUh2dWU0Slk1Y1lWZmpvNW1oLWVvRjRiWVlrV0FfWHI5eGtEME8zdi1ncEhlVFVkbkpjeW8yWG9TX2dLRDF3YVpuZmJ2c2M5S0p5bU56V1dpUzM4bnJ6TmRvc2V6a0tVYWxnNFYxbUxudnZDbkRybVUyOVZ0RkJ6X2lkRVFKeFdIQ0ZGbmVJUFE1dWtvRGR0VnAxWHVZaDMwUGttTC1oWUxrYThPQW5Xa0IwVWVzMDZVb2s5TV92YkdPQUh3WFkzQm04aU9TNA?oc=5",
+    "source": "Agência Amazonas de Notícias",
+    "published": "2026-11-05T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "www.agenciaamazonas.am.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "Governador Roberto Cidade destaca importância da Moto Honda para o desenvolvimento do Amazonas na celebração dos 50 anos da multinacional"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
+    "companies": [
+      "Honda"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "9243e68d23f8497273af5676",
+    "title": "PF prende investigados por exploração ilegal de ouro no Maranhão — Polícia Federal",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUXVvZk5Wd3ZpU3NTNUgwb0pSVGg4T1dTNlp3M1NJTXR0cU96Zm1aTzZ5NE1KVmU2T19qaW1BdWNDd2JoSDFCcC1yQUt0UDdhTUdudHZaU0ZYVk9VdVU1YXJTWXR0aFRnRHU3d0x3SWNCelhVZjRwSVh0Q2ZjaFA4S3FnR0g1Q3Vnd01vY1BheTVjejZ3NE4zcV91UjZTTW5jcFh4bjZVc3hwZw?oc=5",
+    "source": "Governo Federal",
+    "published": "2026-11-05T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "www.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "PF prende investigados por exploração ilegal de ouro no Maranhão — Polícia Federal"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "0fa28c9c5c6cbf847e7f7708",
     "title": "Suzuki Fuel Tank Bag",
     "lang": "en",
@@ -117397,6 +118523,47 @@
     "score": 0
   },
   {
+    "id": "a8de27b2d228ceb9ee9e6da1",
+    "title": "Продажа Mercedes-Benz GLK-Class 2012, 1 799 000 руб",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yTFduMkhuYUYzSGJoYmRVWG1obll4TlF1aFBWZ3h4bTZSdlVISlA4a2F6SHpCV1Q3TGo3SkhXQ2g1TEw0MlgzMDV5TndRTlplQUZ0ZUpIOE9fQ0hqa0Q2Y0VRVDg0SVdpX2tFSGliN3RJRnRsSWw4?oc=5",
+    "source": "Дром Авто",
+    "published": "2026-11-04T14:53:11+00:00",
+    "first_seen": "2026-11-29T01:37:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RU"
+    ],
+    "source_domain": "auto.drom.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "Продажа Mercedes-Benz GLK-Class 2012, 1 799 000 руб"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RU",
+    "source_country": "RU",
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "marketplace_non_event",
+    "score": 0
+  },
+  {
     "id": "c6640a5af5efac8d684ea917",
     "title": "Can-Am Lodge : Gathering for Hunters - Can-Am Off-Road",
     "lang": "en",
@@ -119123,6 +120290,49 @@
     "score": 0
   },
   {
+    "id": "ebda9b36412dc1aa239a4a52",
+    "title": "Опыт/вложения/продажа, отзыв о Лада Гранта 2024",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vNU9IVXN0VVpBTjNQazR6XzRYY1N6X1dXNHJXTWRqcTlGZEVKNlp2VmFHWEkxc2lNTkNSX2wzaGdRRVNGREJVTlBQVGhEOFRCMEtPU0NGbVlhcEhWQXRtcXpuM0Jhdw?oc=5",
+    "source": "Дром",
+    "published": "2026-11-04T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RU"
+    ],
+    "source_domain": "www.drom.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "Опыт/вложения/продажа, отзыв о Лада Гранта 2024"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RU",
+    "source_country": "RU",
+    "companies": [],
+    "categories": [
+      "Market",
+      "Quality"
+    ],
+    "roles": [
+      "Engineering",
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "marketplace_non_event",
+    "score": 0
+  },
+  {
     "id": "edd39d2db9e8201f6d27d610",
     "title": "ИЖ Иж-350 1991 г.",
     "lang": "ru",
@@ -119237,6 +120447,47 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "6ef0eaef73526e39eeb41f33",
+    "title": "Продажа Haval F7 2026, 3 799 000 руб",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vUVdFZHNuWlp4SjVOOXdYRzBRRTlmdXo2MUt4S056SV9oalc5dk40cFhMc09hWERlTFR4aEFCTnl1d1hnVVlLaHZQTGJZME9FSlpiNFgxUjFRZmYxMGlDNQ?oc=5",
+    "source": "Дром Авто",
+    "published": "2026-11-04T04:27:26+00:00",
+    "first_seen": "2026-11-29T01:37:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RU"
+    ],
+    "source_domain": "auto.drom.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "Продажа Haval F7 2026, 3 799 000 руб"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RU",
+    "source_country": "RU",
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "marketplace_non_event",
     "score": 0
   },
   {
@@ -119797,6 +121048,47 @@
     "score": 0
   },
   {
+    "id": "986913c880288655128f8c78",
+    "title": "Продажа Джили Ситирей 2026, 3 204 990 руб",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nWTdNSEdzQmFZYm0xMFN6UlBFbEkxbUpZMlJIM2VMLW9CUk00T0ZKVmJwNVVYb0VrcXRLSmh4QmdZSzVhVzJvc3lpYUJVZmhlcy1vU3gtSF9lbnA1aU1KbFRFRQ?oc=5",
+    "source": "Дром Авто",
+    "published": "2026-11-03T19:48:34+00:00",
+    "first_seen": "2026-11-29T01:37:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RU"
+    ],
+    "source_domain": "auto.drom.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "Продажа Джили Ситирей 2026, 3 204 990 руб"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RU",
+    "source_country": "RU",
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "marketplace_non_event",
+    "score": 0
+  },
+  {
     "id": "f4eafb0af7d5cbc73d8bd6f7",
     "title": "2025 CFMOTO CFORCE 600 Inventory",
     "lang": "en",
@@ -119893,6 +121185,7 @@
     ],
     "source_domain": "www.cfmotousa.com",
     "query_regions": [
+      "North America",
       "Unknown"
     ],
     "query_kinds": [
@@ -119974,6 +121267,7 @@
     ],
     "source_domain": "www.cfmotousa.com",
     "query_regions": [
+      "North America",
       "Unknown"
     ],
     "query_kinds": [
@@ -120298,6 +121592,7 @@
     ],
     "source_domain": "www.cfmotousa.com",
     "query_regions": [
+      "North America",
       "Unknown"
     ],
     "query_kinds": [
@@ -120765,7 +122060,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
@@ -121453,6 +122748,7 @@
     ],
     "source_domain": "www.cfmotousa.com",
     "query_regions": [
+      "North America",
       "Unknown"
     ],
     "query_kinds": [
@@ -121554,15 +122850,14 @@
       "Pricing"
     ],
     "roles": [
-      "Sales",
-      "Product planning",
       "Management",
-      "Marketing"
+      "Product planning",
+      "Sales"
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "accepted",
-    "score": 89,
+    "reason": "transaction_listing",
+    "score": 0,
     "translation_rev": 5,
     "translation_status": {
       "zh": "token_checked",
@@ -121589,8 +122884,7 @@
       "market_basis": "unknown"
     },
     "event_published": "2026-11-03T08:06:11+00:00",
-    "date_basis": "feed",
-    "related_sources": []
+    "date_basis": "feed"
   },
   {
     "id": "c6b912253af3b4d255e065d4",
@@ -124220,6 +125514,80 @@
     ],
     "translations": {
       "pt": "Movimento #FiqueEsperto alerta para os riscos do uso de TV Boxes piratas"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "05aabc08791250f9eb88ddb9",
+    "title": "МВД предупредило о росте мошенничеств на теме шиномонтажа",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MaXlRUXZEcHl0YXVneEVPTWVnSG1wS0Q4bFNMS0ctSXZjWUZKMzNpWnlReDB4b1poeUZiTXhjUVloNUpGQnBz?oc=5",
+    "source": "Дром Новости",
+    "published": "2026-11-03T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RU"
+    ],
+    "source_domain": "news.drom.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "МВД предупредило о росте мошенничеств на теме шиномонтажа"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RU",
+    "source_country": "RU",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "681abc7f585a740e73ec2211",
+    "title": "RPI Marcas II",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rODlqX1VYRDI4Qkt2WGY4elg3eV9MUnN4VzdIdXpqYm5aT3BhMjBTR2ltNmlFNkt2WnB1emNQbkhIcmpLX0FDR1owNDhLQ2lxYzg1cGt1cVBlY0VLNGZN?oc=5",
+    "source": "Revista RPI",
+    "published": "2026-11-03T08:00:00+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "revistas.inpi.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "RPI Marcas II"
     },
     "source_tier": "data",
     "source_search_edition": "BR",
@@ -130762,7 +132130,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
@@ -133984,15 +135352,14 @@
       "Pricing"
     ],
     "roles": [
-      "Sales",
-      "Product planning",
       "Management",
-      "Marketing"
+      "Product planning",
+      "Sales"
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "accepted",
-    "score": 89,
+    "reason": "transaction_listing",
+    "score": 0,
     "market_countries": [],
     "market_basis": "unknown",
     "role_scores": {
@@ -134014,8 +135381,7 @@
       "market_basis": "unknown"
     },
     "event_published": "2026-10-29T13:01:16+00:00",
-    "date_basis": "feed",
-    "related_sources": []
+    "date_basis": "feed"
   },
   {
     "id": "94bd73cf91bf72c3faac177b",
@@ -135423,7 +136789,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
@@ -143158,7 +144524,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
@@ -154791,6 +156157,43 @@
     "score": 0
   },
   {
+    "id": "49b6feb88bc2b40c29c5fe36",
+    "title": "Tractor MF 8670- Año 2023 - OPORTUNIDAD",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OblpWN1pfSkE5SDFrNWFnX3o1UXdrMGJVdVlsbDM1TmE0WGlvbGZULXlGbmVHQXRpdTV0bWVMcTRQbkd2djBlMUoyNEU0d2FGTDYxTGx0OGhXOGtGeXBFa3FxdTlOYTZMeUlkbVhBS0NHczljMEE?oc=5",
+    "source": "Agrofy",
+    "published": "2026-10-16T17:09:23+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AR"
+    ],
+    "source_domain": "www.agrofy.com.ar",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "es": "Tractor MF 8670- Año 2023 - OPORTUNIDAD"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AR",
+    "source_country": "AR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "c33b988bb258362ad39144f4",
     "title": "2027 KLR650 ADVENTURE Motorcycle",
     "lang": "en",
@@ -157139,7 +158542,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
@@ -166939,6 +168342,47 @@
       "125cc"
     ],
     "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "64671c6185fa451a7e117be9",
+    "title": "Продажа Haval F7 2026, 3 908 000 руб",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLZGpMNjQ4RUFQRndUSHVMRUptNExOaEpyTHB1aVpMSm5lZTUzZDhVa3BfLXloTndnQ091LXpRLVFxVm8tVWNSNXRiNlBQVGZQVDk2RzVmNzVMRm0waFZMU1BNYTBZUDAy?oc=5",
+    "source": "Дром Авто",
+    "published": "2026-10-09T12:18:11+00:00",
+    "first_seen": "2026-11-29T01:37:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RU"
+    ],
+    "source_domain": "auto.drom.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "Продажа Haval F7 2026, 3 908 000 руб"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RU",
+    "source_country": "RU",
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "marketplace_non_event",
     "score": 0
   },
   {
@@ -189080,6 +190524,45 @@
     "score": 0
   },
   {
+    "id": "42528795ce9505fbad23f4f6",
+    "title": "Tractor New Holland TT4.55 55 HP 4x4",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zZ3Nudkw0ZVJJTEJmY2htTllOYWVXTnAtNDByQlZNeEo5U2EzZmhVQUllWGdEX1JYWHFHT0pUTlE4dlAtV3NieGRSSk15R3dtTkx0TmU1VlZPUFdTYkpoblJ0NDlicHNwdFVvY09sTVZvOFRo?oc=5",
+    "source": "Agrofy",
+    "published": "2026-09-28T13:22:04+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AR"
+    ],
+    "source_domain": "www.agrofy.com.ar",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "es": "Tractor New Holland TT4.55 55 HP 4x4"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AR",
+    "source_country": "AR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [
+      "55 HP"
+    ],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "50e2196cbbd55066e85f830e",
     "title": "LP68150: Electric Lift Attachment",
     "lang": "en",
@@ -206157,6 +207640,43 @@
     "score": 0
   },
   {
+    "id": "e7c13755fe095d6ac7bc69d5",
+    "title": "Sembradora INDECAR Neo Air Drill de 45 líneas a 17.5 cm",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZWRyX2RJRUh1LWJ1b3NsbnJETk81UEFYWDRUMXZkMWRvU054YkxyOC1YX2RjX2ZYVHU4VGN2cW9rUTJZeGk5RlVRaDI1U0pIZDl1TmFraW9DZzRuN3BUa09zMFEwY1ZBNVdLcjJRSlN3b3lLb3NwdVJ6akt4U1VzaVdSYTVEMjNUZWkyc3Zn?oc=5",
+    "source": "Agrofy",
+    "published": "2026-09-15T20:39:45+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AR"
+    ],
+    "source_domain": "www.agrofy.com.ar",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "es": "Sembradora INDECAR Neo Air Drill de 45 líneas a 17.5 cm"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AR",
+    "source_country": "AR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "2e3cabae7e57d19ee6fff46b",
     "title": "Discover the Maverick SxS Line up - Can-Am Off-Road",
     "lang": "en",
@@ -211887,15 +213407,14 @@
       "Pricing"
     ],
     "roles": [
-      "Sales",
-      "Product planning",
       "Management",
-      "Marketing"
+      "Product planning",
+      "Sales"
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "accepted",
-    "score": 84,
+    "reason": "transaction_listing",
+    "score": 0,
     "market_countries": [],
     "market_basis": "unknown",
     "role_scores": {
@@ -211911,8 +213430,7 @@
       "reason": "outside recent window or run budget"
     },
     "event_published": "2026-09-10T13:31:53+00:00",
-    "date_basis": "feed",
-    "related_sources": []
+    "date_basis": "feed"
   },
   {
     "id": "003a2dca6a288a78b4d34b56",
@@ -220665,7 +222183,7 @@
     "roles": [],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "marketplace_non_event",
     "score": 0
   },
   {
@@ -231642,7 +233160,6 @@
     "facts": [],
     "reason": "accepted",
     "score": 69,
-    "related_sources": [],
     "translation_rev": 5,
     "translation_status": {
       "zh": "fallback_original"
@@ -231662,7 +233179,8 @@
       "reason": "outside recent window or run budget"
     },
     "event_published": "2026-08-10T15:06:19+00:00",
-    "date_basis": "publisher_feed"
+    "date_basis": "publisher_feed",
+    "related_sources": []
   },
   {
     "id": "563f76f5afaad40473875873",
@@ -234551,7 +236069,6 @@
     "facts": [],
     "reason": "accepted",
     "score": 69,
-    "related_sources": [],
     "translation_rev": 5,
     "translation_status": {
       "zh": "token_checked"
@@ -234571,7 +236088,8 @@
       "reason": "outside recent window or run budget"
     },
     "event_published": "2026-05-12T18:13:07+00:00",
-    "date_basis": "publisher_feed"
+    "date_basis": "publisher_feed",
+    "related_sources": []
   },
   {
     "id": "fd0893f27eef9519ffd4de6d",
@@ -234619,7 +236137,6 @@
     "facts": [],
     "reason": "accepted",
     "score": 69,
-    "related_sources": [],
     "translation_rev": 5,
     "translation_status": {
       "zh": "token_checked"
@@ -234639,7 +236156,8 @@
       "reason": "outside recent window or run budget"
     },
     "event_published": "2026-05-12T12:45:49+00:00",
-    "date_basis": "publisher_feed"
+    "date_basis": "publisher_feed",
+    "related_sources": []
   },
   {
     "id": "51c981c0f7b68bce216838b3",
@@ -234785,6 +236303,43 @@
     "source_tier": "data",
     "source_search_edition": "ES",
     "source_country": "ES",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "3904d06e40f22f942e284ebc",
+    "title": "Tractor New Holland TL75E",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OaG9GN3dMZ0twZGQ3NHhPVXFmajRCNF82cy1EYldaX21VMHNVUnZQOTBmVHNINnhsVzcyTnVyYzhtRnpRdWVEVTFyRS1kel9paGQ3aFZNYm1OR3g2SUljcXI5UV9qbk9JNFQ0Rm9LSEs?oc=5",
+    "source": "Agrofy",
+    "published": "2026-04-30T17:02:27+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AR"
+    ],
+    "source_domain": "www.agrofy.com.ar",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "es": "Tractor New Holland TL75E"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AR",
+    "source_country": "AR",
     "companies": [],
     "categories": [
       "Other"
@@ -235013,6 +236568,43 @@
     },
     "translation_rev": 4,
     "translation_status": {},
+    "source_tier": "trade",
+    "source_search_edition": "AR",
+    "source_country": "AR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "d29947158b57e204af6a8986",
+    "title": "Tractor New Holland TM150 E",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pMEVHVlB3bjctVk12aWlQREIzUHQ4VkxvS1I5RExSSkJhbEt0bi1QSE4wNGFrLVBPSVBCdy05WjRaU1BpMENidlgxWGRkZVBTNW94Z3pQbUdfU0VMbDVIOEhFTDFEYVBQakg0SjFWUGphOVE?oc=5",
+    "source": "Agrofy",
+    "published": "2026-03-31T19:39:54+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AR"
+    ],
+    "source_domain": "www.agrofy.com.ar",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "es": "Tractor New Holland TM150 E"
+    },
     "source_tier": "trade",
     "source_search_edition": "AR",
     "source_country": "AR",
@@ -235643,6 +237235,45 @@
     ],
     "region_basis": "unknown",
     "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "58d32e4c9c3da129d2dca726",
+    "title": "Chery Wd 704 F - 70 Hp",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40TDEwM1otQnNIM1V5LVUxSFoxcm5ySVZjTmNoamRkZmw4a0VwN0g5YWxsZWdyX1dWdEpGWHlnNW9Wd09rQ0Zsb3h5VDY2Z0pZVzRnT1pjUUdZT05qNkZDQg?oc=5",
+    "source": "Agrofy",
+    "published": "2026-02-23T19:29:01+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AR"
+    ],
+    "source_domain": "www.agrofy.com.ar",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "es": "Chery Wd 704 F - 70 Hp"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AR",
+    "source_country": "AR",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [
+      "70 Hp"
+    ],
     "reason": "outside_product_scope",
     "score": 0
   },
@@ -238813,6 +240444,43 @@
     "source_tier": "trade",
     "source_search_edition": "HU",
     "source_country": "HU",
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "d7129e5fb16298e43a8c251e",
+    "title": "Камаз Мадара вездеход трал 45 тонн",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZWV9PSF9wNkVCRnNWRUd4dlF5QlQ4U3VnOXBHempaamZaLW5qbEVzcDMxUm9WQ0RvajlGZC1aR3d3dnJnSUJLblpn?oc=5",
+    "source": "Kolesa.",
+    "published": "2025-04-10T22:08:05+00:00",
+    "first_seen": "2026-11-29T01:37:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "KZ"
+    ],
+    "source_domain": "kolesa.kz",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ru": "Камаз Мадара вездеход трал 45 тонн"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "KZ",
+    "source_country": "KZ",
     "companies": [],
     "categories": [
       "Other"
@@ -244793,11 +246461,13 @@
       "Unknown"
     ],
     "editions": [
+      "US",
       "ZA"
     ],
     "source_domain": "www.polaris.com",
     "query_regions": [
-      "Africa"
+      "Africa",
+      "Unknown"
     ],
     "query_kinds": [
       "site"
@@ -248915,7 +250585,7 @@
     ],
     "region_basis": "unknown",
     "facts": [],
-    "reason": "outside_product_scope",
+    "reason": "transaction_listing",
     "score": 0
   },
   {
