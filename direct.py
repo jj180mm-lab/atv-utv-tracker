@@ -2,6 +2,9 @@
 import datetime as dt, hashlib, re, urllib.parse as up, xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 import intelligence as e
+from knowledge import identify
+def relevant(title,host):
+    return bool(VEHICLE.search(title) or identify(title,host)['basis'])
 UTC=dt.timezone.utc
 # Candidate endpoints: actual reachability and feed format are checked each run.
 SOURCES=[
@@ -13,7 +16,7 @@ SOURCES=[
  ('UTV Guide','https://utvguide.net/utv-news/','US','en','North America'),
  ('ATV World','https://atvworldmag.com/feed/','CA','en','North America'),
  ('Quadwelt','https://quadwelt.de/feed/','DE','de','Europe'),
- ('Polaris IR','https://ir.polaris.com/news/news-releases/default.aspx','US','en','North America'),
+ ('Polaris IR','https://ir.polaris.com/news/default.aspx','US','en','North America'),
  ('BRP IR','https://ir.brp.com/news-releases','CA','en','North America'),
  ('CFMOTO USA','https://www.cfmotousa.com/news','US','en','North America'),
  ('Dealernews','https://www.dealernews.com/','US','en','North America'),
@@ -28,12 +31,14 @@ class Headings(HTMLParser):
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag in ('h2','h3','h4'):self.heading+=1
-        if tag=='a' and self.heading:self.anchor=a.get('href');self.parts=[]
+        if tag=='a':self.anchor=a.get('href');self.parts=[];self.anchor_heading=bool(self.heading)
+        if tag in ('h2','h3','h4') and self.anchor:self.anchor_heading=True
     def handle_data(self,data):
         if self.anchor:self.parts.append(data)
     def handle_endtag(self,tag):
         if tag=='a' and self.anchor:
-            self.links.append((e.clean(' '.join(self.parts)),self.anchor));self.anchor=None
+            if self.anchor_heading:self.links.append((e.clean(' '.join(self.parts)),self.anchor))
+            self.anchor=None
         if tag in ('h2','h3','h4'):self.heading=max(0,self.heading-1)
 def xml_rows(raw,base):
     root=ET.fromstring(raw); rows=[]
@@ -64,7 +69,7 @@ def fetch_direct(spec):
                 parser=Headings();parser.feed(raw.decode(enc,'replace'));seen=set()
                 for title,link in parser.links:
                     link=up.urljoin(final,link)
-                    if not VEHICLE.search(title) or link in seen or not e.hosteq(e.domain(link),e.domain(final)) or link==final:continue
+                    if not relevant(title,e.domain(final)) or link in seen or not e.hosteq(e.domain(link),e.domain(final)) or link==final:continue
                     seen.add(link)
                     # Headlines remain usable without article access; never infer date from crawl time.
                     date=None
@@ -76,10 +81,10 @@ def fetch_direct(spec):
                     if len(rows)>=20:break
         log['mode']=mode;log['returned_rows']=len(rows);log['latest_published']=max((d for _,_,d,_ in rows if d),default=None)
         for title,link,date,basis in rows[:100]:
-            if not title or not link or not VEHICLE.search(title) or up.urlsplit(link).scheme not in ('http','https') or not e.hosteq(e.domain(link),e.domain(final)):continue
+            if not title or not link or not relevant(title,e.domain(final)) or up.urlsplit(link).scheme not in ('http','https') or not e.hosteq(e.domain(link),e.domain(final)):continue
             stamp=dt.datetime.now(UTC).isoformat(timespec='seconds')
             norm=re.sub(r'[^\w]+','',title.casefold()); d=e.domain(final)
             out.append(dict(id=hashlib.sha256((norm+'|'+d).encode()).hexdigest()[:24],title=title,lang=lang,url=link,source=name,published=date,first_seen=stamp,regions=[],editions=[country],source_domain=d,query_regions=[region],query_kinds=['direct_rss' if mode.startswith('rss') else 'direct_newsroom'],translations={lang:title},publisher_date_basis=basis))
-        log.update(status='ok' if rows else 'empty',items=len(out))
+        log.update(status='ok' if out else 'empty',items=len(out))
     except Exception as exc:log['error']=str(exc)[:250]
     return out,log
