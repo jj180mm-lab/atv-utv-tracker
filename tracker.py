@@ -2,7 +2,7 @@ import difflib, html, argparse, concurrent.futures, csv, datetime as dt, email.u
 from intelligence import enrich, extract_facts, role_scores, market_fields, parse_date, google
 from quality import page_rejection, canonical_brands, actual_language, translation_language_ok, diagnostics, EDITORIAL, LISTING_HOSTS
 from direct import SOURCES, fetch_direct
-from run_diagnostics import diagnostics_run
+from run_diagnostics import diagnostics_run, export_audit
 NOISY_DOMAINS=set()
 ROOT=pathlib.Path(__file__).resolve().parent
 UTC=dt.timezone.utc
@@ -266,7 +266,7 @@ def classify(i):
     if i['regions']==['Unknown'] and scoped and (hits(RECALL,text) or hits(MARKET_REAL,text) or 'cfmoto' in name):i['regions']=[scoped];i['region_basis']='market_scoped_source'
     i['facts']=[m.group().strip() for m in re.finditer(r'(?:[$€£¥]\s*\d+(?:[,.]\d+)*(?:\s*(?:billion|million|thousand|bn))?|\b\d+(?:[,.]\d+)*\s*(?:cc|cm³|kWh|kW|hp|horsepower|Nm|%|units|tys\.\s*zł)\b)',text,re.I)]
     i['reason']='';i['score']=0
-    if hits(r'ćwiczeni[a-ząćęłńóśźż]* ratownicz|rescue drill|rescue exercise|rettungsübung|учени[яе].*спасател',text) and not hits(r'procurement|purchase|zakup|contract|tender|recall',text):i['reason']='routine_rescue_exercise';return False
+    if hits(r'ćwicze(?:ni[a-ząćęłńóśźż]*|ń)[^.!?]{0,35}ratownicz|rescue drill|rescue exercise|rettungsübung|учени[яе].*спасател',text) and not hits(r'procurement|purchase|zakup|contract|tender|recall',text):i['reason']='routine_rescue_exercise';return False
     rejected=page_rejection(i)
     if rejected:i['reason']=rejected;return False
     if hits(r'\b(?:boat holdings|boat manufacturer|pontoon boats?|marine division|boat business|marine acquisition|watercraft)\b',text) and not (vehicle or model):i['reason']='unrelated_business';return False
@@ -295,15 +295,18 @@ def classify(i):
 
 def event_key(i):
     t=i['title'].casefold()
+    recall=re.search(r'\b([a-z]{1,4}-\d{2}-\d{2,4})\b',t)
+    if recall and hits(RECALL+'|'+LOCAL_QUALITY,t) and hits(r'\bpolaris\b|\brzr\b',t):return 'polaris_recall_'+recall.group(1)
     if hits(r'rzr\s+pro\s+r',t) and hits(r'factory boost|400\s*(?:hp|horsepower)|200,000',t):return 'rzr_pro_r_factory_boost'
     if hits(r'x-bow',t) and hits(r'arrow',t):return 'ktm_xbow_arrow'
     return None
 
 def event_dedupe(items):
-    kept=[];buckets={}
+    kept=[];buckets={};recalls={}
     for i in sorted(items,key=lambda x:(x.get('score',0),x.get('published') or x['first_seen']),reverse=True):
         title=re.sub(r'[^\w]+',' ',i['title'].casefold()).strip();tokens=set(title.split());day=dt.datetime.fromisoformat(i['published'] or i['first_seen']).date().toordinal();dup=None;key=event_key(i)
-        for offset in range(-7,8):
+        if key and key.startswith("polaris_recall_"):dup=recalls.get(key)
+        for offset in range(-7,8) if not dup else ():
             for j,jtitle,jtokens in buckets.get((day+offset,),[]):
                 overlap=len(tokens & jtokens)/max(1,len(tokens | jtokens));ratio=difflib.SequenceMatcher(None,title,jtitle).ratio()
                 years=lambda t:set(re.findall(r'\b20\d{2}\b',t))
@@ -313,7 +316,9 @@ def event_dedupe(items):
         if dup:
             i['reason']='near_duplicate';i['duplicate_of']=dup['id'];dup['related_sources'].append({'title':i['title'],'source':i['source'],'url':i['url'],'published':i.get('published'),'facts':i.get('facts',[])})
             continue
-        i['related_sources']=[];kept.append(i);buckets.setdefault((day,),[]).append((i,title,tokens))
+        i['related_sources']=[];kept.append(i);
+        if key and key.startswith('polaris_recall_'):recalls[key]=i
+        buckets.setdefault((day,),[]).append((i,title,tokens))
     return sorted(kept,key=lambda i:(i.get('score',0)>=80,i['published'] or i['first_seen'],i.get('score',0)),reverse=True)
 def publish(items,report):
     site=ROOT/'site'; data={'items':items,'report':report}; dump(site/'items.json',data)
@@ -357,7 +362,7 @@ def main():
         l['matched_accepted']=len({a for a,b in keys if a in accepted_ids or b in accepted_urls})
         key=(l.get('kind'),l.get('country'),l.get('lang'),l.get('query'))
         l['last_success']=now() if l['status']=='ok' else previous_logs.get(key,{}).get('last_success')
-    report={'updated':now(),'new':sum(i['id'] not in old_ids for i in accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'0.7','collection_diagnostics':diagnostics_run(items,accepted,fresh,logs,old_ids,now()),'quality':diagnostics(items,accepted,logs,fresh),'backfill':bootstrap,'backfill_complete':(previous.get('backfill_complete',False) or (bootstrap and bool(logs) and sum(l['status']=='ok' for l in logs)/len(logs)>=0.8)), 'coverage':{'configured_markets':len(EXPANSION['markets']),'candidate_targets':len(CONFIG['sources']),'candidate_domains':len({x['domain'] for x in CONFIG['sources']}),'publishers_with_accepted_items':len({i.get('source_domain') or i.get('source') for i in accepted}),'market_countries_with_evidence':sorted({c for i in accepted for c in i.get('market_countries',[])}),'source_countries_with_items':sorted({i['source_country'] for i in accepted if i.get('source_country')})},'enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh','en')) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh','en')) for i in accepted),'site_url':args.site_url}
-    dump(ROOT/'data/archive.json',items); publish(accepted,report); print(json.dumps(report,ensure_ascii=False),flush=True)
+    report={'updated':now(),'new':sum(i['id'] not in old_ids for i in accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'0.8','collection_diagnostics':diagnostics_run(items,accepted,fresh,logs,old_ids,now()),'quality':diagnostics(items,accepted,logs,fresh),'backfill':bootstrap,'backfill_complete':(previous.get('backfill_complete',False) or (bootstrap and bool(logs) and sum(l['status']=='ok' for l in logs)/len(logs)>=0.8)), 'coverage':{'configured_markets':len(EXPANSION['markets']),'candidate_targets':len(CONFIG['sources']),'candidate_domains':len({x['domain'] for x in CONFIG['sources']}),'publishers_with_accepted_items':len({i.get('source_domain') or i.get('source') for i in accepted}),'market_countries_with_evidence':sorted({c for i in accepted for c in i.get('market_countries',[])}),'source_countries_with_items':sorted({i['source_country'] for i in accepted if i.get('source_country')})},'enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh','en')) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh','en')) for i in accepted),'site_url':args.site_url}
+    dump(ROOT/'data/archive.json',items); publish(accepted,report); export_audit(ROOT/'site',items,accepted,fresh,report); print(json.dumps(report,ensure_ascii=False),flush=True)
     if not any(log['status']=='ok' for log in logs): print('WARNING: all feeds failed; previous data retained.',flush=True)
 if __name__=='__main__': main()
