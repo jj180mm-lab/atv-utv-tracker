@@ -23,6 +23,10 @@ SOURCES=[
  ('ATV Mag','https://www.atvmag.se/','SE','sv','Europe'),
  ('PZPM','https://www.pzpm.org.pl/','PL','pl','Europe'),
  ('Autostat','https://www.autostat.ru/news/','RU','ru','Russia & CIS'),
+ ('CPSC recall newsroom','https://www.cpsc.gov/Recalls','US','en','North America'),
+ ('ACAP market reports','https://www.acap.pt/pt/noticia/','PT','pt','Europe'),
+ ('CFMOTO Russia news','https://cfmoto.ru/news/','RU','ru','Russia & CIS'),
+ ('ATV.com news','https://www.atv.com/feed','US','en','North America'),
  ('MotorCyclesData','https://www.motorcyclesdata.com/','IT','en','Europe'),
 ]
 VEHICLE=re.compile(r'\b(?:atvs?|utvs?|ssv|sxs|side[- ]by[- ]sides?|quads?|cforce\w*|uforce\w*|rzr|outlander|pioneer|maverick|powersports|off-road vehicles?)\b|квадроцикл|мотовездеход|quadricicl|cuatrimoto|全地形车|沙滩车|mönkij|fyrhjuling',re.I)

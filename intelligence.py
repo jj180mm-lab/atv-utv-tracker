@@ -197,7 +197,7 @@ COUNTRY_MARKETS.update({
 COUNTRY_MARKETS['SA']=('Middle East',r'\bSaudi Arabia\b|السعودية|沙特阿拉伯')
 COUNTRY_MARKETS['NO']=('Europe',r'\b(?:Norway|Norge)\b|挪威')
 COUNTRY_MARKETS['FI']=('Europe',r'\b(?:Finland|Suomi|Suomessa)\b|芬兰')
-SCOPED={'quadwelt.de':('DE','Europe'),'kba.de':('DE','Europe'),'cpsc.gov':('US','North America'),'pzpm.org.pl':('PL','Europe'),'recalls-rappels.canada.ca':('CA','North America'),'tieto.traficom.fi':('FI','Europe'),'productsafety.gov.au':('AU','Oceania'),'safeworkaustralia.gov.au':('AU','Oceania')}
+SCOPED={'acap.pt':('PT','Europe'),'quadwelt.de':('DE','Europe'),'kba.de':('DE','Europe'),'cpsc.gov':('US','North America'),'pzpm.org.pl':('PL','Europe'),'recalls-rappels.canada.ca':('CA','North America'),'tieto.traficom.fi':('FI','Europe'),'productsafety.gov.au':('AU','Oceania'),'safeworkaustralia.gov.au':('AU','Oceania')}
 
 def market_fields(item,lead=''):
     # Publisher country is distinct from market. Only explicit country mentions and scoped datasets.
@@ -208,6 +208,9 @@ def market_fields(item,lead=''):
     for d,(c,reg) in SCOPED.items():
         if (hosteq(host,d) or host.endswith('.'+d) or item.get('source','').lower() in {d,d.split('.')[0]}) and cats&{'Market','Quality','Policy'}:
             countries=[c];basis='market_scoped_source';break
+    # Chinese recall headlines can name the manufacturing origin and the recall market separately.
+    if 'Quality' in cats and re.search(r'在美(?:国|國)?(?:被)?召回',title):
+        countries=['US'];basis='title_country_mention'
     # Do not infer target market from an arbitrary country name in body.
     if not countries and lead:
         for c,(_,pattern) in COUNTRY_MARKETS.items():
@@ -259,7 +262,7 @@ def enrich_one(i,index):
     except Exception as ex:e['reason']=str(ex)[:180];market_fields(i)
     return e
 
-def enrich(items):
+def enrich(items, offline=False):
     now=dt.datetime.now(UTC);queue=[]
     for i in items:
         market_fields(i);role_scores(i)
@@ -268,7 +271,7 @@ def enrich(items):
             if e.get('market_countries') and e.get('market_basis')=='body_market_context' and i['market_basis']=='unknown':
                 i['market_countries']=e['market_countries'];i['market_basis']=e['market_basis'];i['regions']=sorted({COUNTRY_MARKETS[c][0] for c in i['market_countries']});i['region_basis']=i['market_basis']
             continue
-        if i.get('published') and dt.datetime.fromisoformat(i['published'])>=now-dt.timedelta(days=45):queue.append(i)
+        if not offline and i.get('published') and dt.datetime.fromisoformat(i['published'])>=now-dt.timedelta(days=45):queue.append(i)
     queue=queue[:MAX_BODY];hosts=list(dict.fromkeys(i.get('source_domain','') for i in queue if google(i['url']) and i.get('source_domain') and not google('https://'+i['source_domain'])))[:MAX_DOMAINS]
     with cf.ThreadPoolExecutor(max_workers=5) as pool:index=dict(zip(hosts,pool.map(publisher_index,hosts)))
     with cf.ThreadPoolExecutor(max_workers=5) as pool:

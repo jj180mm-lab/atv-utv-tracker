@@ -14,7 +14,7 @@ def diagnostics_run(items, accepted, fresh, logs, old_ids, stamp):
         if i:resolved[i['id']]=i
     observed=list(resolved.values()); recent_discovered=[i for i in items if recent(i.get('first_seen'))];recent_published=[i for i in observed if recent(i.get('published'))]
     def counts(rows):return dict(Counter('accepted' if i['id'] in accepted_ids else i.get('reason') or 'unclassified' for i in rows))
-    return {'run_rows':len(fresh),'run_unique':len(observed),'run_new_unique':sum(i['id'] not in old_ids for i in observed),'run_outcomes':counts(observed),'discovered_24h_unique':len(recent_discovered),'discovered_24h_outcomes':counts(recent_discovered),'published_24h_seen_this_run':len(recent_published),'published_24h_accepted_this_run':sum(i['id'] in accepted_ids for i in recent_published),'unknown_date_observed':sum(not i.get('published') for i in observed),'query_health':{k:{'requests':len(ls),'with_results':sum(bool(l.get('items')) for l in ls),'empty':sum(l.get('status')=='empty' for l in ls),'errors':sum(l.get('status')=='error' for l in ls),'http_attempts':sum(len(l.get('attempts',[])) or 1 for l in ls)} for k in ('discovery','marketing','site','query_probe') for ls in [[l for l in logs if l.get('kind')==k]]},'channels':{k:{'requests':len(ls),'ok':sum(l['status']=='ok' for l in ls),'returned_vehicle_rows':sum(l.get('items',0) for l in ls)} for k in ('search','native_rss','direct') for ls in [[l for l in logs if l.get('channel','search')==k]]},'sources':logs}
+    return {'run_rows':len(fresh),'run_unique':len(observed),'run_new_unique':sum(i['id'] not in old_ids for i in observed),'run_outcomes':counts(observed),'discovered_24h_unique':len(recent_discovered),'discovered_24h_outcomes':counts(recent_discovered),'published_24h_seen_this_run':len(recent_published),'published_24h_accepted_this_run':sum(i['id'] in accepted_ids for i in recent_published),'unknown_date_observed':sum(not i.get('published') for i in observed),'query_health':{k:{'requests':len(ls),'with_results':sum(bool(l.get('items')) for l in ls),'empty':sum(l.get('status')=='empty' for l in ls),'errors':sum(l.get('status')=='error' for l in ls),'http_attempts':sum(len(l.get('attempts',[])) or 1 for l in ls)} for k in ('discovery','marketing','site','query_probe','brand_watch','event_watch') for ls in [[l for l in logs if l.get('kind')==k]]},'channels':{k:{'requests':len(ls),'ok':sum(l['status']=='ok' for l in ls),'returned_vehicle_rows':sum(l.get('items',0) for l in ls)} for k in ('search','native_rss','direct') for ls in [[l for l in logs if l.get('channel','search')==k]]},'sources':logs}
 
 def export_audit(site, items, accepted, fresh, report):
     """Latest deployment only; no full article bodies or private runtime data."""
@@ -32,12 +32,12 @@ def export_audit(site, items, accepted, fresh, report):
         except (ValueError,TypeError):return False
     def row(i):
         return {**{k:i.get(k) for k in ('id','title','url','source','source_domain','lang','published','first_seen','score','duplicate_of','scope_basis','mixed_scope')},'reason':'accepted' if i['id'] in accepted_ids else i.get('reason') or 'unclassified','published_24h':recent(i.get('published')),'discovered_24h':recent(i.get('first_seen')),'observed_this_run':i['id'] in observed}
-    rows=[row(i) for i in items if i['id'] in observed or recent(i.get('first_seen'))]
+    rows=[row(i) for i in items if report.get('local_full_audit') or i['id'] in observed or recent(i.get('first_seen'))]
     rejected=[i for i in rows if i['reason']!='accepted']
     rejected.sort(key=lambda i:(i['published_24h'],i['published'] or '',i['first_seen'] or ''),reverse=True)
     recent_rows=[i for i in rows if i['observed_this_run'] and i['published_24h']]
     queries=sorted(report.get('feeds',[]),key=lambda l:(l.get('matched_accepted',0),l.get('items',0)),reverse=True)
-    audit={'version':'0.9','updated':report['updated'],'report':report,'published_24h_observed':recent_rows,'rejected_records':rejected,'scope':'This run plus records first discovered within 24h; not entire archive.'}
+    audit={'version':report.get('version','2.0'),'updated':report['updated'],'report':report,'published_24h_observed':recent_rows,'rejected_records':rejected,'accepted_records':[row(i) for i in accepted],'scope':'Full local candidate archive' if report.get('local_full_audit') else 'This run plus records first discovered within 24h; not entire archive.'}
     (site/'diagnostics.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2),encoding='utf-8')
     def csvout(name, fields, data):
         with (site/name).open('w',encoding='utf-8-sig',newline='') as f:
