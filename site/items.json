@@ -8007,37 +8007,37 @@
     }
   ],
   "report": {
-    "updated": "2026-11-29T01:54:55+00:00",
+    "updated": "2026-11-29T02:07:05+00:00",
     "new": 0,
     "restored": 0,
     "total": 99,
-    "raw_total": 7662,
-    "excluded": 7563,
+    "raw_total": 7698,
+    "excluded": 7599,
     "version": "0.9",
     "collection_diagnostics": {
-      "run_rows": 3183,
-      "run_unique": 2059,
-      "run_new_unique": 193,
+      "run_rows": 3192,
+      "run_unique": 2090,
+      "run_new_unique": 36,
       "run_outcomes": {
-        "outside_product_scope": 1287,
-        "accepted": 44,
-        "no_professional_event": 506,
-        "near_duplicate": 25,
-        "transaction_listing": 66,
+        "outside_product_scope": 1323,
+        "accepted": 48,
+        "no_professional_event": 516,
+        "near_duplicate": 27,
+        "transaction_listing": 54,
         "race_result": 8,
         "unrelated_business": 1,
         "race_team_only": 1,
         "static_page": 10,
-        "incident_or_out_of_scope": 110,
+        "incident_or_out_of_scope": 101,
         "low_score": 1
       },
-      "discovered_24h_unique": 7662,
+      "discovered_24h_unique": 7698,
       "discovered_24h_outcomes": {
-        "no_professional_event": 1075,
+        "no_professional_event": 1078,
         "accepted": 99,
         "transaction_listing": 288,
         "marketplace_non_event": 108,
-        "outside_product_scope": 5851,
+        "outside_product_scope": 5884,
         "incident_or_out_of_scope": 148,
         "static_page": 19,
         "routine_rescue_exercise": 1,
@@ -8047,8 +8047,8 @@
         "unrelated_business": 20,
         "race_team_only": 1
       },
-      "published_24h_seen_this_run": 55,
-      "published_24h_accepted_this_run": 0,
+      "published_24h_seen_this_run": 61,
+      "published_24h_accepted_this_run": 1,
       "unknown_date_observed": 0,
       "query_health": {
         "discovery": {
@@ -8084,7 +8084,7 @@
         "search": {
           "requests": 236,
           "ok": 167,
-          "returned_vehicle_rows": 3124
+          "returned_vehicle_rows": 3133
         },
         "native_rss": {
           "requests": 4,
@@ -8110,16 +8110,16 @@
             {
               "query": "site:powersportsbusiness.com (ATV OR UTV OR SSV OR \"side-by-side\")",
               "url": "https://news.google.com/rss/search?q=site%3Apowersportsbusiness.com+%28ATV+OR+UTV+OR+SSV+OR+%22side-by-side%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-              "rss_items": 53,
+              "rss_items": 87,
               "status": "ok",
-              "items": 53
+              "items": 87
             }
           ],
           "status": "ok",
-          "items": 53,
-          "latest_published": "2026-11-25T20:10:51+00:00",
+          "items": 87,
+          "latest_published": "2026-11-26T01:42:24+00:00",
           "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8142,7 +8142,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8165,7 +8165,7 @@
           "items": 1,
           "latest_published": "2026-11-19T08:00:00+00:00",
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8188,7 +8188,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8202,16 +8202,16 @@
             {
               "query": "site:polaris.com (ATV OR UTV OR SSV OR \"side-by-side\")",
               "url": "https://news.google.com/rss/search?q=site%3Apolaris.com+%28ATV+OR+UTV+OR+SSV+OR+%22side-by-side%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-              "rss_items": 45,
+              "rss_items": 43,
               "status": "ok",
-              "items": 45
+              "items": 43
             }
           ],
           "status": "ok",
-          "items": 45,
-          "latest_published": "2026-11-24T17:31:05+00:00",
+          "items": 43,
+          "latest_published": "2026-11-24T09:34:20+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8234,7 +8234,7 @@
           "items": 2,
           "latest_published": "2026-11-11T21:53:29+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8257,7 +8257,7 @@
           "items": 17,
           "latest_published": "2026-11-19T19:48:59+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8280,7 +8280,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8303,7 +8303,7 @@
           "items": 31,
           "latest_published": "2026-11-28T23:11:57+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8326,7 +8326,7 @@
           "items": 4,
           "latest_published": "2026-11-26T08:04:16+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8349,7 +8349,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8372,7 +8372,7 @@
           "items": 6,
           "latest_published": "2026-11-21T10:00:23+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8386,16 +8386,16 @@
             {
               "query": "site:yamahamotorsports.com (ATV OR UTV OR SSV OR \"side-by-side\")",
               "url": "https://news.google.com/rss/search?q=site%3Ayamahamotorsports.com+%28ATV+OR+UTV+OR+SSV+OR+%22side-by-side%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-              "rss_items": 60,
+              "rss_items": 48,
               "status": "ok",
-              "items": 60
+              "items": 48
             }
           ],
           "status": "ok",
-          "items": 60,
+          "items": 48,
           "latest_published": "2026-11-28T00:45:02+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8409,16 +8409,16 @@
             {
               "query": "site:kawasaki.com (ATV OR UTV OR SSV OR \"side-by-side\")",
               "url": "https://news.google.com/rss/search?q=site%3Akawasaki.com+%28ATV+OR+UTV+OR+SSV+OR+%22side-by-side%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-              "rss_items": 27,
+              "rss_items": 26,
               "status": "ok",
-              "items": 27
+              "items": 26
             }
           ],
           "status": "ok",
-          "items": 27,
+          "items": 26,
           "latest_published": "2026-11-28T20:31:17+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8441,7 +8441,7 @@
           "items": 8,
           "latest_published": "2026-11-16T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8455,16 +8455,16 @@
             {
               "query": "site:arcticcat.com (ATV OR UTV OR SSV OR \"side-by-side\")",
               "url": "https://news.google.com/rss/search?q=site%3Aarcticcat.com+%28ATV+OR+UTV+OR+SSV+OR+%22side-by-side%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-              "rss_items": 15,
+              "rss_items": 22,
               "status": "ok",
-              "items": 15
+              "items": 22
             }
           ],
           "status": "ok",
-          "items": 15,
+          "items": 22,
           "latest_published": "2026-11-27T16:54:28+00:00",
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8487,7 +8487,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8510,7 +8510,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8533,7 +8533,7 @@
           "items": 16,
           "latest_published": "2026-11-15T17:41:32+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8556,7 +8556,7 @@
           "items": 5,
           "latest_published": "2026-11-25T16:33:12+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8579,7 +8579,7 @@
           "items": 9,
           "latest_published": "2026-11-25T14:00:33+00:00",
           "matched_accepted": 4,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8602,7 +8602,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8625,7 +8625,7 @@
           "items": 5,
           "latest_published": "2026-11-19T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8648,7 +8648,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8671,7 +8671,7 @@
           "items": 36,
           "latest_published": "2026-11-26T18:04:02+00:00",
           "matched_accepted": 4,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8694,7 +8694,7 @@
           "items": 43,
           "latest_published": "2026-11-27T14:00:00+00:00",
           "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8717,7 +8717,7 @@
           "items": 11,
           "latest_published": "2026-11-24T22:33:28+00:00",
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8740,7 +8740,7 @@
           "items": 2,
           "latest_published": "2026-11-09T08:00:00+00:00",
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8763,7 +8763,7 @@
           "items": 1,
           "latest_published": "2023-04-30T09:00:14+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8786,7 +8786,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8809,7 +8809,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8832,7 +8832,7 @@
           "items": 2,
           "latest_published": "2018-08-14T17:32:33+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8855,7 +8855,7 @@
           "items": 1,
           "latest_published": "2022-10-13T11:28:51+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8878,7 +8878,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8901,7 +8901,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8924,7 +8924,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8947,7 +8947,7 @@
           "items": 1,
           "latest_published": "2026-11-03T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8970,7 +8970,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -8993,7 +8993,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9016,7 +9016,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9039,7 +9039,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9062,7 +9062,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9085,7 +9085,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9108,7 +9108,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9131,7 +9131,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9154,7 +9154,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9177,7 +9177,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9200,7 +9200,7 @@
           "items": 14,
           "latest_published": "2026-11-20T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9223,7 +9223,7 @@
           "items": 9,
           "latest_published": "2026-11-26T07:56:05+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9246,7 +9246,7 @@
           "items": 10,
           "latest_published": "2026-11-25T19:56:00+00:00",
           "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9269,7 +9269,7 @@
           "items": 10,
           "latest_published": "2026-11-25T14:40:00+00:00",
           "matched_accepted": 2,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9316,7 +9316,7 @@
           "items": 10,
           "latest_published": "2026-11-09T19:06:00+00:00",
           "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Unknown",
@@ -9339,7 +9339,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -9362,7 +9362,7 @@
           "items": 27,
           "latest_published": "2026-11-28T23:33:00+00:00",
           "matched_accepted": 2,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -9376,16 +9376,16 @@
             {
               "query": "UTV new model",
               "url": "https://news.google.com/rss/search?q=UTV+new+model+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-              "rss_items": 69,
+              "rss_items": 34,
               "status": "ok",
-              "items": 69
+              "items": 34
             }
           ],
           "status": "ok",
-          "items": 69,
+          "items": 34,
           "latest_published": "2026-11-28T01:06:19+00:00",
-          "matched_accepted": 14,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "matched_accepted": 5,
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -9408,7 +9408,7 @@
           "items": 3,
           "latest_published": "2026-11-09T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -9422,16 +9422,16 @@
             {
               "query": "ATV sales",
               "url": "https://news.google.com/rss/search?q=ATV+sales+when%3A30d&hl=en-CA&gl=CA&ceid=CA%3Aen",
-              "rss_items": 29,
+              "rss_items": 37,
               "status": "ok",
-              "items": 29
+              "items": 37
             }
           ],
           "status": "ok",
-          "items": 29,
+          "items": 37,
           "latest_published": "2026-11-28T17:26:04+00:00",
-          "matched_accepted": 2,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "matched_accepted": 3,
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -9454,7 +9454,7 @@
           "items": 69,
           "latest_published": "2026-11-28T01:06:19+00:00",
           "matched_accepted": 14,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9477,7 +9477,7 @@
           "items": 1,
           "latest_published": "2026-11-06T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9491,16 +9491,16 @@
             {
               "query": "ATV Neuheiten",
               "url": "https://news.google.com/rss/search?q=ATV+Neuheiten+when%3A30d&hl=de-DE&gl=DE&ceid=DE%3Ade",
-              "rss_items": 25,
+              "rss_items": 22,
               "status": "ok",
-              "items": 25
+              "items": 22
             }
           ],
           "status": "ok",
-          "items": 25,
-          "latest_published": "2026-11-28T14:30:00+00:00",
+          "items": 22,
+          "latest_published": "2026-11-28T22:27:58+00:00",
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9514,16 +9514,16 @@
             {
               "query": "Quad Messe",
               "url": "https://news.google.com/rss/search?q=Quad+Messe+when%3A30d&hl=de-DE&gl=DE&ceid=DE%3Ade",
-              "rss_items": 15,
+              "rss_items": 6,
               "status": "ok",
-              "items": 15
+              "items": 6
             }
           ],
           "status": "ok",
-          "items": 15,
-          "latest_published": "2026-11-26T12:15:10+00:00",
+          "items": 6,
+          "latest_published": "2026-11-18T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9546,7 +9546,7 @@
           "items": 1,
           "latest_published": "2026-11-06T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9569,7 +9569,7 @@
           "items": 27,
           "latest_published": "2026-11-28T14:30:00+00:00",
           "matched_accepted": 2,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9592,7 +9592,7 @@
           "items": 1,
           "latest_published": "2026-11-06T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9606,16 +9606,16 @@
             {
               "query": "ATV Neuheiten",
               "url": "https://news.google.com/rss/search?q=ATV+Neuheiten+when%3A30d&hl=de-CH&gl=CH&ceid=CH%3Ade",
-              "rss_items": 25,
+              "rss_items": 26,
               "status": "ok",
-              "items": 25
+              "items": 26
             }
           ],
           "status": "ok",
-          "items": 25,
-          "latest_published": "2026-11-28T22:27:58+00:00",
+          "items": 26,
+          "latest_published": "2026-11-28T14:30:00+00:00",
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9638,7 +9638,7 @@
           "items": 1,
           "latest_published": "2026-11-23T18:16:28+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9661,7 +9661,7 @@
           "items": 4,
           "latest_published": "2026-11-12T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9684,7 +9684,7 @@
           "items": 22,
           "latest_published": "2026-11-27T07:30:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9707,7 +9707,7 @@
           "items": 1,
           "latest_published": "2026-11-23T18:16:28+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9730,7 +9730,7 @@
           "items": 4,
           "latest_published": "2026-11-12T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9751,16 +9751,16 @@
             {
               "query": "quad",
               "url": "https://news.google.com/rss/search?q=quad+when%3A30d&hl=nl-NL&gl=NL&ceid=NL%3Anl",
-              "rss_items": 41,
+              "rss_items": 33,
               "status": "ok",
-              "items": 41
+              "items": 33
             }
           ],
           "status": "ok",
-          "items": 41,
+          "items": 33,
           "latest_published": "2026-11-28T10:22:55+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9783,7 +9783,7 @@
           "items": 1,
           "latest_published": "2026-11-12T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9797,16 +9797,16 @@
             {
               "query": "ATV sales",
               "url": "https://news.google.com/rss/search?q=ATV+sales+when%3A30d&hl=en-GB&gl=GB&ceid=GB%3Aen",
-              "rss_items": 37,
+              "rss_items": 32,
               "status": "ok",
-              "items": 37
+              "items": 32
             }
           ],
           "status": "ok",
-          "items": 37,
+          "items": 32,
           "latest_published": "2026-11-28T17:26:04+00:00",
-          "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "matched_accepted": 2,
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9829,7 +9829,7 @@
           "items": 33,
           "latest_published": "2026-11-28T01:06:19+00:00",
           "matched_accepted": 5,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9843,16 +9843,16 @@
             {
               "query": "ATV sales",
               "url": "https://news.google.com/rss/search?q=ATV+sales+when%3A30d&hl=en-IE&gl=IE&ceid=IE%3Aen",
-              "rss_items": 26,
+              "rss_items": 32,
               "status": "ok",
-              "items": 26
+              "items": 32
             }
           ],
           "status": "ok",
-          "items": 26,
-          "latest_published": "2026-11-28T17:11:37+00:00",
-          "matched_accepted": 2,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "items": 32,
+          "latest_published": "2026-11-27T15:22:23+00:00",
+          "matched_accepted": 3,
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9875,7 +9875,7 @@
           "items": 69,
           "latest_published": "2026-11-28T01:06:19+00:00",
           "matched_accepted": 14,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9898,7 +9898,7 @@
           "items": 2,
           "latest_published": "2026-11-17T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9912,16 +9912,16 @@
             {
               "query": "ATV nowości",
               "url": "https://news.google.com/rss/search?q=ATV+nowo%C5%9Bci+when%3A30d&hl=pl-PL&gl=PL&ceid=PL%3Apl",
-              "rss_items": 4,
+              "rss_items": 6,
               "status": "ok",
-              "items": 4
+              "items": 6
             }
           ],
           "status": "ok",
-          "items": 4,
+          "items": 6,
           "latest_published": "2026-11-27T09:06:19+00:00",
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9944,7 +9944,7 @@
           "items": 4,
           "latest_published": "2026-11-17T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9967,7 +9967,7 @@
           "items": 1,
           "latest_published": "2026-11-21T09:48:10+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -9990,7 +9990,7 @@
           "items": 1,
           "latest_published": "2026-11-12T11:46:13+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10013,7 +10013,7 @@
           "items": 5,
           "latest_published": "2026-11-26T09:48:04+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10043,7 +10043,7 @@
           "items": 1,
           "latest_published": "2026-11-20T15:05:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10066,7 +10066,7 @@
           "items": 3,
           "latest_published": "2026-11-27T17:18:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10096,7 +10096,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10117,16 +10117,16 @@
             {
               "query": "ATV",
               "url": "https://news.google.com/rss/search?q=ATV+when%3A30d&hl=ro-RO&gl=RO&ceid=RO%3Aro",
-              "rss_items": 55,
+              "rss_items": 88,
               "status": "ok",
-              "items": 55
+              "items": 88
             }
           ],
           "status": "ok",
-          "items": 55,
+          "items": 88,
           "latest_published": "2026-11-28T15:18:14+00:00",
-          "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "matched_accepted": 6,
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10156,7 +10156,7 @@
           "items": 2,
           "latest_published": "2026-11-26T11:12:16+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10186,7 +10186,7 @@
           "items": 17,
           "latest_published": "2026-11-26T07:55:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10209,7 +10209,7 @@
           "items": 1,
           "latest_published": "2026-11-10T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10239,7 +10239,7 @@
           "items": 4,
           "latest_published": "2026-11-28T06:40:02+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10269,7 +10269,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10292,7 +10292,7 @@
           "items": 1,
           "latest_published": "2026-11-03T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10315,7 +10315,7 @@
           "items": 1,
           "latest_published": "2026-11-24T11:02:10+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10338,7 +10338,7 @@
           "items": 8,
           "latest_published": "2026-11-15T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10359,16 +10359,16 @@
             {
               "query": "UTV",
               "url": "https://news.google.com/rss/search?q=UTV+when%3A30d&hl=da-DK&gl=DK&ceid=DK%3Ada",
-              "rss_items": 19,
+              "rss_items": 37,
               "status": "ok",
-              "items": 19
+              "items": 37
             }
           ],
           "status": "ok",
-          "items": 19,
+          "items": 37,
           "latest_published": "2026-11-27T13:25:38+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10391,7 +10391,7 @@
           "items": 6,
           "latest_published": "2026-11-26T17:53:36+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10414,7 +10414,7 @@
           "items": 8,
           "latest_published": "2026-11-20T10:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10437,7 +10437,7 @@
           "items": 27,
           "latest_published": "2026-11-28T16:27:44+00:00",
           "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10460,7 +10460,7 @@
           "items": 22,
           "latest_published": "2026-11-28T14:00:26+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10490,7 +10490,7 @@
           "items": 72,
           "latest_published": "2026-11-28T17:37:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10513,7 +10513,7 @@
           "items": 31,
           "latest_published": "2026-11-28T10:14:11+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10536,7 +10536,7 @@
           "items": 1,
           "latest_published": "2026-11-24T06:32:16+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -10559,7 +10559,7 @@
           "items": 2,
           "latest_published": "2026-11-21T07:30:19+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -10573,16 +10573,16 @@
             {
               "query": "ATV satış",
               "url": "https://news.google.com/rss/search?q=ATV+sat%C4%B1%C5%9F+when%3A30d&hl=tr-TR&gl=TR&ceid=TR%3Atr",
-              "rss_items": 34,
+              "rss_items": 24,
               "status": "ok",
-              "items": 34
+              "items": 24
             }
           ],
           "status": "ok",
-          "items": 34,
+          "items": 24,
           "latest_published": "2026-11-27T14:21:56+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -10612,7 +10612,7 @@
           "items": 13,
           "latest_published": "2026-11-09T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -10635,7 +10635,7 @@
           "items": 10,
           "latest_published": "2026-11-27T11:21:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -10658,7 +10658,7 @@
           "items": 33,
           "latest_published": "2026-11-26T22:07:16+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -10681,7 +10681,7 @@
           "items": 24,
           "latest_published": "2026-11-25T04:30:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -10704,7 +10704,7 @@
           "items": 10,
           "latest_published": "2026-11-27T11:21:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -10727,7 +10727,7 @@
           "items": 33,
           "latest_published": "2026-11-26T22:07:16+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Oceania",
@@ -10750,7 +10750,7 @@
           "items": 24,
           "latest_published": "2026-11-28T17:26:04+00:00",
           "matched_accepted": 2,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Oceania",
@@ -10773,7 +10773,7 @@
           "items": 34,
           "latest_published": "2026-11-28T01:06:19+00:00",
           "matched_accepted": 5,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Oceania",
@@ -10796,7 +10796,7 @@
           "items": 3,
           "latest_published": "2026-11-09T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Oceania",
@@ -10810,16 +10810,16 @@
             {
               "query": "ATV sales",
               "url": "https://news.google.com/rss/search?q=ATV+sales+when%3A30d&hl=en-NZ&gl=NZ&ceid=NZ%3Aen",
-              "rss_items": 38,
+              "rss_items": 31,
               "status": "ok",
-              "items": 38
+              "items": 31
             }
           ],
           "status": "ok",
-          "items": 38,
+          "items": 31,
           "latest_published": "2026-11-28T17:26:04+00:00",
-          "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "matched_accepted": 2,
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Oceania",
@@ -10842,7 +10842,7 @@
           "items": 34,
           "latest_published": "2026-11-28T01:06:19+00:00",
           "matched_accepted": 4,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -10856,16 +10856,16 @@
             {
               "query": "quadriciclos mercado",
               "url": "https://news.google.com/rss/search?q=quadriciclos+mercado+when%3A30d&hl=pt-BR&gl=BR&ceid=BR%3Apt",
-              "rss_items": 27,
+              "rss_items": 14,
               "status": "ok",
-              "items": 27
+              "items": 14
             }
           ],
           "status": "ok",
-          "items": 27,
-          "latest_published": "2026-11-28T16:27:44+00:00",
-          "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "items": 14,
+          "latest_published": "2026-11-27T12:17:38+00:00",
+          "matched_accepted": 2,
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -10879,16 +10879,16 @@
             {
               "query": "UTV lançamento",
               "url": "https://news.google.com/rss/search?q=UTV+lan%C3%A7amento+when%3A30d&hl=pt-BR&gl=BR&ceid=BR%3Apt",
-              "rss_items": 33,
+              "rss_items": 22,
               "status": "ok",
-              "items": 33
+              "items": 22
             }
           ],
           "status": "ok",
-          "items": 33,
+          "items": 22,
           "latest_published": "2026-11-28T14:00:26+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -10911,7 +10911,7 @@
           "items": 18,
           "latest_published": "2026-11-28T14:06:46+00:00",
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -10934,7 +10934,7 @@
           "items": 6,
           "latest_published": "2026-11-26T17:53:36+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -10957,7 +10957,7 @@
           "items": 10,
           "latest_published": "2026-11-27T08:08:30+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -10980,7 +10980,7 @@
           "items": 2,
           "latest_published": "2026-11-27T05:11:36+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -10994,16 +10994,16 @@
             {
               "query": "cuatrimotos ventas",
               "url": "https://news.google.com/rss/search?q=cuatrimotos+ventas+when%3A30d&hl=es-AR&gl=AR&ceid=AR%3Aes",
-              "rss_items": 4,
+              "rss_items": 6,
               "status": "ok",
-              "items": 4
+              "items": 6
             }
           ],
           "status": "ok",
-          "items": 4,
+          "items": 6,
           "latest_published": "2026-11-26T17:53:36+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -11026,7 +11026,7 @@
           "items": 9,
           "latest_published": "2026-11-20T10:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -11049,7 +11049,7 @@
           "items": 4,
           "latest_published": "2026-11-26T17:53:36+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -11072,7 +11072,7 @@
           "items": 10,
           "latest_published": "2026-11-27T08:08:30+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -11095,7 +11095,7 @@
           "items": 6,
           "latest_published": "2026-11-26T17:53:36+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -11109,16 +11109,16 @@
             {
               "query": "UTV lanzamiento",
               "url": "https://news.google.com/rss/search?q=UTV+lanzamiento+when%3A30d&hl=es-CO&gl=CO&ceid=CO%3Aes",
-              "rss_items": 12,
+              "rss_items": 10,
               "status": "ok",
-              "items": 12
+              "items": 10
             }
           ],
           "status": "ok",
-          "items": 12,
+          "items": 10,
           "latest_published": "2026-11-27T08:08:30+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Africa",
@@ -11132,16 +11132,16 @@
             {
               "query": "ATV sales",
               "url": "https://news.google.com/rss/search?q=ATV+sales+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA%3Aen",
-              "rss_items": 30,
+              "rss_items": 37,
               "status": "ok",
-              "items": 30
+              "items": 37
             }
           ],
           "status": "ok",
-          "items": 30,
+          "items": 37,
           "latest_published": "2026-11-28T17:26:04+00:00",
-          "matched_accepted": 2,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "matched_accepted": 3,
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Africa",
@@ -11155,16 +11155,16 @@
             {
               "query": "UTV new model",
               "url": "https://news.google.com/rss/search?q=UTV+new+model+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA%3Aen",
-              "rss_items": 69,
+              "rss_items": 34,
               "status": "ok",
-              "items": 69
+              "items": 34
             }
           ],
           "status": "ok",
-          "items": 69,
+          "items": 34,
           "latest_published": "2026-11-28T01:06:19+00:00",
-          "matched_accepted": 14,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "matched_accepted": 4,
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Middle East",
@@ -11187,7 +11187,7 @@
           "items": 2,
           "latest_published": "2026-11-28T17:26:04+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Middle East",
@@ -11217,7 +11217,7 @@
           "items": 12,
           "latest_published": "2026-11-25T12:40:42+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Middle East",
@@ -11240,7 +11240,7 @@
           "items": 2,
           "latest_published": "2026-11-28T17:26:04+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Middle East",
@@ -11270,7 +11270,7 @@
           "items": 9,
           "latest_published": "2026-11-24T19:13:54+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "China",
@@ -11284,16 +11284,16 @@
             {
               "query": "全地形车 销量",
               "url": "https://news.google.com/rss/search?q=%E5%85%A8%E5%9C%B0%E5%BD%A2%E8%BD%A6+%E9%94%80%E9%87%8F+when%3A30d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
-              "rss_items": 25,
+              "rss_items": 24,
               "status": "ok",
-              "items": 25
+              "items": 24
             }
           ],
           "status": "ok",
-          "items": 25,
+          "items": 24,
           "latest_published": "2026-11-28T22:22:26+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "China",
@@ -11316,7 +11316,7 @@
           "items": 1,
           "latest_published": "2026-11-10T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "China",
@@ -11339,7 +11339,7 @@
           "items": 23,
           "latest_published": "2026-11-28T20:03:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -11353,16 +11353,16 @@
             {
               "query": "四輪バギー 販売",
               "url": "https://news.google.com/rss/search?q=%E5%9B%9B%E8%BC%AA%E3%83%90%E3%82%AE%E3%83%BC+%E8%B2%A9%E5%A3%B2+when%3A30d&hl=ja-JP&gl=JP&ceid=JP%3Aja",
-              "rss_items": 31,
+              "rss_items": 12,
               "status": "ok",
-              "items": 31
+              "items": 12
             }
           ],
           "status": "ok",
-          "items": 31,
-          "latest_published": "2026-11-28T09:17:32+00:00",
+          "items": 12,
+          "latest_published": "2026-11-20T05:48:27+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -11392,7 +11392,7 @@
           "items": 8,
           "latest_published": "2026-11-23T06:11:44+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -11406,16 +11406,16 @@
             {
               "query": "四輪バギー 展示会",
               "url": "https://news.google.com/rss/search?q=%E5%9B%9B%E8%BC%AA%E3%83%90%E3%82%AE%E3%83%BC+%E5%B1%95%E7%A4%BA%E4%BC%9A+when%3A30d&hl=ja-JP&gl=JP&ceid=JP%3Aja",
-              "rss_items": 32,
+              "rss_items": 22,
               "status": "ok",
-              "items": 32
+              "items": 22
             }
           ],
           "status": "ok",
-          "items": 32,
+          "items": 22,
           "latest_published": "2026-11-26T12:30:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -11438,7 +11438,7 @@
           "items": 37,
           "latest_published": "2026-11-28T17:26:04+00:00",
           "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -11461,7 +11461,7 @@
           "items": 34,
           "latest_published": "2026-11-28T01:06:19+00:00",
           "matched_accepted": 5,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -11484,7 +11484,7 @@
           "items": 20,
           "latest_published": "2026-11-20T02:10:11+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -11507,7 +11507,7 @@
           "items": 6,
           "latest_published": "2026-11-21T10:00:23+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -11530,7 +11530,7 @@
           "items": 8,
           "latest_published": "2026-11-16T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -11553,7 +11553,7 @@
           "items": 5,
           "latest_published": "2026-11-25T16:33:12+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -11576,7 +11576,7 @@
           "items": 11,
           "latest_published": "2026-11-24T22:33:28+00:00",
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -11599,7 +11599,7 @@
           "items": 2,
           "latest_published": "2026-11-09T08:00:00+00:00",
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -11622,7 +11622,7 @@
           "items": 1,
           "latest_published": "2023-04-30T09:00:14+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -11645,7 +11645,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -11668,7 +11668,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -11691,7 +11691,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -11714,7 +11714,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -11737,7 +11737,7 @@
           "items": 15,
           "latest_published": "2026-11-20T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -11760,7 +11760,7 @@
           "items": 9,
           "latest_published": "2026-11-26T07:56:05+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -11783,7 +11783,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -11806,7 +11806,7 @@
           "items": 4,
           "latest_published": "2026-11-19T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -11829,7 +11829,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -11852,7 +11852,7 @@
           "items": 44,
           "latest_published": "2026-11-28T03:38:23+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -11875,7 +11875,7 @@
           "items": 1,
           "latest_published": "2026-11-26T01:20:42+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -11898,7 +11898,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -11921,7 +11921,7 @@
           "items": 19,
           "latest_published": "2026-11-27T03:39:59+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -11944,7 +11944,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -11967,7 +11967,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -11990,7 +11990,7 @@
           "items": 1,
           "latest_published": "2026-11-02T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12011,9 +12011,9 @@
           ],
           "status": "ok",
           "items": 11,
-          "latest_published": "2026-11-13T13:26:28+00:00",
+          "latest_published": "2026-11-14T00:30:09+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12036,7 +12036,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12059,7 +12059,7 @@
           "items": 8,
           "latest_published": "2026-11-27T06:57:49+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12082,7 +12082,7 @@
           "items": 27,
           "latest_published": "2026-11-26T09:03:38+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12096,16 +12096,16 @@
             {
               "query": "site:polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
               "url": "https://news.google.com/rss/search?q=site%3Apolaris.com+%28ATV+OR+UTV+OR+SSV+OR+side-by-side+OR+%22quad+bike%22%29+when%3A30d&hl=en-GB&gl=GB&ceid=GB%3Aen",
-              "rss_items": 41,
+              "rss_items": 100,
               "status": "ok",
-              "items": 41
+              "items": 100
             }
           ],
           "status": "ok",
-          "items": 41,
-          "latest_published": "2026-11-24T09:34:20+00:00",
+          "items": 100,
+          "latest_published": "2026-11-25T20:03:52+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12128,7 +12128,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12151,7 +12151,7 @@
           "items": 7,
           "latest_published": "2026-11-25T22:07:27+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12174,7 +12174,7 @@
           "items": 19,
           "latest_published": "2026-11-27T03:36:38+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12197,7 +12197,7 @@
           "items": 1,
           "latest_published": "2025-12-04T12:52:16+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12220,7 +12220,7 @@
           "items": 5,
           "latest_published": "2026-11-28T17:53:40+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12243,7 +12243,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12266,7 +12266,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12289,7 +12289,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12312,7 +12312,7 @@
           "items": 1,
           "latest_published": "2026-11-10T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12335,7 +12335,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12358,7 +12358,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12381,7 +12381,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12404,7 +12404,7 @@
           "items": 7,
           "latest_published": "2026-11-24T22:21:05+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12427,7 +12427,7 @@
           "items": 1,
           "latest_published": "2025-01-15T11:23:05+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12450,7 +12450,7 @@
           "items": 23,
           "latest_published": "2026-11-24T11:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12473,7 +12473,7 @@
           "items": 33,
           "latest_published": "2026-11-28T12:12:06+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12496,7 +12496,7 @@
           "items": 1,
           "latest_published": "2026-11-27T06:20:34+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12519,7 +12519,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12542,7 +12542,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12565,7 +12565,7 @@
           "items": 6,
           "latest_published": "2026-11-26T11:23:21+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12588,7 +12588,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12611,7 +12611,7 @@
           "items": 13,
           "latest_published": "2026-11-25T12:02:28+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12634,7 +12634,7 @@
           "items": 1,
           "latest_published": "2026-11-04T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -12657,7 +12657,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -12680,7 +12680,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -12703,7 +12703,7 @@
           "items": 1,
           "latest_published": "2026-11-16T19:31:58+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -12726,7 +12726,7 @@
           "items": 1,
           "latest_published": "2026-11-02T08:11:49+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -12749,7 +12749,7 @@
           "items": 1,
           "latest_published": "2026-11-20T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -12772,7 +12772,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -12795,7 +12795,7 @@
           "items": 5,
           "latest_published": "2026-11-24T22:25:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -12818,7 +12818,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Oceania",
@@ -12841,7 +12841,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Oceania",
@@ -12864,7 +12864,7 @@
           "items": 1,
           "latest_published": "2026-11-15T19:53:36+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Oceania",
@@ -12887,7 +12887,7 @@
           "items": 51,
           "latest_published": "2026-11-27T02:01:19+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Oceania",
@@ -12910,7 +12910,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -12924,16 +12924,16 @@
             {
               "query": "site:gov.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
               "url": "https://news.google.com/rss/search?q=site%3Agov.br+%28ATV+OR+UTV+OR+quadriciclo+OR+quadriciclos%29+when%3A30d&hl=pt-BR&gl=BR&ceid=BR%3Apt",
-              "rss_items": 100,
+              "rss_items": 58,
               "status": "ok",
-              "items": 100
+              "items": 58
             }
           ],
           "status": "ok",
-          "items": 100,
-          "latest_published": "2026-11-27T16:52:09+00:00",
+          "items": 58,
+          "latest_published": "2026-11-28T16:24:00+00:00",
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -12956,7 +12956,7 @@
           "items": 5,
           "latest_published": "2026-11-24T16:30:20+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -12979,7 +12979,7 @@
           "items": 2,
           "latest_published": "2026-11-12T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -13002,7 +13002,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -13025,7 +13025,7 @@
           "items": 13,
           "latest_published": "2026-11-28T04:09:25+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -13048,7 +13048,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -13071,7 +13071,7 @@
           "items": 67,
           "latest_published": "2026-11-27T17:38:03+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -13094,7 +13094,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -13117,7 +13117,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Africa",
@@ -13140,7 +13140,7 @@
           "items": 100,
           "latest_published": "2026-11-28T10:02:51+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Middle East",
@@ -13163,7 +13163,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "China",
@@ -13186,7 +13186,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "China",
@@ -13209,7 +13209,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "China",
@@ -13232,7 +13232,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "China",
@@ -13255,7 +13255,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "China",
@@ -13278,7 +13278,7 @@
           "items": 1,
           "latest_published": "2026-11-03T14:15:18+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "China",
@@ -13301,7 +13301,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -13324,7 +13324,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -13347,7 +13347,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -13370,7 +13370,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -13384,16 +13384,16 @@
             {
               "query": "site:webike.net (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
               "url": "https://news.google.com/rss/search?q=site%3Awebike.net+%28ATV+OR+UTV+OR+%E5%9B%9B%E8%BC%AA%E3%83%90%E3%82%AE%E3%83%BC+OR+%E5%85%A8%E5%9C%B0%E5%BD%A2%E5%AF%BE%E5%BF%9C%E8%BB%8A%29+when%3A30d&hl=ja-JP&gl=JP&ceid=JP%3Aja",
-              "rss_items": 60,
+              "rss_items": 100,
               "status": "ok",
-              "items": 60
+              "items": 100
             }
           ],
           "status": "ok",
-          "items": 60,
+          "items": 100,
           "latest_published": "2026-11-28T13:40:07+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -13416,7 +13416,7 @@
           "items": 54,
           "latest_published": "2026-11-28T14:23:35+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Asia",
@@ -13439,7 +13439,7 @@
           "items": 3,
           "latest_published": "2026-11-12T08:00:00+00:00",
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -13463,7 +13463,7 @@
           "items": 27,
           "latest_published": "2026-11-28T23:33:00+00:00",
           "matched_accepted": 2,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -13487,7 +13487,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -13509,9 +13509,9 @@
           "probe_variant": "single",
           "status": "ok",
           "items": 100,
-          "latest_published": "2026-11-28T13:57:17+00:00",
-          "matched_accepted": 2,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "latest_published": "2026-11-28T21:56:29+00:00",
+          "matched_accepted": 3,
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -13535,7 +13535,7 @@
           "items": 1,
           "latest_published": "2026-11-06T08:00:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -13559,7 +13559,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -13583,7 +13583,7 @@
           "items": 79,
           "latest_published": "2026-11-28T15:31:41+00:00",
           "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -13607,7 +13607,7 @@
           "items": 10,
           "latest_published": "2026-11-27T11:21:00+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -13631,7 +13631,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -13655,7 +13655,7 @@
           "items": 33,
           "latest_published": "2026-11-28T05:00:08+00:00",
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -13669,17 +13669,17 @@
             {
               "query": "quadriciclos mercado",
               "url": "https://news.google.com/rss/search?q=quadriciclos+mercado+when%3A30d&hl=pt-BR&gl=BR&ceid=BR%3Apt",
-              "rss_items": 27,
+              "rss_items": 14,
               "status": "ok",
-              "items": 27
+              "items": 14
             }
           ],
           "probe_variant": "simple",
           "status": "ok",
-          "items": 27,
-          "latest_published": "2026-11-28T16:27:44+00:00",
-          "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "items": 14,
+          "latest_published": "2026-11-27T12:17:38+00:00",
+          "matched_accepted": 2,
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -13703,7 +13703,7 @@
           "items": 0,
           "latest_published": null,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Latin America",
@@ -13717,17 +13717,17 @@
             {
               "query": "quadriciclos",
               "url": "https://news.google.com/rss/search?q=quadriciclos+when%3A30d&hl=pt-BR&gl=BR&ceid=BR%3Apt",
-              "rss_items": 32,
+              "rss_items": 62,
               "status": "ok",
-              "items": 32
+              "items": 62
             }
           ],
           "probe_variant": "single",
           "status": "ok",
-          "items": 32,
-          "latest_published": "2026-11-28T12:30:51+00:00",
+          "items": 62,
+          "latest_published": "2026-11-28T14:06:46+00:00",
           "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -13744,7 +13744,7 @@
           "mode": "rss_discovered",
           "returned_rows": 10,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -13761,7 +13761,7 @@
           "mode": "rss_discovered",
           "returned_rows": 10,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -13778,7 +13778,7 @@
           "mode": "rss_atom",
           "returned_rows": 10,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -13795,7 +13795,7 @@
           "mode": "rss_atom",
           "returned_rows": 10,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -13812,7 +13812,7 @@
           "mode": "rss_atom",
           "returned_rows": 10,
           "matched_accepted": 1,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -13829,7 +13829,7 @@
           "mode": "news_list",
           "returned_rows": 0,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -13846,7 +13846,7 @@
           "mode": "rss_atom",
           "returned_rows": 10,
           "matched_accepted": 4,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -13863,7 +13863,7 @@
           "mode": "rss_atom",
           "returned_rows": 10,
           "matched_accepted": 3,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -13880,7 +13880,7 @@
           "mode": "news_list",
           "returned_rows": 0,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "North America",
@@ -13894,7 +13894,7 @@
           "status": "error",
           "items": 0,
           "latest_published": null,
-          "error": "robots restricted or unavailable",
+          "error": "HTTP Error 404: Not Found",
           "matched_accepted": 0,
           "last_success": null
         },
@@ -13945,7 +13945,7 @@
           "mode": "rss_discovered",
           "returned_rows": 10,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Europe",
@@ -13962,7 +13962,7 @@
           "mode": "news_list",
           "returned_rows": 0,
           "matched_accepted": 0,
-          "last_success": "2026-11-29T01:54:55+00:00"
+          "last_success": "2026-11-29T02:07:05+00:00"
         },
         {
           "region": "Russia & CIS",
@@ -14000,11 +14000,11 @@
     },
     "quality": {
       "reasons": {
-        "no_professional_event": 1075,
+        "no_professional_event": 1078,
         "accepted": 99,
         "transaction_listing": 288,
         "marketplace_non_event": 108,
-        "outside_product_scope": 5851,
+        "outside_product_scope": 5884,
         "incident_or_out_of_scope": 148,
         "static_page": 19,
         "routine_rescue_exercise": 1,
@@ -14117,7 +14117,7 @@
         },
         {
           "domain": "www.polaris.com",
-          "candidates": 338,
+          "candidates": 339,
           "accepted": 1,
           "listings": 3,
           "duplicates": 4,
@@ -14447,7 +14447,7 @@
         },
         {
           "domain": "moto.webike.net",
-          "candidates": 112,
+          "candidates": 115,
           "accepted": 0,
           "listings": 0,
           "duplicates": 0,
@@ -14876,7 +14876,7 @@
           "review": false
         },
         {
-          "domain": "powersports.honda.com",
+          "domain": "chejiahao.autohome.com.cn",
           "candidates": 22,
           "accepted": 0,
           "listings": 0,
@@ -14886,8 +14886,8 @@
           "review": false
         },
         {
-          "domain": "chejiahao.autohome.com.cn",
-          "candidates": 21,
+          "domain": "powersports.honda.com",
+          "candidates": 22,
           "accepted": 0,
           "listings": 0,
           "duplicates": 0,
@@ -16136,6 +16136,16 @@
           "review": false
         },
         {
+          "domain": "www.avisa-st.no",
+          "candidates": 4,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "www.ensenada.gob.mx",
           "candidates": 4,
           "accepted": 0,
@@ -16386,6 +16396,26 @@
           "review": false
         },
         {
+          "domain": "www.hammerfestingen.no",
+          "candidates": 3,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "yenisokegazetesi.com",
+          "candidates": 3,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "www.ilgiornaledigitale.it",
           "candidates": 3,
           "accepted": 0,
@@ -16457,6 +16487,16 @@
         },
         {
           "domain": "www.feijo.ac.gov.br",
+          "candidates": 3,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.avisa-valdres.no",
           "candidates": 3,
           "accepted": 0,
           "listings": 0,
@@ -16996,16 +17036,6 @@
           "review": false
         },
         {
-          "domain": "yenisokegazetesi.com",
-          "candidates": 2,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
           "domain": "www.cbc.ca",
           "candidates": 2,
           "accepted": 0,
@@ -17216,7 +17246,7 @@
           "review": false
         },
         {
-          "domain": "www.avisa-valdres.no",
+          "domain": "noticias.cabofrio.rj.gov.br",
           "candidates": 2,
           "accepted": 0,
           "listings": 0,
@@ -17226,7 +17256,7 @@
           "review": false
         },
         {
-          "domain": "noticias.cabofrio.rj.gov.br",
+          "domain": "www.seop.niteroi.rj.gov.br",
           "candidates": 2,
           "accepted": 0,
           "listings": 0,
@@ -17537,6 +17567,16 @@
         },
         {
           "domain": "www.wjcl.com",
+          "candidates": 2,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.statsforvalteren.no",
           "candidates": 2,
           "accepted": 0,
           "listings": 0,
@@ -17886,6 +17926,16 @@
           "review": false
         },
         {
+          "domain": "www.gauldalsposten.no",
+          "candidates": 2,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "haberkibris.com",
           "candidates": 2,
           "accepted": 0,
@@ -18097,6 +18147,16 @@
         },
         {
           "domain": "www.jfdaily.com",
+          "candidates": 2,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.ifinnmark.no",
           "candidates": 2,
           "accepted": 0,
           "listings": 0,
@@ -19006,16 +19066,6 @@
           "review": false
         },
         {
-          "domain": "www.hammerfestingen.no",
-          "candidates": 1,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
           "domain": "ourquadcities",
           "candidates": 1,
           "accepted": 0,
@@ -19247,6 +19297,16 @@
         },
         {
           "domain": "www.digi24.ro",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.smaalenene.no",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -19587,6 +19647,16 @@
         },
         {
           "domain": "nowosci.com.pl",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "m.bursadabugun.com",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -20066,16 +20136,6 @@
           "review": false
         },
         {
-          "domain": "www.seop.niteroi.rj.gov.br",
-          "candidates": 1,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
           "domain": "www.malopolska.uw.gov.pl",
           "candidates": 1,
           "accepted": 0,
@@ -20246,6 +20306,26 @@
           "review": false
         },
         {
+          "domain": "www.s-n.no",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.haberizlenim.com",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "atribunarj.com.br",
           "candidates": 1,
           "accepted": 0,
@@ -20366,6 +20446,16 @@
           "review": false
         },
         {
+          "domain": "www.kanalen.no",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "www.ketk.com",
           "candidates": 1,
           "accepted": 0,
@@ -20397,6 +20487,16 @@
         },
         {
           "domain": "www.euviemlinhares.net",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "hibya.com",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -20557,6 +20657,16 @@
         },
         {
           "domain": "www.ziaruldepenet.ro",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "nwloclawek.pl",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -21086,16 +21196,6 @@
           "review": false
         },
         {
-          "domain": "www.avisa-st.no",
-          "candidates": 1,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
           "domain": "lavocedinewyork.com",
           "candidates": 1,
           "accepted": 0,
@@ -21616,6 +21716,16 @@
           "review": false
         },
         {
+          "domain": "www.memurlar.net",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "www.aktien.news",
           "candidates": 1,
           "accepted": 0,
@@ -21907,6 +22017,16 @@
         },
         {
           "domain": "tuscaloosathread.com",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "testix.no",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -22586,6 +22706,16 @@
           "review": false
         },
         {
+          "domain": "www.cqnews.net",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "ifjpan.bip.gov.pl",
           "candidates": 1,
           "accepted": 0,
@@ -22817,6 +22947,26 @@
         },
         {
           "domain": "www.reviewjournal.com",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.sandnesposten.no",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.tronderbladet.no",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -23406,6 +23556,16 @@
           "review": false
         },
         {
+          "domain": "www.turkgun.com",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "www.itaituba.pa.gov.br",
           "candidates": 1,
           "accepted": 0,
@@ -23597,16 +23757,6 @@
         },
         {
           "domain": "www.avaruus.fi",
-          "candidates": 1,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
-          "domain": "www.gauldalsposten.no",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -24946,6 +25096,26 @@
           "review": false
         },
         {
+          "domain": "tvn24.pl",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.alanyapostasi.com.tr",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "sanjosemiahuatlan.gob.mx",
           "candidates": 1,
           "accepted": 0,
@@ -25396,16 +25566,6 @@
           "review": false
         },
         {
-          "domain": "www.ifinnmark.no",
-          "candidates": 1,
-          "accepted": 0,
-          "listings": 0,
-          "duplicates": 0,
-          "acceptance_rate": 0.0,
-          "listing_rate": 0.0,
-          "review": false
-        },
-        {
           "domain": "www.cnnbrasil.com.br",
           "candidates": 1,
           "accepted": 0,
@@ -25557,6 +25717,16 @@
         },
         {
           "domain": "patch.com",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.antalyakorfez.com",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -25747,6 +25917,16 @@
         },
         {
           "domain": "xn--b1ats.xn--80asehdb",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "radioh.no",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -27266,6 +27446,16 @@
           "review": false
         },
         {
+          "domain": "imp.webike.net",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
           "domain": "find-and-update.company-information.service.gov.uk",
           "candidates": 1,
           "accepted": 0,
@@ -27277,6 +27467,16 @@
         },
         {
           "domain": "www.dividaativa.pge.sp.gov.br",
+          "candidates": 1,
+          "accepted": 0,
+          "listings": 0,
+          "duplicates": 0,
+          "acceptance_rate": 0.0,
+          "listing_rate": 0.0,
+          "review": false
+        },
+        {
+          "domain": "www.cmbarradoscoqueiros.se.gov.br",
           "candidates": 1,
           "accepted": 0,
           "listings": 0,
@@ -27397,7 +27597,7 @@
           "country": "AR",
           "queries": 3,
           "successful": 3,
-          "returned_rows": 80
+          "returned_rows": 82
         },
         {
           "country": "AT",
@@ -27424,7 +27624,7 @@
           "country": "BR",
           "queries": 12,
           "successful": 8,
-          "returned_rows": 244,
+          "returned_rows": 195,
           "matched_archive_records": 3,
           "publisher_records": 2,
           "market_evidence": 1
@@ -27433,7 +27633,7 @@
           "country": "CA",
           "queries": 13,
           "successful": 7,
-          "returned_rows": 168,
+          "returned_rows": 176,
           "matched_archive_records": 20,
           "market_evidence": 1
         },
@@ -27441,7 +27641,7 @@
           "country": "CH",
           "queries": 3,
           "successful": 3,
-          "returned_rows": 45,
+          "returned_rows": 46,
           "matched_archive_records": 1
         },
         {
@@ -27454,13 +27654,13 @@
           "country": "CN",
           "queries": 9,
           "successful": 4,
-          "returned_rows": 50
+          "returned_rows": 49
         },
         {
           "country": "CO",
           "queries": 2,
           "successful": 2,
-          "returned_rows": 18
+          "returned_rows": 16
         },
         {
           "country": "CZ",
@@ -27473,7 +27673,7 @@
           "country": "DE",
           "queries": 14,
           "successful": 11,
-          "returned_rows": 142,
+          "returned_rows": 130,
           "matched_archive_records": 6,
           "market_evidence": 2,
           "publisher_records": 13
@@ -27482,7 +27682,7 @@
           "country": "DK",
           "queries": 2,
           "successful": 2,
-          "returned_rows": 27
+          "returned_rows": 45
         },
         {
           "country": "ES",
@@ -27506,8 +27706,8 @@
           "country": "GB",
           "queries": 11,
           "successful": 7,
-          "returned_rows": 175,
-          "matched_archive_records": 8,
+          "returned_rows": 229,
+          "matched_archive_records": 7,
           "publisher_records": 1
         },
         {
@@ -27526,7 +27726,7 @@
           "country": "IE",
           "queries": 5,
           "successful": 4,
-          "returned_rows": 121,
+          "returned_rows": 127,
           "matched_archive_records": 16,
           "publisher_records": 2
         },
@@ -27549,7 +27749,7 @@
           "country": "JP",
           "queries": 8,
           "successful": 5,
-          "returned_rows": 185
+          "returned_rows": 196
         },
         {
           "country": "KZ",
@@ -27567,7 +27767,7 @@
           "country": "NL",
           "queries": 5,
           "successful": 4,
-          "returned_rows": 54
+          "returned_rows": 46
         },
         {
           "country": "NO",
@@ -27579,8 +27779,8 @@
           "country": "NZ",
           "queries": 4,
           "successful": 3,
-          "returned_rows": 123,
-          "matched_archive_records": 7,
+          "returned_rows": 116,
+          "matched_archive_records": 6,
           "market_evidence": 1,
           "publisher_records": 1
         },
@@ -27588,7 +27788,7 @@
           "country": "PL",
           "queries": 7,
           "successful": 5,
-          "returned_rows": 16,
+          "returned_rows": 18,
           "matched_archive_records": 1
         },
         {
@@ -27604,8 +27804,8 @@
           "country": "RO",
           "queries": 3,
           "successful": 3,
-          "returned_rows": 58,
-          "matched_archive_records": 3
+          "returned_rows": 91,
+          "matched_archive_records": 6
         },
         {
           "country": "RU",
@@ -27636,14 +27836,14 @@
           "country": "TR",
           "queries": 5,
           "successful": 4,
-          "returned_rows": 49
+          "returned_rows": 39
         },
         {
           "country": "US",
           "queries": 48,
           "successful": 35,
-          "returned_rows": 688,
-          "matched_archive_records": 33,
+          "returned_rows": 679,
+          "matched_archive_records": 26,
           "market_evidence": 5,
           "publisher_records": 40
         },
@@ -27651,8 +27851,8 @@
           "country": "ZA",
           "queries": 3,
           "successful": 3,
-          "returned_rows": 199,
-          "matched_archive_records": 16
+          "returned_rows": 171,
+          "matched_archive_records": 7
         }
       ]
     },
@@ -27706,16 +27906,16 @@
           {
             "query": "site:powersportsbusiness.com (ATV OR UTV OR SSV OR \"side-by-side\")",
             "url": "https://news.google.com/rss/search?q=site%3Apowersportsbusiness.com+%28ATV+OR+UTV+OR+SSV+OR+%22side-by-side%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-            "rss_items": 53,
+            "rss_items": 87,
             "status": "ok",
-            "items": 53
+            "items": 87
           }
         ],
         "status": "ok",
-        "items": 53,
-        "latest_published": "2026-11-25T20:10:51+00:00",
+        "items": 87,
+        "latest_published": "2026-11-26T01:42:24+00:00",
         "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -27738,7 +27938,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -27761,7 +27961,7 @@
         "items": 1,
         "latest_published": "2026-11-19T08:00:00+00:00",
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -27784,7 +27984,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -27798,16 +27998,16 @@
           {
             "query": "site:polaris.com (ATV OR UTV OR SSV OR \"side-by-side\")",
             "url": "https://news.google.com/rss/search?q=site%3Apolaris.com+%28ATV+OR+UTV+OR+SSV+OR+%22side-by-side%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-            "rss_items": 45,
+            "rss_items": 43,
             "status": "ok",
-            "items": 45
+            "items": 43
           }
         ],
         "status": "ok",
-        "items": 45,
-        "latest_published": "2026-11-24T17:31:05+00:00",
+        "items": 43,
+        "latest_published": "2026-11-24T09:34:20+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -27830,7 +28030,7 @@
         "items": 2,
         "latest_published": "2026-11-11T21:53:29+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -27853,7 +28053,7 @@
         "items": 17,
         "latest_published": "2026-11-19T19:48:59+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -27876,7 +28076,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -27899,7 +28099,7 @@
         "items": 31,
         "latest_published": "2026-11-28T23:11:57+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -27922,7 +28122,7 @@
         "items": 4,
         "latest_published": "2026-11-26T08:04:16+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -27945,7 +28145,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -27968,7 +28168,7 @@
         "items": 6,
         "latest_published": "2026-11-21T10:00:23+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -27982,16 +28182,16 @@
           {
             "query": "site:yamahamotorsports.com (ATV OR UTV OR SSV OR \"side-by-side\")",
             "url": "https://news.google.com/rss/search?q=site%3Ayamahamotorsports.com+%28ATV+OR+UTV+OR+SSV+OR+%22side-by-side%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-            "rss_items": 60,
+            "rss_items": 48,
             "status": "ok",
-            "items": 60
+            "items": 48
           }
         ],
         "status": "ok",
-        "items": 60,
+        "items": 48,
         "latest_published": "2026-11-28T00:45:02+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28005,16 +28205,16 @@
           {
             "query": "site:kawasaki.com (ATV OR UTV OR SSV OR \"side-by-side\")",
             "url": "https://news.google.com/rss/search?q=site%3Akawasaki.com+%28ATV+OR+UTV+OR+SSV+OR+%22side-by-side%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-            "rss_items": 27,
+            "rss_items": 26,
             "status": "ok",
-            "items": 27
+            "items": 26
           }
         ],
         "status": "ok",
-        "items": 27,
+        "items": 26,
         "latest_published": "2026-11-28T20:31:17+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28037,7 +28237,7 @@
         "items": 8,
         "latest_published": "2026-11-16T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28051,16 +28251,16 @@
           {
             "query": "site:arcticcat.com (ATV OR UTV OR SSV OR \"side-by-side\")",
             "url": "https://news.google.com/rss/search?q=site%3Aarcticcat.com+%28ATV+OR+UTV+OR+SSV+OR+%22side-by-side%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-            "rss_items": 15,
+            "rss_items": 22,
             "status": "ok",
-            "items": 15
+            "items": 22
           }
         ],
         "status": "ok",
-        "items": 15,
+        "items": 22,
         "latest_published": "2026-11-27T16:54:28+00:00",
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28083,7 +28283,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28106,7 +28306,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28129,7 +28329,7 @@
         "items": 16,
         "latest_published": "2026-11-15T17:41:32+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28152,7 +28352,7 @@
         "items": 5,
         "latest_published": "2026-11-25T16:33:12+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28175,7 +28375,7 @@
         "items": 9,
         "latest_published": "2026-11-25T14:00:33+00:00",
         "matched_accepted": 4,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28198,7 +28398,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28221,7 +28421,7 @@
         "items": 5,
         "latest_published": "2026-11-19T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28244,7 +28444,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28267,7 +28467,7 @@
         "items": 36,
         "latest_published": "2026-11-26T18:04:02+00:00",
         "matched_accepted": 4,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28290,7 +28490,7 @@
         "items": 43,
         "latest_published": "2026-11-27T14:00:00+00:00",
         "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28313,7 +28513,7 @@
         "items": 11,
         "latest_published": "2026-11-24T22:33:28+00:00",
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28336,7 +28536,7 @@
         "items": 2,
         "latest_published": "2026-11-09T08:00:00+00:00",
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28359,7 +28559,7 @@
         "items": 1,
         "latest_published": "2023-04-30T09:00:14+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28382,7 +28582,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28405,7 +28605,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28428,7 +28628,7 @@
         "items": 2,
         "latest_published": "2018-08-14T17:32:33+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28451,7 +28651,7 @@
         "items": 1,
         "latest_published": "2022-10-13T11:28:51+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28474,7 +28674,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28497,7 +28697,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28520,7 +28720,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28543,7 +28743,7 @@
         "items": 1,
         "latest_published": "2026-11-03T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28566,7 +28766,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28589,7 +28789,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28612,7 +28812,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28635,7 +28835,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28658,7 +28858,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28681,7 +28881,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28704,7 +28904,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28727,7 +28927,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28750,7 +28950,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28773,7 +28973,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28796,7 +28996,7 @@
         "items": 14,
         "latest_published": "2026-11-20T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28819,7 +29019,7 @@
         "items": 9,
         "latest_published": "2026-11-26T07:56:05+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28842,7 +29042,7 @@
         "items": 10,
         "latest_published": "2026-11-25T19:56:00+00:00",
         "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28865,7 +29065,7 @@
         "items": 10,
         "latest_published": "2026-11-25T14:40:00+00:00",
         "matched_accepted": 2,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28912,7 +29112,7 @@
         "items": 10,
         "latest_published": "2026-11-09T19:06:00+00:00",
         "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Unknown",
@@ -28935,7 +29135,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -28958,7 +29158,7 @@
         "items": 27,
         "latest_published": "2026-11-28T23:33:00+00:00",
         "matched_accepted": 2,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -28972,16 +29172,16 @@
           {
             "query": "UTV new model",
             "url": "https://news.google.com/rss/search?q=UTV+new+model+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-            "rss_items": 69,
+            "rss_items": 34,
             "status": "ok",
-            "items": 69
+            "items": 34
           }
         ],
         "status": "ok",
-        "items": 69,
+        "items": 34,
         "latest_published": "2026-11-28T01:06:19+00:00",
-        "matched_accepted": 14,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "matched_accepted": 5,
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -29004,7 +29204,7 @@
         "items": 3,
         "latest_published": "2026-11-09T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -29018,16 +29218,16 @@
           {
             "query": "ATV sales",
             "url": "https://news.google.com/rss/search?q=ATV+sales+when%3A30d&hl=en-CA&gl=CA&ceid=CA%3Aen",
-            "rss_items": 29,
+            "rss_items": 37,
             "status": "ok",
-            "items": 29
+            "items": 37
           }
         ],
         "status": "ok",
-        "items": 29,
+        "items": 37,
         "latest_published": "2026-11-28T17:26:04+00:00",
-        "matched_accepted": 2,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "matched_accepted": 3,
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -29050,7 +29250,7 @@
         "items": 69,
         "latest_published": "2026-11-28T01:06:19+00:00",
         "matched_accepted": 14,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29073,7 +29273,7 @@
         "items": 1,
         "latest_published": "2026-11-06T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29087,16 +29287,16 @@
           {
             "query": "ATV Neuheiten",
             "url": "https://news.google.com/rss/search?q=ATV+Neuheiten+when%3A30d&hl=de-DE&gl=DE&ceid=DE%3Ade",
-            "rss_items": 25,
+            "rss_items": 22,
             "status": "ok",
-            "items": 25
+            "items": 22
           }
         ],
         "status": "ok",
-        "items": 25,
-        "latest_published": "2026-11-28T14:30:00+00:00",
+        "items": 22,
+        "latest_published": "2026-11-28T22:27:58+00:00",
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29110,16 +29310,16 @@
           {
             "query": "Quad Messe",
             "url": "https://news.google.com/rss/search?q=Quad+Messe+when%3A30d&hl=de-DE&gl=DE&ceid=DE%3Ade",
-            "rss_items": 15,
+            "rss_items": 6,
             "status": "ok",
-            "items": 15
+            "items": 6
           }
         ],
         "status": "ok",
-        "items": 15,
-        "latest_published": "2026-11-26T12:15:10+00:00",
+        "items": 6,
+        "latest_published": "2026-11-18T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29142,7 +29342,7 @@
         "items": 1,
         "latest_published": "2026-11-06T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29165,7 +29365,7 @@
         "items": 27,
         "latest_published": "2026-11-28T14:30:00+00:00",
         "matched_accepted": 2,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29188,7 +29388,7 @@
         "items": 1,
         "latest_published": "2026-11-06T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29202,16 +29402,16 @@
           {
             "query": "ATV Neuheiten",
             "url": "https://news.google.com/rss/search?q=ATV+Neuheiten+when%3A30d&hl=de-CH&gl=CH&ceid=CH%3Ade",
-            "rss_items": 25,
+            "rss_items": 26,
             "status": "ok",
-            "items": 25
+            "items": 26
           }
         ],
         "status": "ok",
-        "items": 25,
-        "latest_published": "2026-11-28T22:27:58+00:00",
+        "items": 26,
+        "latest_published": "2026-11-28T14:30:00+00:00",
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29234,7 +29434,7 @@
         "items": 1,
         "latest_published": "2026-11-23T18:16:28+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29257,7 +29457,7 @@
         "items": 4,
         "latest_published": "2026-11-12T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29280,7 +29480,7 @@
         "items": 22,
         "latest_published": "2026-11-27T07:30:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29303,7 +29503,7 @@
         "items": 1,
         "latest_published": "2026-11-23T18:16:28+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29326,7 +29526,7 @@
         "items": 4,
         "latest_published": "2026-11-12T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29347,16 +29547,16 @@
           {
             "query": "quad",
             "url": "https://news.google.com/rss/search?q=quad+when%3A30d&hl=nl-NL&gl=NL&ceid=NL%3Anl",
-            "rss_items": 41,
+            "rss_items": 33,
             "status": "ok",
-            "items": 41
+            "items": 33
           }
         ],
         "status": "ok",
-        "items": 41,
+        "items": 33,
         "latest_published": "2026-11-28T10:22:55+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29379,7 +29579,7 @@
         "items": 1,
         "latest_published": "2026-11-12T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29393,16 +29593,16 @@
           {
             "query": "ATV sales",
             "url": "https://news.google.com/rss/search?q=ATV+sales+when%3A30d&hl=en-GB&gl=GB&ceid=GB%3Aen",
-            "rss_items": 37,
+            "rss_items": 32,
             "status": "ok",
-            "items": 37
+            "items": 32
           }
         ],
         "status": "ok",
-        "items": 37,
+        "items": 32,
         "latest_published": "2026-11-28T17:26:04+00:00",
-        "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "matched_accepted": 2,
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29425,7 +29625,7 @@
         "items": 33,
         "latest_published": "2026-11-28T01:06:19+00:00",
         "matched_accepted": 5,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29439,16 +29639,16 @@
           {
             "query": "ATV sales",
             "url": "https://news.google.com/rss/search?q=ATV+sales+when%3A30d&hl=en-IE&gl=IE&ceid=IE%3Aen",
-            "rss_items": 26,
+            "rss_items": 32,
             "status": "ok",
-            "items": 26
+            "items": 32
           }
         ],
         "status": "ok",
-        "items": 26,
-        "latest_published": "2026-11-28T17:11:37+00:00",
-        "matched_accepted": 2,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "items": 32,
+        "latest_published": "2026-11-27T15:22:23+00:00",
+        "matched_accepted": 3,
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29471,7 +29671,7 @@
         "items": 69,
         "latest_published": "2026-11-28T01:06:19+00:00",
         "matched_accepted": 14,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29494,7 +29694,7 @@
         "items": 2,
         "latest_published": "2026-11-17T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29508,16 +29708,16 @@
           {
             "query": "ATV nowości",
             "url": "https://news.google.com/rss/search?q=ATV+nowo%C5%9Bci+when%3A30d&hl=pl-PL&gl=PL&ceid=PL%3Apl",
-            "rss_items": 4,
+            "rss_items": 6,
             "status": "ok",
-            "items": 4
+            "items": 6
           }
         ],
         "status": "ok",
-        "items": 4,
+        "items": 6,
         "latest_published": "2026-11-27T09:06:19+00:00",
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29540,7 +29740,7 @@
         "items": 4,
         "latest_published": "2026-11-17T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29563,7 +29763,7 @@
         "items": 1,
         "latest_published": "2026-11-21T09:48:10+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29586,7 +29786,7 @@
         "items": 1,
         "latest_published": "2026-11-12T11:46:13+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29609,7 +29809,7 @@
         "items": 5,
         "latest_published": "2026-11-26T09:48:04+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29639,7 +29839,7 @@
         "items": 1,
         "latest_published": "2026-11-20T15:05:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29662,7 +29862,7 @@
         "items": 3,
         "latest_published": "2026-11-27T17:18:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29692,7 +29892,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29713,16 +29913,16 @@
           {
             "query": "ATV",
             "url": "https://news.google.com/rss/search?q=ATV+when%3A30d&hl=ro-RO&gl=RO&ceid=RO%3Aro",
-            "rss_items": 55,
+            "rss_items": 88,
             "status": "ok",
-            "items": 55
+            "items": 88
           }
         ],
         "status": "ok",
-        "items": 55,
+        "items": 88,
         "latest_published": "2026-11-28T15:18:14+00:00",
-        "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "matched_accepted": 6,
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29752,7 +29952,7 @@
         "items": 2,
         "latest_published": "2026-11-26T11:12:16+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29782,7 +29982,7 @@
         "items": 17,
         "latest_published": "2026-11-26T07:55:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29805,7 +30005,7 @@
         "items": 1,
         "latest_published": "2026-11-10T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29835,7 +30035,7 @@
         "items": 4,
         "latest_published": "2026-11-28T06:40:02+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29865,7 +30065,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29888,7 +30088,7 @@
         "items": 1,
         "latest_published": "2026-11-03T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29911,7 +30111,7 @@
         "items": 1,
         "latest_published": "2026-11-24T11:02:10+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29934,7 +30134,7 @@
         "items": 8,
         "latest_published": "2026-11-15T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29955,16 +30155,16 @@
           {
             "query": "UTV",
             "url": "https://news.google.com/rss/search?q=UTV+when%3A30d&hl=da-DK&gl=DK&ceid=DK%3Ada",
-            "rss_items": 19,
+            "rss_items": 37,
             "status": "ok",
-            "items": 19
+            "items": 37
           }
         ],
         "status": "ok",
-        "items": 19,
+        "items": 37,
         "latest_published": "2026-11-27T13:25:38+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -29987,7 +30187,7 @@
         "items": 6,
         "latest_published": "2026-11-26T17:53:36+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -30010,7 +30210,7 @@
         "items": 8,
         "latest_published": "2026-11-20T10:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -30033,7 +30233,7 @@
         "items": 27,
         "latest_published": "2026-11-28T16:27:44+00:00",
         "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -30056,7 +30256,7 @@
         "items": 22,
         "latest_published": "2026-11-28T14:00:26+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -30086,7 +30286,7 @@
         "items": 72,
         "latest_published": "2026-11-28T17:37:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -30109,7 +30309,7 @@
         "items": 31,
         "latest_published": "2026-11-28T10:14:11+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -30132,7 +30332,7 @@
         "items": 1,
         "latest_published": "2026-11-24T06:32:16+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -30155,7 +30355,7 @@
         "items": 2,
         "latest_published": "2026-11-21T07:30:19+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -30169,16 +30369,16 @@
           {
             "query": "ATV satış",
             "url": "https://news.google.com/rss/search?q=ATV+sat%C4%B1%C5%9F+when%3A30d&hl=tr-TR&gl=TR&ceid=TR%3Atr",
-            "rss_items": 34,
+            "rss_items": 24,
             "status": "ok",
-            "items": 34
+            "items": 24
           }
         ],
         "status": "ok",
-        "items": 34,
+        "items": 24,
         "latest_published": "2026-11-27T14:21:56+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -30208,7 +30408,7 @@
         "items": 13,
         "latest_published": "2026-11-09T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",
@@ -30231,7 +30431,7 @@
         "items": 10,
         "latest_published": "2026-11-27T11:21:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",
@@ -30254,7 +30454,7 @@
         "items": 33,
         "latest_published": "2026-11-26T22:07:16+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",
@@ -30277,7 +30477,7 @@
         "items": 24,
         "latest_published": "2026-11-25T04:30:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",
@@ -30300,7 +30500,7 @@
         "items": 10,
         "latest_published": "2026-11-27T11:21:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",
@@ -30323,7 +30523,7 @@
         "items": 33,
         "latest_published": "2026-11-26T22:07:16+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Oceania",
@@ -30346,7 +30546,7 @@
         "items": 24,
         "latest_published": "2026-11-28T17:26:04+00:00",
         "matched_accepted": 2,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Oceania",
@@ -30369,7 +30569,7 @@
         "items": 34,
         "latest_published": "2026-11-28T01:06:19+00:00",
         "matched_accepted": 5,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Oceania",
@@ -30392,7 +30592,7 @@
         "items": 3,
         "latest_published": "2026-11-09T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Oceania",
@@ -30406,16 +30606,16 @@
           {
             "query": "ATV sales",
             "url": "https://news.google.com/rss/search?q=ATV+sales+when%3A30d&hl=en-NZ&gl=NZ&ceid=NZ%3Aen",
-            "rss_items": 38,
+            "rss_items": 31,
             "status": "ok",
-            "items": 38
+            "items": 31
           }
         ],
         "status": "ok",
-        "items": 38,
+        "items": 31,
         "latest_published": "2026-11-28T17:26:04+00:00",
-        "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "matched_accepted": 2,
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Oceania",
@@ -30438,7 +30638,7 @@
         "items": 34,
         "latest_published": "2026-11-28T01:06:19+00:00",
         "matched_accepted": 4,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -30452,16 +30652,16 @@
           {
             "query": "quadriciclos mercado",
             "url": "https://news.google.com/rss/search?q=quadriciclos+mercado+when%3A30d&hl=pt-BR&gl=BR&ceid=BR%3Apt",
-            "rss_items": 27,
+            "rss_items": 14,
             "status": "ok",
-            "items": 27
+            "items": 14
           }
         ],
         "status": "ok",
-        "items": 27,
-        "latest_published": "2026-11-28T16:27:44+00:00",
-        "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "items": 14,
+        "latest_published": "2026-11-27T12:17:38+00:00",
+        "matched_accepted": 2,
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -30475,16 +30675,16 @@
           {
             "query": "UTV lançamento",
             "url": "https://news.google.com/rss/search?q=UTV+lan%C3%A7amento+when%3A30d&hl=pt-BR&gl=BR&ceid=BR%3Apt",
-            "rss_items": 33,
+            "rss_items": 22,
             "status": "ok",
-            "items": 33
+            "items": 22
           }
         ],
         "status": "ok",
-        "items": 33,
+        "items": 22,
         "latest_published": "2026-11-28T14:00:26+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -30507,7 +30707,7 @@
         "items": 18,
         "latest_published": "2026-11-28T14:06:46+00:00",
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -30530,7 +30730,7 @@
         "items": 6,
         "latest_published": "2026-11-26T17:53:36+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -30553,7 +30753,7 @@
         "items": 10,
         "latest_published": "2026-11-27T08:08:30+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -30576,7 +30776,7 @@
         "items": 2,
         "latest_published": "2026-11-27T05:11:36+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -30590,16 +30790,16 @@
           {
             "query": "cuatrimotos ventas",
             "url": "https://news.google.com/rss/search?q=cuatrimotos+ventas+when%3A30d&hl=es-AR&gl=AR&ceid=AR%3Aes",
-            "rss_items": 4,
+            "rss_items": 6,
             "status": "ok",
-            "items": 4
+            "items": 6
           }
         ],
         "status": "ok",
-        "items": 4,
+        "items": 6,
         "latest_published": "2026-11-26T17:53:36+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -30622,7 +30822,7 @@
         "items": 9,
         "latest_published": "2026-11-20T10:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -30645,7 +30845,7 @@
         "items": 4,
         "latest_published": "2026-11-26T17:53:36+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -30668,7 +30868,7 @@
         "items": 10,
         "latest_published": "2026-11-27T08:08:30+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -30691,7 +30891,7 @@
         "items": 6,
         "latest_published": "2026-11-26T17:53:36+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -30705,16 +30905,16 @@
           {
             "query": "UTV lanzamiento",
             "url": "https://news.google.com/rss/search?q=UTV+lanzamiento+when%3A30d&hl=es-CO&gl=CO&ceid=CO%3Aes",
-            "rss_items": 12,
+            "rss_items": 10,
             "status": "ok",
-            "items": 12
+            "items": 10
           }
         ],
         "status": "ok",
-        "items": 12,
+        "items": 10,
         "latest_published": "2026-11-27T08:08:30+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Africa",
@@ -30728,16 +30928,16 @@
           {
             "query": "ATV sales",
             "url": "https://news.google.com/rss/search?q=ATV+sales+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA%3Aen",
-            "rss_items": 30,
+            "rss_items": 37,
             "status": "ok",
-            "items": 30
+            "items": 37
           }
         ],
         "status": "ok",
-        "items": 30,
+        "items": 37,
         "latest_published": "2026-11-28T17:26:04+00:00",
-        "matched_accepted": 2,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "matched_accepted": 3,
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Africa",
@@ -30751,16 +30951,16 @@
           {
             "query": "UTV new model",
             "url": "https://news.google.com/rss/search?q=UTV+new+model+when%3A30d&hl=en-ZA&gl=ZA&ceid=ZA%3Aen",
-            "rss_items": 69,
+            "rss_items": 34,
             "status": "ok",
-            "items": 69
+            "items": 34
           }
         ],
         "status": "ok",
-        "items": 69,
+        "items": 34,
         "latest_published": "2026-11-28T01:06:19+00:00",
-        "matched_accepted": 14,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "matched_accepted": 4,
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Middle East",
@@ -30783,7 +30983,7 @@
         "items": 2,
         "latest_published": "2026-11-28T17:26:04+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Middle East",
@@ -30813,7 +31013,7 @@
         "items": 12,
         "latest_published": "2026-11-25T12:40:42+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Middle East",
@@ -30836,7 +31036,7 @@
         "items": 2,
         "latest_published": "2026-11-28T17:26:04+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Middle East",
@@ -30866,7 +31066,7 @@
         "items": 9,
         "latest_published": "2026-11-24T19:13:54+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "China",
@@ -30880,16 +31080,16 @@
           {
             "query": "全地形车 销量",
             "url": "https://news.google.com/rss/search?q=%E5%85%A8%E5%9C%B0%E5%BD%A2%E8%BD%A6+%E9%94%80%E9%87%8F+when%3A30d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
-            "rss_items": 25,
+            "rss_items": 24,
             "status": "ok",
-            "items": 25
+            "items": 24
           }
         ],
         "status": "ok",
-        "items": 25,
+        "items": 24,
         "latest_published": "2026-11-28T22:22:26+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "China",
@@ -30912,7 +31112,7 @@
         "items": 1,
         "latest_published": "2026-11-10T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "China",
@@ -30935,7 +31135,7 @@
         "items": 23,
         "latest_published": "2026-11-28T20:03:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -30949,16 +31149,16 @@
           {
             "query": "四輪バギー 販売",
             "url": "https://news.google.com/rss/search?q=%E5%9B%9B%E8%BC%AA%E3%83%90%E3%82%AE%E3%83%BC+%E8%B2%A9%E5%A3%B2+when%3A30d&hl=ja-JP&gl=JP&ceid=JP%3Aja",
-            "rss_items": 31,
+            "rss_items": 12,
             "status": "ok",
-            "items": 31
+            "items": 12
           }
         ],
         "status": "ok",
-        "items": 31,
-        "latest_published": "2026-11-28T09:17:32+00:00",
+        "items": 12,
+        "latest_published": "2026-11-20T05:48:27+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -30988,7 +31188,7 @@
         "items": 8,
         "latest_published": "2026-11-23T06:11:44+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -31002,16 +31202,16 @@
           {
             "query": "四輪バギー 展示会",
             "url": "https://news.google.com/rss/search?q=%E5%9B%9B%E8%BC%AA%E3%83%90%E3%82%AE%E3%83%BC+%E5%B1%95%E7%A4%BA%E4%BC%9A+when%3A30d&hl=ja-JP&gl=JP&ceid=JP%3Aja",
-            "rss_items": 32,
+            "rss_items": 22,
             "status": "ok",
-            "items": 32
+            "items": 22
           }
         ],
         "status": "ok",
-        "items": 32,
+        "items": 22,
         "latest_published": "2026-11-26T12:30:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -31034,7 +31234,7 @@
         "items": 37,
         "latest_published": "2026-11-28T17:26:04+00:00",
         "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -31057,7 +31257,7 @@
         "items": 34,
         "latest_published": "2026-11-28T01:06:19+00:00",
         "matched_accepted": 5,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -31080,7 +31280,7 @@
         "items": 20,
         "latest_published": "2026-11-20T02:10:11+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -31103,7 +31303,7 @@
         "items": 6,
         "latest_published": "2026-11-21T10:00:23+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -31126,7 +31326,7 @@
         "items": 8,
         "latest_published": "2026-11-16T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -31149,7 +31349,7 @@
         "items": 5,
         "latest_published": "2026-11-25T16:33:12+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -31172,7 +31372,7 @@
         "items": 11,
         "latest_published": "2026-11-24T22:33:28+00:00",
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31195,7 +31395,7 @@
         "items": 2,
         "latest_published": "2026-11-09T08:00:00+00:00",
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31218,7 +31418,7 @@
         "items": 1,
         "latest_published": "2023-04-30T09:00:14+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31241,7 +31441,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31264,7 +31464,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -31287,7 +31487,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31310,7 +31510,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31333,7 +31533,7 @@
         "items": 15,
         "latest_published": "2026-11-20T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31356,7 +31556,7 @@
         "items": 9,
         "latest_published": "2026-11-26T07:56:05+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -31379,7 +31579,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -31402,7 +31602,7 @@
         "items": 4,
         "latest_published": "2026-11-19T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -31425,7 +31625,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -31448,7 +31648,7 @@
         "items": 44,
         "latest_published": "2026-11-28T03:38:23+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -31471,7 +31671,7 @@
         "items": 1,
         "latest_published": "2026-11-26T01:20:42+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31494,7 +31694,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31517,7 +31717,7 @@
         "items": 19,
         "latest_published": "2026-11-27T03:39:59+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31540,7 +31740,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31563,7 +31763,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31586,7 +31786,7 @@
         "items": 1,
         "latest_published": "2026-11-02T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31607,9 +31807,9 @@
         ],
         "status": "ok",
         "items": 11,
-        "latest_published": "2026-11-13T13:26:28+00:00",
+        "latest_published": "2026-11-14T00:30:09+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31632,7 +31832,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31655,7 +31855,7 @@
         "items": 8,
         "latest_published": "2026-11-27T06:57:49+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31678,7 +31878,7 @@
         "items": 27,
         "latest_published": "2026-11-26T09:03:38+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31692,16 +31892,16 @@
           {
             "query": "site:polaris.com (ATV OR UTV OR SSV OR side-by-side OR \"quad bike\")",
             "url": "https://news.google.com/rss/search?q=site%3Apolaris.com+%28ATV+OR+UTV+OR+SSV+OR+side-by-side+OR+%22quad+bike%22%29+when%3A30d&hl=en-GB&gl=GB&ceid=GB%3Aen",
-            "rss_items": 41,
+            "rss_items": 100,
             "status": "ok",
-            "items": 41
+            "items": 100
           }
         ],
         "status": "ok",
-        "items": 41,
-        "latest_published": "2026-11-24T09:34:20+00:00",
+        "items": 100,
+        "latest_published": "2026-11-25T20:03:52+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31724,7 +31924,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31747,7 +31947,7 @@
         "items": 7,
         "latest_published": "2026-11-25T22:07:27+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31770,7 +31970,7 @@
         "items": 19,
         "latest_published": "2026-11-27T03:36:38+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31793,7 +31993,7 @@
         "items": 1,
         "latest_published": "2025-12-04T12:52:16+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31816,7 +32016,7 @@
         "items": 5,
         "latest_published": "2026-11-28T17:53:40+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31839,7 +32039,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31862,7 +32062,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31885,7 +32085,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31908,7 +32108,7 @@
         "items": 1,
         "latest_published": "2026-11-10T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31931,7 +32131,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31954,7 +32154,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -31977,7 +32177,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -32000,7 +32200,7 @@
         "items": 7,
         "latest_published": "2026-11-24T22:21:05+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -32023,7 +32223,7 @@
         "items": 1,
         "latest_published": "2025-01-15T11:23:05+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -32046,7 +32246,7 @@
         "items": 23,
         "latest_published": "2026-11-24T11:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -32069,7 +32269,7 @@
         "items": 33,
         "latest_published": "2026-11-28T12:12:06+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -32092,7 +32292,7 @@
         "items": 1,
         "latest_published": "2026-11-27T06:20:34+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -32115,7 +32315,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -32138,7 +32338,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -32161,7 +32361,7 @@
         "items": 6,
         "latest_published": "2026-11-26T11:23:21+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -32184,7 +32384,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -32207,7 +32407,7 @@
         "items": 13,
         "latest_published": "2026-11-25T12:02:28+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -32230,7 +32430,7 @@
         "items": 1,
         "latest_published": "2026-11-04T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -32253,7 +32453,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -32276,7 +32476,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -32299,7 +32499,7 @@
         "items": 1,
         "latest_published": "2026-11-16T19:31:58+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -32322,7 +32522,7 @@
         "items": 1,
         "latest_published": "2026-11-02T08:11:49+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",
@@ -32345,7 +32545,7 @@
         "items": 1,
         "latest_published": "2026-11-20T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",
@@ -32368,7 +32568,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",
@@ -32391,7 +32591,7 @@
         "items": 5,
         "latest_published": "2026-11-24T22:25:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",
@@ -32414,7 +32614,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Oceania",
@@ -32437,7 +32637,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Oceania",
@@ -32460,7 +32660,7 @@
         "items": 1,
         "latest_published": "2026-11-15T19:53:36+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Oceania",
@@ -32483,7 +32683,7 @@
         "items": 51,
         "latest_published": "2026-11-27T02:01:19+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Oceania",
@@ -32506,7 +32706,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -32520,16 +32720,16 @@
           {
             "query": "site:gov.br (ATV OR UTV OR quadriciclo OR quadriciclos)",
             "url": "https://news.google.com/rss/search?q=site%3Agov.br+%28ATV+OR+UTV+OR+quadriciclo+OR+quadriciclos%29+when%3A30d&hl=pt-BR&gl=BR&ceid=BR%3Apt",
-            "rss_items": 100,
+            "rss_items": 58,
             "status": "ok",
-            "items": 100
+            "items": 58
           }
         ],
         "status": "ok",
-        "items": 100,
-        "latest_published": "2026-11-27T16:52:09+00:00",
+        "items": 58,
+        "latest_published": "2026-11-28T16:24:00+00:00",
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -32552,7 +32752,7 @@
         "items": 5,
         "latest_published": "2026-11-24T16:30:20+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -32575,7 +32775,7 @@
         "items": 2,
         "latest_published": "2026-11-12T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -32598,7 +32798,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -32621,7 +32821,7 @@
         "items": 13,
         "latest_published": "2026-11-28T04:09:25+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -32644,7 +32844,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -32667,7 +32867,7 @@
         "items": 67,
         "latest_published": "2026-11-27T17:38:03+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -32690,7 +32890,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -32713,7 +32913,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Africa",
@@ -32736,7 +32936,7 @@
         "items": 100,
         "latest_published": "2026-11-28T10:02:51+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Middle East",
@@ -32759,7 +32959,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "China",
@@ -32782,7 +32982,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "China",
@@ -32805,7 +33005,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "China",
@@ -32828,7 +33028,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "China",
@@ -32851,7 +33051,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "China",
@@ -32874,7 +33074,7 @@
         "items": 1,
         "latest_published": "2026-11-03T14:15:18+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "China",
@@ -32897,7 +33097,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -32920,7 +33120,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -32943,7 +33143,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -32966,7 +33166,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -32980,16 +33180,16 @@
           {
             "query": "site:webike.net (ATV OR UTV OR 四輪バギー OR 全地形対応車)",
             "url": "https://news.google.com/rss/search?q=site%3Awebike.net+%28ATV+OR+UTV+OR+%E5%9B%9B%E8%BC%AA%E3%83%90%E3%82%AE%E3%83%BC+OR+%E5%85%A8%E5%9C%B0%E5%BD%A2%E5%AF%BE%E5%BF%9C%E8%BB%8A%29+when%3A30d&hl=ja-JP&gl=JP&ceid=JP%3Aja",
-            "rss_items": 60,
+            "rss_items": 100,
             "status": "ok",
-            "items": 60
+            "items": 100
           }
         ],
         "status": "ok",
-        "items": 60,
+        "items": 100,
         "latest_published": "2026-11-28T13:40:07+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -33012,7 +33212,7 @@
         "items": 54,
         "latest_published": "2026-11-28T14:23:35+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Asia",
@@ -33035,7 +33235,7 @@
         "items": 3,
         "latest_published": "2026-11-12T08:00:00+00:00",
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -33059,7 +33259,7 @@
         "items": 27,
         "latest_published": "2026-11-28T23:33:00+00:00",
         "matched_accepted": 2,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -33083,7 +33283,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -33105,9 +33305,9 @@
         "probe_variant": "single",
         "status": "ok",
         "items": 100,
-        "latest_published": "2026-11-28T13:57:17+00:00",
-        "matched_accepted": 2,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "latest_published": "2026-11-28T21:56:29+00:00",
+        "matched_accepted": 3,
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -33131,7 +33331,7 @@
         "items": 1,
         "latest_published": "2026-11-06T08:00:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -33155,7 +33355,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -33179,7 +33379,7 @@
         "items": 79,
         "latest_published": "2026-11-28T15:31:41+00:00",
         "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",
@@ -33203,7 +33403,7 @@
         "items": 10,
         "latest_published": "2026-11-27T11:21:00+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",
@@ -33227,7 +33427,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",
@@ -33251,7 +33451,7 @@
         "items": 33,
         "latest_published": "2026-11-28T05:00:08+00:00",
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -33265,17 +33465,17 @@
           {
             "query": "quadriciclos mercado",
             "url": "https://news.google.com/rss/search?q=quadriciclos+mercado+when%3A30d&hl=pt-BR&gl=BR&ceid=BR%3Apt",
-            "rss_items": 27,
+            "rss_items": 14,
             "status": "ok",
-            "items": 27
+            "items": 14
           }
         ],
         "probe_variant": "simple",
         "status": "ok",
-        "items": 27,
-        "latest_published": "2026-11-28T16:27:44+00:00",
-        "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "items": 14,
+        "latest_published": "2026-11-27T12:17:38+00:00",
+        "matched_accepted": 2,
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -33299,7 +33499,7 @@
         "items": 0,
         "latest_published": null,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Latin America",
@@ -33313,17 +33513,17 @@
           {
             "query": "quadriciclos",
             "url": "https://news.google.com/rss/search?q=quadriciclos+when%3A30d&hl=pt-BR&gl=BR&ceid=BR%3Apt",
-            "rss_items": 32,
+            "rss_items": 62,
             "status": "ok",
-            "items": 32
+            "items": 62
           }
         ],
         "probe_variant": "single",
         "status": "ok",
-        "items": 32,
-        "latest_published": "2026-11-28T12:30:51+00:00",
+        "items": 62,
+        "latest_published": "2026-11-28T14:06:46+00:00",
         "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -33340,7 +33540,7 @@
         "mode": "rss_discovered",
         "returned_rows": 10,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -33357,7 +33557,7 @@
         "mode": "rss_discovered",
         "returned_rows": 10,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -33374,7 +33574,7 @@
         "mode": "rss_atom",
         "returned_rows": 10,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -33391,7 +33591,7 @@
         "mode": "rss_atom",
         "returned_rows": 10,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -33408,7 +33608,7 @@
         "mode": "rss_atom",
         "returned_rows": 10,
         "matched_accepted": 1,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -33425,7 +33625,7 @@
         "mode": "news_list",
         "returned_rows": 0,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -33442,7 +33642,7 @@
         "mode": "rss_atom",
         "returned_rows": 10,
         "matched_accepted": 4,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -33459,7 +33659,7 @@
         "mode": "rss_atom",
         "returned_rows": 10,
         "matched_accepted": 3,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -33476,7 +33676,7 @@
         "mode": "news_list",
         "returned_rows": 0,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "North America",
@@ -33490,7 +33690,7 @@
         "status": "error",
         "items": 0,
         "latest_published": null,
-        "error": "robots restricted or unavailable",
+        "error": "HTTP Error 404: Not Found",
         "matched_accepted": 0,
         "last_success": null
       },
@@ -33541,7 +33741,7 @@
         "mode": "rss_discovered",
         "returned_rows": 10,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Europe",
@@ -33558,7 +33758,7 @@
         "mode": "news_list",
         "returned_rows": 0,
         "matched_accepted": 0,
-        "last_success": "2026-11-29T01:54:55+00:00"
+        "last_success": "2026-11-29T02:07:05+00:00"
       },
       {
         "region": "Russia & CIS",

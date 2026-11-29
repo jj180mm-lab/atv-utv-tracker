@@ -657,7 +657,8 @@
     ],
     "editions": [
       "AT",
-      "CH"
+      "CH",
+      "DE"
     ],
     "source_domain": "www.meinbezirk.at",
     "query_regions": [
@@ -20692,6 +20693,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -28472,6 +28474,48 @@
     "score": 0
   },
   {
+    "id": "35a3a6ac318654ab91b0f207",
+    "title": "212 T10广州车展上市 售价17.99万元起",
+    "lang": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXVU5ydk5xVWltYk52QXhQbE5ySFNMUnNFWXE3djlaY0hhTFNrOFVqOVFLT1lhVXE3bkxEOHZ1eEhPTVYtSlNUT3Z6ODRTQUtMNFVEak5vTTNaVVk?oc=5",
+    "source": "汽车之家",
+    "published": "2026-11-27T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:51+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CN"
+    ],
+    "source_domain": "chejiahao.autohome.com.cn",
+    "query_regions": [
+      "China"
+    ],
+    "query_kinds": [
+      "marketing"
+    ],
+    "translations": {
+      "zh": "212 T10广州车展上市 售价17.99万元起"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Pricing"
+    ],
+    "roles": [
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "805bd11f8786f8387a8bdfc4",
     "title": "Neue Gründungen durchlaufen Härtetests",
     "lang": "de",
@@ -33647,6 +33691,7 @@
       "Unknown"
     ],
     "editions": [
+      "AR",
       "CL",
       "CO",
       "ES",
@@ -36630,6 +36675,45 @@
     ],
     "translations": {
       "zh": "方盒子选购干货，BJ40增程的亮点有哪些"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "8cbe70dec37bc677737a35c7",
+    "title": "Spor etter tyveri i Bærum førte politiet til bolig i Askim",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnZHQVFvSG1JOGtyMUlsajJZMmNQbjlKSlBWYjZZa2NHalBJR1JmM0l0b0dxS3E1c0laRXdKTEFvcXpIS0lmdnE1UzVCbXVVZ2t4UkhLUVIwQkNoc3dOaDl4eXYwUGswWDk2Z2xZdjd0czVBS1NkWGZkRTBOUWs5c1ZGYUtSYWFMelZINkhaeGkyaTYxYlUyOWxUOVEtXzQ?oc=5",
+    "source": "Smaalenenes Avis",
+    "published": "2026-11-26T10:46:17+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.smaalenene.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Spor etter tyveri i Bærum førte politiet til bolig i Askim"
     },
     "source_tier": "general",
     "source_search_edition": null,
@@ -47830,6 +47914,45 @@
     "mixed_scope": false
   },
   {
+    "id": "4a14ee28038e1d1237224a5e",
+    "title": "Uçuruma yuvarlanan ATV sürücüsü 6 saatlik çalışmayla kurtarıldı",
+    "lang": "tr",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdW1DU3hqZUt2R1NVS0ZYTWhvZFRBbmNoU3BYelhyMV9xRFYyMHg1ZTBzeFI2Z2Vfd081QkhBMnhRYWhBYWY2UUU0WDVCalpDVzc0TUhfOGNhN3IyUVNoQWF2YjNiU0dYNGV4UGpJU1RQaWpJTmtVbVVQMDhxNFYtWEl6ZTBMX18zNE9RdURjQ3JIVGczbkpXNVF4N3ZmcHE4cnFYWWE2VEVTb3kyb3NLMEhkWdIBswFBVV95cUxNdW1DU3hqZUt2R1NVS0ZYTWhvZFRBbmNoU3BYelhyMV9xRFYyMHg1ZTBzeFI2Z2Vfd081QkhBMnhRYWhBYWY2UUU0WDVCalpDVzc0TUhfOGNhN3IyUVNoQWF2YjNiU0dYNGV4UGpJU1RQaWpJTmtVbVVQMDhxNFYtWEl6ZTBMX18zNE9RdURjQ3JIVGczbkpXNVF4N3ZmcHE4cnFYWWE2VEVTb3kyb3NLMEhkWQ?oc=5",
+    "source": "Bursada Bugün",
+    "published": "2026-11-25T06:07:24+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "TR"
+    ],
+    "source_domain": "m.bursadabugun.com",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "tr": "Uçuruma yuvarlanan ATV sürücüsü 6 saatlik çalışmayla kurtarıldı"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
     "id": "f7b0a727ed122891b0d0c1ea",
     "title": "Rear Bumper Kit - Platinum Silver",
     "lang": "en",
@@ -57243,6 +57366,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -57663,6 +57787,7 @@
       "Unknown"
     ],
     "editions": [
+      "DK",
       "NO"
     ],
     "source_domain": "www.lyngdalsavis.no",
@@ -63206,6 +63331,45 @@
     "mixed_scope": false
   },
   {
+    "id": "f618cea045874d7cca6e82cd",
+    "title": "Operação Verão já começou em Niterói e segue até março de 2027 com reforço nas praias",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMGp1c0hFc3BjS1NvS21PbWF3bkc4dTdtaVlBOVM5RVJ2QTQxeDk1R2ltWFBuZjVBQnQ0X3F4WHlHYi0wNWxmeFd2b0gwVXdKNG9Ga2tGRjNwUTFjOWJfQlA2SHJ0OXdEd05UV2pLTmJVQkdrWmRkdVZ1Yi1RTDlfVHlrOFNCUFFiTzJXelViY0RKUVQ3bGttVE1PSmNVaUtHY29TNFFNcThlYUJnc1VLT1liSTd2Rjc2ejg0bzhR?oc=5",
+    "source": "SEOP – Niterói",
+    "published": "2026-11-23T15:35:02+00:00",
+    "first_seen": "2026-11-29T02:06:53+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "www.seop.niteroi.rj.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "Operação Verão já começou em Niterói e segue até março de 2027 com reforço nas praias"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "384ea47e0bd8719791f14352",
     "title": "Storage box cover lock screw",
     "lang": "en",
@@ -65603,6 +65767,45 @@
     "score": 0
   },
   {
+    "id": "9d51dcebd3246e9836a175e7",
+    "title": "23 Kasım 2026 altın fiyatları bugün kaç TL? Gram altın ne kadar? Çeyrek altın kaç lira?",
+    "lang": "tr",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ1R6anRNeUtKVDFqRGVabTQxaFN6RXNsTXR0Ti05ZzFkQjFzbkt2V000UHRDbHdzb0tpUlFXV0steUE2bGxLNldaQUhFLS1xUmpZN3l3YXFRZy1vd3doYWxxLXBISmJpLUVYV3UtSWdhLXFBRmczd19LUXVMZDlEczhjYVJvR3pLVDZWbzAybW1wUWNIUlVtT0xYUjhNSzNPYlozb2xMY005dG1qVEJEaWtiU29uTVZWZ1Q1TGxjaElQc21VS0RB?oc=5",
+    "source": "YeniSöke Gazetesi",
+    "published": "2026-11-23T08:43:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "TR"
+    ],
+    "source_domain": "yenisokegazetesi.com",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "tr": "23 Kasım 2026 altın fiyatları bugün kaç TL? Gram altın ne kadar? Çeyrek altın kaç lira?"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "5b92b1b0e0a726a73d21c894",
     "title": "Windshield Wiper Washer - RIDGE® CREW, RIDGE® CREW ST, RIDGE®, RIDGE® ST",
     "lang": "en",
@@ -65643,6 +65846,45 @@
     "facts": [],
     "scope_basis": "headline_terms",
     "mixed_scope": false
+  },
+  {
+    "id": "b7c4e95c19240486e5a62661",
+    "title": "Skal få grana til Torget",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyX2lld2xIMnY4Sm4xNUo5bE1hNXY2M052VTY0TFFxaXdxNXk4bXVMbzhiSFZvbDk2Wm9YbGl1cjd6QmpJMWRuMUtjYlZmZ2dBN092MTJyRThieHZKRWtRSTM3RElndWo0WFU5YV9B?oc=5",
+    "source": "s-n.no",
+    "published": "2026-11-23T08:41:19+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.s-n.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Skal få grana til Torget"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
   },
   {
     "id": "c9569fc0e7acde1f49aa8f2d",
@@ -65766,6 +66008,45 @@
     "score": 0,
     "scope_basis": "headline_terms",
     "mixed_scope": false
+  },
+  {
+    "id": "eb1100b336e4cd3078e74e6b",
+    "title": "A101 26 Kasım 2026 Perşembe Aktüel Kataloğu Tam Ürün Fiyat Listesi",
+    "lang": "tr",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdjBuSFRuQ1lmR295SUFuelFiS0twRFRtZkJTNXdPbjRKeEhWUUlBbjcyNG9NQlJDOHd3bGxmSHNhTGxYQ09GWGZKZEVoT1dwcnZsa2Q0NkRkTXRRWWpQXzE5dVJZQTlicVd5SDdyMk56eW8zampGQXktN0MzUzF1WXFmRTdoR0tuMU14SS02UzZwbmtyeFp1NFM3djBOcUNQS3MzRmlR?oc=5",
+    "source": "Haberizlenim",
+    "published": "2026-11-23T08:00:50+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "TR"
+    ],
+    "source_domain": "www.haberizlenim.com",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "tr": "A101 26 Kasım 2026 Perşembe Aktüel Kataloğu Tam Ürün Fiyat Listesi"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
   },
   {
     "id": "16eea989df099d84240e399b",
@@ -70172,6 +70453,45 @@
     "mixed_scope": false
   },
   {
+    "id": "1cd29287d1b716b4c0f3f85b",
+    "title": "(+) Et troll på 70 år fikk ungdommen ut av huset på en lørdags kveld",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMm5TT3pkWUp4V0E3NFpZYlpSbHdsNU9JLWdweF9nNGM2dmFJX3M3dWc4aEplNlFQNUs4WGVGcGdLOUlPSHhjeUM5YmF0cGhWT1NNdWJ2N2pDeHpnMkR3NG1NaEhoOE95QlhDbGl4WWxhbmtOSW95dHNvem15cDNjM0VPdVFfYnVLYXljdzRZbUt3bXRoVGdROVNSQTZGX0ZhOWxRVw?oc=5",
+    "source": "Kanalen",
+    "published": "2026-11-22T06:30:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.kanalen.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "(+) Et troll på 70 år fikk ungdommen ut av huset på en lørdags kveld"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "b132021f30228c4b4c267c6d",
     "title": "Rumuński Irum na EIMA 2026. Ten ciągnik ma w Polsce krewniaka z logo Ursusa",
     "lang": "pl",
@@ -72734,6 +73054,45 @@
     "score": 0,
     "scope_basis": "headline_terms",
     "mixed_scope": false
+  },
+  {
+    "id": "d193b9a0d5e783dae0127852",
+    "title": "Bursa’da 356 yıllık mahalleye kadın eli",
+    "lang": "tr",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kWWYyMWlleTMyUHhCTk1heXVyb2R2Qk9KR0pMZ1dDdkZhUUhHaDVPV0libnVmeDMzZUc2OVBYRXZhZTlodGljYlhkVW1iUS1ZSUxMNkY2c0xlODRtR0RTdkxON1luclI3RGVyenktb0stUQ?oc=5",
+    "source": "hibya.com",
+    "published": "2026-11-21T12:39:23+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "TR"
+    ],
+    "source_domain": "hibya.com",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "tr": "Bursa’da 356 yıllık mahalleye kadın eli"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
   },
   {
     "id": "4a8c0fd8056a5984c9f0868f",
@@ -77386,6 +77745,45 @@
     "score": 0
   },
   {
+    "id": "667e1ed642f5800b4971ea3c",
+    "title": "Dron, quad i ratownicy WOPR w akcji. We Włocławku szukano mężczyzny",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uWmNDV09HeVFRdDZjWFNQUUVMcHg1bXVRMTM4VkpJcndFbG9CMjA4ZWNOdzlWS0VGX3loOU5Lc09EcE9DZmFuR1ZhMmJiYVd3QXZFZ0lZYXF4dm1YckFZU1NiMV94d2I1bmdQVg?oc=5",
+    "source": "nWloclawek.pl",
+    "published": "2026-11-20T11:45:00+00:00",
+    "first_seen": "2026-11-29T02:06:49+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "nwloclawek.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "pl": "Dron, quad i ratownicy WOPR w akcji. We Włocławku szukano mężczyzny"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
     "id": "d1cbd0d8971052c4ebdf264b",
     "title": "Landfrauenküche: Ehemalige Apfelkönigin zeigt ihr Können",
     "lang": "de",
@@ -81518,6 +81916,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -86916,6 +87315,49 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "8f90f9cc5747ac1c94457732",
+    "title": "ニンジャ 1000SX/カワサキ の販売情報 ユーメディア相模原",
+    "lang": "ja",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1OUl5OC1WVVZkeEJNYWMzUThMVFNRYnFPVzFZa0lwT2REbDV5alZ1N0FrZDFZTmRaQWx5SXV5QjVpdkdzM19aQk5qbEFXUHVrbEVBWlFvdzZSVXVtUEFz?oc=5",
+    "source": "ウェビック バイク選び",
+    "published": "2026-11-19T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:54+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "JP"
+    ],
+    "source_domain": "moto.webike.net",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ja": "ニンジャ 1000SX/カワサキ の販売情報 ユーメディア相模原"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "JP",
+    "source_country": "JP",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -93182,6 +93624,7 @@
       "Europe"
     ],
     "query_kinds": [
+      "marketing",
       "query_probe"
     ],
     "translations": {
@@ -97250,6 +97693,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -100113,7 +100557,8 @@
     ],
     "editions": [
       "AT",
-      "CH"
+      "CH",
+      "DE"
     ],
     "source_domain": "www.joyn.at",
     "query_regions": [
@@ -101603,6 +102048,201 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "incident_or_out_of_scope",
+    "score": 0
+  },
+  {
+    "id": "9ee2b70e9e1e08a9174fda2b",
+    "title": "Høring: Verneforslag for to skogområde i Agder",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlVTSlpfTzM3Y0ZMcHhEeHpMZV8wUk1lTUZKbTRIZnJOSEppR2tuUktYeTZ2aXQwaF9RYVBKWWJ5elNHTEd6R21KdHdfTGFyd3BBdWNVZG11UnNUZ1JxSk9vNlBlTVZiZkZ6bGw1djdGYXRnYjhNQ2xPOG5ERF81M0RtcHh6OUNIay1pT05kWUszc2wtYVQ4TDgta1VzblVSR3pzWFNOVQ?oc=5",
+    "source": "Statsforvalteren.no",
+    "published": "2026-11-17T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.statsforvalteren.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Høring: Verneforslag for to skogområde i Agder"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "3edfd3c696305fd62ec88a6b",
+    "title": "Høring: Verneforslag for to skogområder i Agder",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVlBheFR4NWpVbTRidDVVd0w2WUJlWWlXZWFwOUo2U0J3M0JmVDVEb1ZpZGludkVuaC01aUFpZGNVQjFnaFdTdHhCVFphUWdzTlU1RE00UlFCcDRjQk5aSlRjWTJ5MFpSdmZtY3F3VWl5aWd0cjg5cktUMnNFQUFEYzlVamJ5aXR3QTV0TzBva25zci12d0oxSWZqX192XzFpVWFuZDYxa2Q?oc=5",
+    "source": "Statsforvalteren.no",
+    "published": "2026-11-17T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.statsforvalteren.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Høring: Verneforslag for to skogområder i Agder"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "1a50f0aea2a585e526120056",
+    "title": "Fami­lien var på ferie da låven brant – brann­vesenet reddet hjemmet",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fdXZDMkVUUk9kZ0sxekdiT1FuV2RmLTZJVnN4MXdrdl9GTFlfZTdtdzNFWUY0VERJY0kyMkc5QTZ1eVdtM19MZURiZjEtOHZMaVhBTFJyTENrcUdVQW5UVEtYdXdibjBXdUZHNkw2T3Nqa01vMFVUVUQyenUxdw?oc=5",
+    "source": "avisa-st.no",
+    "published": "2026-11-17T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.avisa-st.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Fami­lien var på ferie da låven brant – brann­vesenet reddet hjemmet"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "d48bdd3c37f91e27eb5daef5",
+    "title": "Hammerfest, Elever | Elevene vil settes i arbeid: – Svindyrt å reise fra Nord-Norge",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd095NGdGZW1saGJ3M3UtUTE4RnNJU09rYVNPc1NsMkgzOVJsWXdESF9fU3ZJblYwZUU5NndlUUQ4aTJhVEMwRHJmM2FFaDFKdGJGdzMtYjBUbVdDUDUwWDRBU1FtVnZnSEUtNzRUclNWTmVuM3hFTkRqVzBxVGdqYjVSaDRldFpEUDhUdjdUTmkyVXNpZXJEelJOR1gzZG11b3VXc2RhOTk?oc=5",
+    "source": "Hammerfestingen",
+    "published": "2026-11-17T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.hammerfestingen.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Hammerfest, Elever | Elevene vil settes i arbeid: – Svindyrt å reise fra Nord-Norge"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "c8f9f19bdc6338275774cc28",
+    "title": "Medya sektöründe kayyum süreci: Hangi televizyon kanallarına TMSF atandı?",
+    "lang": "tr",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMG40aElMQ3J3X1d5cU9nU0QxenVOQmdYMGxXd1BEaGR0VktNTW1zeWU0Ukp6SUJYbmJaaTN0YnlzQ1RZb1kwWFVhRmtMcUtTSHlOMFhheFlwSzg2NDRiUXlVdWxZTGVzRDBST1pNUzBZV3VrVVpwem9QMlBhdWI1YVplVXNfUG9EUjQ5WEVBNzdVdXc0Q01UVUxDT2ZTU2V5T1ZYT2o3U2xnMmVsY1lBTnhYc1JSZ9IBvgFBVV95cUxOZTZ3SU4zcm9jZGx5eU5va0RRWHBncEhIWTJrNWI5aEJES0FtSHVwbUo4TXIwVkpMbXhpUU1ONS1KVFJzQ1ZtaXVKVzRPblVEQWZKdjQzODVWS2wwT3RQcTNLVndXeVA0R1ZVSnBRcjZOUTVnWTQ2ZWF6SGZuRlFHaDNyVHRQcmVrUC1hRC0xR0R5UU11Vmh0Q3hqQ09tTjEwLTFVYXNGVEVCX19qTWpxTTdWVU94LWZxVllncnRR?oc=5",
+    "source": "Memurlar.Net",
+    "published": "2026-11-17T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "TR"
+    ],
+    "source_domain": "www.memurlar.net",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "tr": "Medya sektöründe kayyum süreci: Hangi televizyon kanallarına TMSF atandı?"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -107027,6 +107667,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -108519,6 +109160,88 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "incident_or_out_of_scope",
+    "score": 0
+  },
+  {
+    "id": "286886f357c411a2ae53027c",
+    "title": "Elbil for barn best i test 2026 - guide til kjøreglede",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBMMWRZNHVBYjU3SGNySzZYcFVCRTl3Ylh4Q3R1bEdpQjdDLVJ6clFpSjRrdG5KY1BpenRDa3VQSGhMQQ?oc=5",
+    "source": "testix.no",
+    "published": "2026-11-16T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "testix.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Elbil for barn best i test 2026 - guide til kjøreglede"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "ad5a591543170a617db2073c",
+    "title": "CRF250L/ホンダ 最新モデル 国内正規品 ローシートタイプ スウィフトグレーの販売情報 コルベン",
+    "lang": "ja",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnOXJRRjBZVU5aSTB2SFZoVW1SLXZOeXdocnN6eE8yMHRMRmhlVF9WeW1qaUlwOVN4eGJqY0FuM3B5VnREWktZOGVkUTZPMFExaDRWOU1iUQ?oc=5",
+    "source": "ウェビック バイク選び",
+    "published": "2026-11-16T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:54+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "JP"
+    ],
+    "source_domain": "moto.webike.net",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ja": "CRF250L/ホンダ 最新モデル 国内正規品 ローシートタイプ スウィフトグレーの販売情報 コルベン"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "JP",
+    "source_country": "JP",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -111746,11 +112469,13 @@
       "Unknown"
     ],
     "editions": [
+      "GB",
       "ZA"
     ],
     "source_domain": "www.polaris.com",
     "query_regions": [
-      "Africa"
+      "Africa",
+      "Europe"
     ],
     "query_kinds": [
       "site"
@@ -115902,6 +116627,7 @@
       "Unknown"
     ],
     "editions": [
+      "AR",
       "CL",
       "CO",
       "ES",
@@ -116935,6 +117661,7 @@
       "Unknown"
     ],
     "editions": [
+      "AR",
       "CL",
       "CO",
       "ES",
@@ -119403,7 +120130,8 @@
     ],
     "editions": [
       "AT",
-      "CH"
+      "CH",
+      "DE"
     ],
     "source_domain": "stadt-bremerhaven.de",
     "query_regions": [
@@ -120473,6 +121201,45 @@
     "score": 0
   },
   {
+    "id": "e6cc3ed048d12e93774827f6",
+    "title": "19-åring til sykehus etter utfor­kjøring på E39",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeThiRHBCTTF6RzRNODVDY1VNWTdsQmVVZjdYWHc4WXhEbWxROTlPd1VKd3dEbkxyODMwNEpBQ0x5QUhDdmlwbzE3R3E0WmhPbE5fSVpjcExFTXQ4MDRQdmIwRFFScW9PVUtUcTdvRVpHWWZpUzc5V2VIXzZiV2tQc3U0RQ?oc=5",
+    "source": "avisa-st.no",
+    "published": "2026-11-13T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.avisa-st.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "19-åring til sykehus etter utfor­kjøring på E39"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "54aa4f2aac33b8c55bb76e1b",
     "title": "上野動物園がヤマハランドカーをベースにした「アジアゾウカート」を導入",
     "lang": "ja",
@@ -121076,6 +121843,45 @@
     "score": 0,
     "scope_basis": "headline_terms",
     "mixed_scope": false
+  },
+  {
+    "id": "a23870bddf8407f0f82a93a3",
+    "title": "“摩”力十足！重庆造“骑”迹再现欧洲",
+    "lang": "zh",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9meXlwS082anJCSVdaM3hYZW9fNUc5VEY1a3JERThjcU9SZWlnV3VHeW56QmU1SFRpX3MxR282bVU1QUhtNTFSNEMxTE5USEYyb3ZmdUpjZlJ0eE1HcGdYTFBXT2g5MlljWkZN?oc=5",
+    "source": "华龙网",
+    "published": "2026-11-13T01:15:25+00:00",
+    "first_seen": "2026-11-29T02:06:51+00:00",
+    "regions": [
+      "Europe"
+    ],
+    "editions": [
+      "CN"
+    ],
+    "source_domain": "www.cqnews.net",
+    "query_regions": [
+      "China"
+    ],
+    "query_kinds": [
+      "marketing"
+    ],
+    "translations": {
+      "zh": "“摩”力十足！重庆造“骑”迹再现欧洲"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "title",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
   },
   {
     "id": "1b9d32c79a1fd946296697e0",
@@ -126465,6 +127271,84 @@
     "score": 0
   },
   {
+    "id": "637276d6b19a1e49eb4c92b9",
+    "title": "Trafikk, Mopedbil | Ble fratatt førerkortet etter trafikkulykke: – Uaktsom kjøring",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MVWVvU2JzMTFkMGVWdkRSMncwNGRHXzBXTy13ZDRiWUdFU25QWHpDc1pQOXp5MFdMcG9yUXJ1VEVDaUw4ZG0xNXJ6eTVPYVNxZGMycEF6QWZOWm55azBRS0hKRnBTZnNJQUxVTVdfNGZhZDhueUg5aWdIOA?oc=5",
+    "source": "Sandnesposten",
+    "published": "2026-11-12T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.sandnesposten.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Trafikk, Mopedbil | Ble fratatt førerkortet etter trafikkulykke: – Uaktsom kjøring"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "5122aef7694ab57c52062b13",
+    "title": "Til sykehus etter arbeidsulykke: – Flere måtte trø til for å frigjøre",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DTHFidS1yLTlzNlJtYzhrN0J1TDdBU2pvOGFuTFpkVWp3dHJhdVJCdEI5Uk9tY2x2NmpnekhZWjJQbWlEVEZwdWVhM2RwVTBJa2F6TmZnX082TEdLSGd0VlZ5TlhMbDFXcUFGeU1OY0pZbi10NGROOUdYcHJBZw?oc=5",
+    "source": "tronderbladet.no",
+    "published": "2026-11-12T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.tronderbladet.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Til sykehus etter arbeidsulykke: – Flere måtte trø til for å frigjøre"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "db51dcbd5bf4a7b1d80c1e7f",
     "title": "Howell Powersports",
     "lang": "en",
@@ -127105,6 +127989,7 @@
       "China"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -131328,6 +132213,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -133234,6 +134120,45 @@
     "score": 0
   },
   {
+    "id": "b3e20323dea6ed37df10768e",
+    "title": "Mann til sykehus etter traktor­ulykke inne i uthus",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWFZhZ3RJWUNVQWhWcC1XUFRrLS03RllDRFJrV254TU4xU0dVTnNiM2FGekE0bU5oZ053S0puc0JXUXA0NV8ya2dRal9TODY4dDR3WE4yd1dKUW9KaE1jeUdzbUtPWjJvRl9QbjhhQzF5bVhmeE93ZTA0QUJCZVNmNUdoM1hYUjQ1YmNDclFHR2hkTExNRkxB?oc=5",
+    "source": "avisa-st.no",
+    "published": "2026-11-11T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.avisa-st.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Mann til sykehus etter traktor­ulykke inne i uthus"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "f72b09e27379818b1146a95b",
     "title": "Wolverine 2nd Battery",
     "lang": "en",
@@ -133576,6 +134501,47 @@
     "score": 0,
     "scope_basis": "headline_terms",
     "mixed_scope": false
+  },
+  {
+    "id": "1688a04f34693f89919e3872",
+    "title": "中古の原付二種(〜125cc)を埼玉県からバイクを探す [カラー: ブラウン系]",
+    "lang": "ja",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uUm1jRjhhZ3B3bVhWYm5rY2FjTzJmb0FiUEM2ZnV1UDc4Tk5rNmpTOUZzZnFzUmExOE1QRF9uS3k0RUtpVnJJQU9RNWVFQnN4cFhSNnJfblVBT0NSS1VEMjRrQ01ncTBWUmZRWnJybXF5dnFhd09EOFhHWQ?oc=5",
+    "source": "ウェビック バイク選び",
+    "published": "2026-11-11T03:04:18+00:00",
+    "first_seen": "2026-11-29T02:06:54+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "JP"
+    ],
+    "source_domain": "moto.webike.net",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ja": "中古の原付二種(〜125cc)を埼玉県からバイクを探す [カラー: ブラウン系]"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "JP",
+    "source_country": "JP",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [
+      "125cc"
+    ],
+    "reason": "outside_product_scope",
+    "score": 0
   },
   {
     "id": "6f0200ee1d4227695f091345",
@@ -136055,6 +137021,7 @@
       "Global"
     ],
     "editions": [
+      "CA",
       "GB",
       "IN",
       "NZ",
@@ -140179,6 +141146,45 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "incident_or_out_of_scope",
+    "score": 0
+  },
+  {
+    "id": "9df9dee8a57fea5cc43c68b6",
+    "title": "Türkiye Belçika maçı ne zaman, saat kaçta, hangi kanalda?",
+    "lang": "tr",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR1c5YWRmRXlTWFZCZlZIM3RrWi0wdnRQczRnYWE3Z3picmZWdHVaZUd1Mk1JTDhja1QxdWdaQUZPRFkzR3FvUnFCUmI5NEZjSEk3c1ItUUpUSlBleFZSVk5kYl9STHNnNXJFc3FfOFU5VXMxRl9hX0xwOFAwSTl4MEw3SURLMmJuM0hIWE9EUkwzUjVTY3lV?oc=5",
+    "source": "Türkgün",
+    "published": "2026-11-10T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "TR"
+    ],
+    "source_domain": "www.turkgun.com",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "tr": "Türkiye Belçika maçı ne zaman, saat kaçta, hangi kanalda?"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -147259,6 +148265,45 @@
     "score": 0
   },
   {
+    "id": "d99b99bf8007babde5ff7b68",
+    "title": "Én person sendt til sykehus etter ulykke",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sSjdlcER6Y3dTTUFJRWhzeTZuSldzckxsZkpPSDZQai04YlV2WUx6b2NkNFNBVGQ5cU8yTGpLOXNld2RkdW4xOEtmZldQb1FaNHFudDJBTWFUbWVzUHN2bHBDb0VxUWI0ZGxQc1JpUEFYVXpHYWc?oc=5",
+    "source": "gauldalsposten.no",
+    "published": "2026-11-09T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.gauldalsposten.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Én person sendt til sykehus etter ulykke"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "753c26979204006f76857159",
     "title": "ATV and SxS promotions - Can-Am Off-Road",
     "lang": "en",
@@ -151122,6 +152167,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -151997,6 +153043,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -157122,6 +158169,7 @@
       "Global"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -158232,6 +159280,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IN",
       "NZ",
@@ -158242,6 +159291,7 @@
       "Africa",
       "Asia",
       "Europe",
+      "North America",
       "Oceania"
     ],
     "query_kinds": [
@@ -158870,6 +159920,45 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "incident_or_out_of_scope",
+    "score": 0
+  },
+  {
+    "id": "744897948e9957aab6da5b6b",
+    "title": "Politi, Fagernes | To til legevakt og én ble bortvist fra sentrum",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc0pJelB0dG5DejcyVmNnTEJHSWxFQS1yME5SaWpEQlBNTjNrbHgtUVhzRDdPdUlqc3NXYzJrNWZkWXJVN2Y2VTFDQW10ZEFwVFFmSURUU25vWmhsd2xoYzFUUkpuMUVPdkNfYUZjaUo4UDhBU1pNMDhaSnA4UkNVdUlRbUo0dUR5a0QycXRtY0JGUQ?oc=5",
+    "source": "Avisa Valdres",
+    "published": "2026-11-06T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.avisa-valdres.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Politi, Fagernes | To til legevakt og én ble bortvist fra sentrum"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -163570,6 +164659,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -163619,6 +164709,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -167963,12 +169054,14 @@
     ],
     "editions": [
       "IE",
+      "NZ",
       "ZA"
     ],
     "source_domain": "www.prnewswire.com",
     "query_regions": [
       "Africa",
-      "Europe"
+      "Europe",
+      "Oceania"
     ],
     "query_kinds": [
       "discovery"
@@ -171801,6 +172894,84 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "incident_or_out_of_scope",
+    "score": 0
+  },
+  {
+    "id": "ec2ba060ea64ccf55613f945",
+    "title": "Pęclin. Wiązowna. Kierowcę przygniótł quad. Mężczyzna nie żyje | TVN Warszawa",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHc1RGtBbGtfMEVENVhhTTRaSmU4elBwZGI0N0dIdUxCa3RjVWg3dnZ5QzZvVDBqaFk2U3RMbGpFS2ExVmM0b1hYWTBhYjFnUGl6YmNHemhUUFJuZXN4a0RFazRldjM5S0tQNmVQRWFWWGlEQmtEbkQxd18xUHZIU2ZERVMyWS05bkthcmY3Nm9rWnFhTXBiYW1HYjhMYVFsNFB4aFFjZktNQQ?oc=5",
+    "source": "TVN24",
+    "published": "2026-11-04T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:49+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "tvn24.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "pl": "Pęclin. Wiązowna. Kierowcę przygniótł quad. Mężczyzna nie żyje | TVN Warszawa"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "2542a73cbe705a6a54098589",
+    "title": "Var Mısın Yok Musun Nuriye kimdir, ne kadar kazandı?",
+    "lang": "tr",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWW5MSDE2TldrNlJRdGZydGp2ZXBIYzNVS2lQZDlLM0ZxajB3bGFrRTA1eUczd19ZSFpWQ0U5Tl9FcVRELWM2MlBuUXlURkpOdTd1c2pCSUlLNEJIaXUyU0lBMk5xX253VGE0Yk83TlJuNFNVYWdYMjZHN1g0WHN3U19vSjZRc2x5c3Aw?oc=5",
+    "source": "Alanya Postası",
+    "published": "2026-11-04T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "TR"
+    ],
+    "source_domain": "www.alanyapostasi.com.tr",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "tr": "Var Mısın Yok Musun Nuriye kimdir, ne kadar kazandı?"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -177537,6 +178708,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -183183,6 +184355,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -185217,6 +186390,45 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "incident_or_out_of_scope",
+    "score": 0
+  },
+  {
+    "id": "b85eb8d0b119a7d5991e327b",
+    "title": "15 ton kavunu ücretsiz dağıtan Antalyalı üretici Kim Milyoner Olmak İster’de!",
+    "lang": "tr",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmVKclo0T05nb3JKNmlxMVkwa3FPWUpkTGhGUGlPM1V6cGc4azlual92ZHEwLUhOLVlMV1J0MmFibllOLS1MaWpvWHcxNGJCYkx5aFdfRDliV3JvREtOdDJCQXR3anB0eHlVQXhBQmd4QW1vdU52SlNMZVpkSjgyNmRDRmJBZGtMNjFkakVHUExMeVdJNmp4MVI0SW9TS0tudnVwcy01UXU?oc=5",
+    "source": "Antalya Körfez Gazetesi",
+    "published": "2026-11-02T08:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "TR"
+    ],
+    "source_domain": "www.antalyakorfez.com",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "tr": "15 ton kavunu ücretsiz dağıtan Antalyalı üretici Kim Milyoner Olmak İster’de!"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -188451,6 +189663,84 @@
     "score": 0
   },
   {
+    "id": "4937d31e30d6796720b50a03",
+    "title": "Raser mot råkjøring i Honningsvåg: – Lovløse tilstander",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkZNNWZWN3VNdjllMTNiQUdiWDZDaERMR01mUkdrbXUxOFplNkRJOVRkQlc0ZzhPSUVwVHJibkJXTnR5d01oN0FheEdQSERMbG4tT1o3NTdRWngtblFvMDc1Uy1YeTNHVFo2WDJaX1ZQQlJSV0pMaDRsUGFLVEZqYko3bFlNRG14c3ZoZUc3d0M5VlpuT1E?oc=5",
+    "source": "iFinnmark",
+    "published": "2026-11-01T07:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.ifinnmark.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Raser mot råkjøring i Honningsvåg: – Lovløse tilstander"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "c9dc2d4ee1d29828599ba963",
+    "title": "Trafikk, Hammerfest | Frykter alvorlig ulykke: – Vi venter egentlig bare på at det skal gå galt",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb29jX2loOW9DZS1kRS1Rblc0MWxoSDhtMk1zTnpKY0tRSkFndmUwNm01MGVRTnY3WUFMc0d0NUxGdjI5UXl3bmVFZkFNTW9JWjlaWG15cGNTVF92bnRRU2ltb2tSV3FqYjRnbnZfNWZPUFBqUVdOdGJXUTVyTGkxLVhSckZJcWxGV1lSZEdvVEZ1RndLYTdjRW1HZ1pQbXl6dXpNb1BrOUlfTDJMQUJKVkZZVV9hNXM?oc=5",
+    "source": "Hammerfestingen",
+    "published": "2026-11-01T07:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.hammerfestingen.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Trafikk, Hammerfest | Frykter alvorlig ulykke: – Vi venter egentlig bare på at det skal gå galt"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "7543c674bb97163bad23e1f2",
     "title": "Untitled",
     "lang": "es",
@@ -190071,6 +191361,45 @@
     ],
     "translations": {
       "nl": "Iran heeft meer Amerikaanse MQM-170 drones neergehaald en meldt dat vier olietankers in Hormuz zijn ontploft."
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "44ba3a5ddabd78c7237179b2",
+    "title": "Bil av veien i Uskedalen – passasjer til legevakt",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QRlFiMVBPQjFZbzh0RDFKeFR2ZDcwMTJCRWotTzI3bGVZZzBPN2g4TzZkZmdpYUx4NGhRc1JsOTE4Z1FNZTFvVDBWbWVNT1hzaUtOcUY3NndwU0ZWZGRQdDNDUi12QQ?oc=5",
+    "source": "Radio Haugaland",
+    "published": "2026-10-31T07:00:00+00:00",
+    "first_seen": "2026-11-29T02:06:50+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "radioh.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Bil av veien i Uskedalen – passasjer til legevakt"
     },
     "source_tier": "general",
     "source_search_edition": null,
@@ -193020,6 +194349,7 @@
       "Unknown"
     ],
     "editions": [
+      "CA",
       "GB",
       "IE",
       "IN",
@@ -225760,7 +227090,8 @@
     ],
     "source_domain": "www.arcticcat.com",
     "query_regions": [
-      "North America"
+      "North America",
+      "Unknown"
     ],
     "query_kinds": [
       "site"
@@ -244779,7 +246110,8 @@
     ],
     "source_domain": "www.arcticcat.com",
     "query_regions": [
-      "North America"
+      "North America",
+      "Unknown"
     ],
     "query_kinds": [
       "site"
@@ -313127,6 +314459,47 @@
     "score": 0
   },
   {
+    "id": "b071dac482403341aeee8b9d",
+    "title": "Ordering Apparel: Choosing a Size | Polaris Off-Road EN-CA",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOUpyMk1lRTJMbVQtcVRuSC10UUdvTGJFaEtDSlhuUUlveXFsckVtemFLTHZuNGZTa3BIOUtadF9iakdtUlFsLU0zS0tSTFFsTmFWbXBIS0FRbThrclFqTHk2aDVVeF9MbU1yRTJibWJfNmdtOXRMLTVwZnp1b0std2l0VWkxMy1XbmdaXw?oc=5",
+    "source": "Polaris",
+    "published": "2023-01-06T08:38:58+00:00",
+    "first_seen": "2026-11-29T02:06:53+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "ZA"
+    ],
+    "source_domain": "www.polaris.com",
+    "query_regions": [
+      "Africa"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Ordering Apparel: Choosing a Size | Polaris Off-Road EN-CA"
+    },
+    "source_tier": "official",
+    "source_search_edition": "US",
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Polaris"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "cf579b2593607f34eec693ae",
     "title": "Transporting Your ATV | Polaris Off-Road",
     "lang": "en",
@@ -316367,6 +317740,45 @@
     "mixed_scope": false
   },
   {
+    "id": "458006ad132a3a2d273bda9d",
+    "title": "非公開の日記です",
+    "lang": "ja",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01ZjNvajB5NmRiMmhGX0psZWJOVU1vRjVsc1JVQ2g3Q2JGaEdLYjU4SEpGQm1BWFZrc1ZVRXlYVVdLNFdnbVRBMTE5Q0R5MW43Wno0?oc=5",
+    "source": "ウェビックコミュニティ",
+    "published": "2021-01-15T13:35:23+00:00",
+    "first_seen": "2026-11-29T02:06:54+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "JP"
+    ],
+    "source_domain": "imp.webike.net",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ja": "非公開の日記です"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "JP",
+    "source_country": "JP",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "53f6f48f829e36b2c09df727",
     "title": "Transferir veículo que só tem documento eletrônico",
     "lang": "pt",
@@ -319017,6 +320429,45 @@
     "facts": [],
     "scope_basis": "headline_terms",
     "mixed_scope": false
+  },
+  {
+    "id": "13249f79f18324396b117c50",
+    "title": "Lei 659/2011",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWYzVlJEeHFzR0I5bTdoSHZVUF9uY0d5VnlwbTdyQm5mdGRzNHhCT0dvbHZHemxMV0FjN2ZobFBBSnVoWmUtMmtWQ20yXzUxbU1Yc2YzRERpMXRjN2hvekN4dXI4OXhPUTNXYmRnWHNkMURXMkl6QmFqUm45QTdSYTY4VWxPR0xyUG9HenBMUkd6ak1EaTc0Sg?oc=5",
+    "source": "Câmara Municipal de Barra dos Coqueiros",
+    "published": "2018-07-25T17:41:27+00:00",
+    "first_seen": "2026-11-29T02:06:53+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "www.cmbarradoscoqueiros.se.gov.br",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "Lei 659/2011"
+    },
+    "source_tier": "data",
+    "source_search_edition": "BR",
+    "source_country": "BR",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
   },
   {
     "id": "5ced76ab03410ef41e311531",
