@@ -1,0 +1,38 @@
+name: Publish tracker web page
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**/*.html'
+      - 'site/**/*.css'
+      - 'site/**/*.js'
+      - '!site/data.js'
+      - 'site/assets/**'
+      - '.github/workflows/publish-site.yml'
+concurrency:
+  group: atv-utv-tracker
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Check site files
+        run: test -s site/index.html && test -s site/data.js
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Publish website
+        id: deployment
+        uses: actions/deploy-pages@v4
