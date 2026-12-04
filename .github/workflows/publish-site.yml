@@ -8,6 +8,7 @@ on:
       - 'site/**/*.js'
       - '!site/data.js'
       - 'site/assets/**'
+      - 'market_updates.py'
       - '.github/workflows/publish-site.yml'
 concurrency:
   group: atv-utv-tracker
@@ -28,6 +29,8 @@ jobs:
         with:
           ref: main
           persist-credentials: false
+      - name: Improve published snapshot without collecting
+        run: python3 market_updates.py
       - name: Check site files
         run: test -s site/index.html && test -s site/data.js
       - uses: actions/upload-pages-artifact@v3

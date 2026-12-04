@@ -3,6 +3,7 @@ from intelligence import enrich, extract_facts, role_scores, market_fields, pars
 from quality import page_rejection, canonical_brands, actual_language, translation_language_ok, diagnostics, EDITORIAL, LISTING_HOSTS
 from direct import SOURCES, fetch_direct
 import ru_watch
+from market_updates import adjust_report, collection_health, evidence_market, group_and_repair, original_rank
 from discovery import simple_feeds, probes
 from knowledge import identify
 from v2_features import extra_feeds, cached_response, CONSUMER, TECH_TERMS, search_index, translation_valid, recall_id
@@ -344,7 +345,7 @@ def event_key(i):
 
 def event_dedupe(items):
     kept=[];buckets={};recalls={}
-    for i in sorted(items,key=lambda x:(x.get('score',0),x.get('published') or x['first_seen']),reverse=True):
+    for i in sorted(items,key=lambda x:(original_rank(x),x.get('published') or x['first_seen']),reverse=True):
         title=re.sub(r'[^\w]+',' ',i['title'].casefold()).strip();tokens=set(title.split());day=dt.datetime.fromisoformat(i['published'] or i['first_seen']).date().toordinal();dup=None;key=event_key(i)
         rid=recall_id(i); rid=rid or (key if key and key.startswith('polaris_recall_') else None)
         if rid:dup=recalls.get(rid)
@@ -353,6 +354,11 @@ def event_dedupe(items):
                 overlap=len(tokens & jtokens)/max(1,len(tokens | jtokens));ratio=difflib.SequenceMatcher(None,title,jtitle).ratio()
                 years=lambda t:set(re.findall(r'\b20\d{2}\b',t))
                 if years(title) and years(jtitle) and years(title)!=years(jtitle):continue
+                left=set(i.get('market_countries') or []);right=set(j.get('market_countries') or [])
+                if left and right and left.isdisjoint(right):continue
+                if ('Pricing' in i.get('categories',[]) or 'Pricing' in j.get('categories',[])) and i['url']!=j['url']:
+                    # Similar model names/titles are not proof of identical offer terms.
+                    continue
                 if title==jtitle or (key and key==event_key(j)) or (i['lang']==j['lang'] and len(tokens)>=5 and overlap>=.60 and ratio>=.72 and set(re.findall(r'\d+',title))==set(re.findall(r'\d+',jtitle))):dup=j;break
             if dup:break
         if dup:
@@ -397,23 +403,34 @@ def main():
         for i in items:
             i['translation_status']={k:v for k,v in i.get('translation_status',{}).items() if v!='fallback_original'}
     classified=[i for i in items if i.get('title') and urllib.parse.urlsplit(i.get('url','')).scheme in ('http','https') and urllib.parse.urlsplit(i.get('url','')).hostname and classify(i)]
-    for i in classified:market_fields(i)
+    for i in classified:
+        market_fields(i)
+        evidence_market(i)
     candidates=event_dedupe(classified)
     accepted=candidates
     prepare_translations(accepted)
     detail_status=enrich(accepted, offline=True) if args.offline or args.headline_only else enrich(accepted)
+    accepted=group_and_repair(accepted)
     for i in accepted:
         i['search_index']=search_index(i)
     status={'processed':0,'error':'disabled'} if args.no_translate or args.offline else translate(sorted(accepted,key=lambda i:i.get('event_published') or i.get('first_seen',''),reverse=True))
     old_ids={i['id'] for i in old}
     accepted_ids={i['id'] for i in accepted}; accepted_urls={i['url'] for i in accepted}
+    accepted_lookup={i['id']:i['id'] for i in accepted}
+    accepted_lookup.update({src:i['id'] for i in accepted for src in i.get('grouped_from_ids',[])})
     previous_logs={(l.get('kind'),l.get('country'),l.get('lang'),l.get('query')):l for l in previous.get('feeds',[])}
     for l in logs:
         keys=l.pop('candidate_keys',[])
-        l['matched_accepted']=len({a for a,b in keys if a in accepted_ids or b in accepted_urls})
+        l['matched_accepted']=len({accepted_lookup.get(a,a) for a,b in keys if a in accepted_lookup or b in accepted_urls})
         key=(l.get('kind'),l.get('country'),l.get('lang'),l.get('query'))
         l['last_success']=now() if l['status'] in ('ok','empty') else previous_logs.get(key,{}).get('last_success')
-    report={'updated':now(),'new':len(accepted_ids-old_ids-previous_accepted),'restored':len((accepted_ids&old_ids)-previous_accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'2.0','mode':'offline_replay' if args.offline else 'live','previous_total':len(previous_accepted),'removed':len(previous_accepted-accepted_ids),'net_change':len(accepted_ids)-len(previous_accepted),'retained':len(previous_accepted&accepted_ids),'collection_diagnostics':diagnostics_run(items,accepted,fresh,logs,old_ids,now()),'quality':diagnostics(items,accepted,logs,fresh),'backfill':bootstrap,'backfill_complete':(previous.get('backfill_complete',False) or (bootstrap and bool(logs) and sum(l['status'] in ('ok','empty') for l in logs)/len(logs)>=0.8)), 'coverage':{'configured_markets':len(EXPANSION['markets']),'candidate_targets':len(CONFIG['sources']),'candidate_domains':len({x['domain'] for x in CONFIG['sources']}),'publishers_with_accepted_items':len({i.get('source_domain') or i.get('source') for i in accepted}),'market_countries_with_evidence':sorted({c for i in accepted for c in i.get('market_countries',[])}),'source_countries_with_items':sorted({i['source_country'] for i in accepted if i.get('source_country')})},'enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh',)) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh',)) for i in accepted),'site_url':args.site_url,'local_full_audit':(ROOT/'.offline-sandbox').is_file()}
+    report={'updated':now(),'new':sum(i['id'] not in previous_accepted and not (set(i.get('grouped_from_ids',[])) & (old_ids|previous_accepted)) and i['id'] not in old_ids for i in accepted),'restored':len((accepted_ids&old_ids)-previous_accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'2.0','mode':'offline_replay' if args.offline else 'live','previous_total':len(previous_accepted),'removed':len(previous_accepted-accepted_ids),'net_change':len(accepted_ids)-len(previous_accepted),'retained':len(previous_accepted&accepted_ids),'collection_diagnostics':diagnostics_run(items,accepted,fresh,logs,old_ids,now()),'quality':diagnostics(items,accepted,logs,fresh),'backfill':bootstrap,'backfill_complete':(previous.get('backfill_complete',False) or (bootstrap and bool(logs) and sum(l['status'] in ('ok','empty') for l in logs)/len(logs)>=0.8)), 'coverage':{'configured_markets':len(EXPANSION['markets']),'candidate_targets':len(CONFIG['sources']),'candidate_domains':len({x['domain'] for x in CONFIG['sources']}),'publishers_with_accepted_items':len({i.get('source_domain') or i.get('source') for i in accepted}),'market_countries_with_evidence':sorted({c for i in accepted for c in i.get('market_countries',[])}),'source_countries_with_items':sorted({i['source_country'] for i in accepted if i.get('source_country')})},'enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh',)) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh',)) for i in accepted),'site_url':args.site_url,'local_full_audit':(ROOT/'.offline-sandbox').is_file()}
+    report['collection_health']=collection_health(logs,previous,report['updated'],args.offline)
+    adjust_report(report,accepted)
+    if not args.offline and report['collection_health']['status']=='failed' and previous_site.get('items'):
+        accepted=group_and_repair(previous_site['items'])
+        report={**previous, 'collection_health':report['collection_health']}
+        adjust_report(report,accepted)
     if args.offline:
         report['ru_watch'] = previous.get('ru_watch', {})
     else:

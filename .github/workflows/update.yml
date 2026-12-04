@@ -2,7 +2,7 @@ name: Update and publish ATV & UTV Tracker
 on:
   workflow_dispatch:
   schedule:
-    - cron: '41 */6 * * *'
+    - cron: '41 0,6,12,18 * * *'
 concurrency:
   group: atv-utv-tracker
   cancel-in-progress: false
