@@ -62,13 +62,13 @@ function bars(rows,id,field,filter,limit=Infinity){
  root.innerHTML=vals.map(([k,v])=>barRow(k,label(k),v,max,selected)).join('')||`<small class="muted">${esc(t('当前筛选无数据','No data for these filters'))}</small>`;
  connectBars(root,filter);
 }
+const overviewMarkets=[...marketGroups[0][2],'MX'];
 function marketBars(rows){
- const codes=[...listedMarkets,'*','?'], totals=new Map(codes.map(k=>[k,0]));
- for(const i of rows)for(const key of codes)if(marketMatches(i,key))totals.set(key,totals.get(key)+1);
+ const totals=new Map(overviewMarkets.map(k=>[k,0]));
+ for(const i of rows)for(const key of overviewMarkets)if(marketMatches(i,key))totals.set(key,totals.get(key)+1);
  const max=Math.max(1,...totals.values()),selected=$('market').value;
- const bar=key=>barRow(key,marketLabel(key),totals.get(key),max,selected);
  const root=$('marketBars');
- root.innerHTML=marketGroups.map(([zh,en,countries])=>`<div class="market-group"><small class="muted">${esc(t(zh,en))}</small>${countries.map(bar).join('')}</div>`).join('')+bar('*')+bar('?');
+ root.innerHTML=overviewMarkets.map(key=>barRow(key,marketLabel(key),totals.get(key),max,selected)).join('');
  connectBars(root,'market');
 }
 function analytics(rows){
