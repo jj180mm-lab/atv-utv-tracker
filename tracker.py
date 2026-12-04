@@ -2,6 +2,7 @@ import difflib, html, argparse, concurrent.futures, csv, datetime as dt, email.u
 from intelligence import enrich, extract_facts, role_scores, market_fields, parse_date, google
 from quality import page_rejection, canonical_brands, actual_language, translation_language_ok, diagnostics, EDITORIAL, LISTING_HOSTS
 from direct import SOURCES, fetch_direct
+import ru_watch
 from discovery import simple_feeds, probes
 from knowledge import identify
 from v2_features import extra_feeds, cached_response, CONSUMER, TECH_TERMS, search_index, translation_valid, recall_id
@@ -39,7 +40,7 @@ def scheduled_feeds(bootstrap=False,at=None):
         # Marketplace noise is sampled weekly, not banned; editorial news discovery remains.
         extra=[x for x in extra if not any(x['domain']==d or x['domain'].endswith('.'+d) for d in LISTING_HOSTS) or int(hashlib.sha256(x['domain'].encode()).hexdigest(),16)%7==at.weekday()]
     seen=set();out=[]
-    for x in core+extra+probes(EXPANSION['markets'])+extra_feeds(EXPANSION['markets'],at.hour//6):
+    for x in core+extra+probes(EXPANSION['markets'])+extra_feeds(EXPANSION['markets'],at.hour//6)+ru_watch.scoped_queries():
         key=(x['country'],x['lang'],x.get('url') or x['query'],x.get('probe_variant',''))
         if key not in seen:
             seen.add(key);out.append(dict(x,lookback_days=90 if bootstrap else CONFIG['lookback_days']))
@@ -413,6 +414,10 @@ def main():
         key=(l.get('kind'),l.get('country'),l.get('lang'),l.get('query'))
         l['last_success']=now() if l['status'] in ('ok','empty') else previous_logs.get(key,{}).get('last_success')
     report={'updated':now(),'new':len(accepted_ids-old_ids-previous_accepted),'restored':len((accepted_ids&old_ids)-previous_accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'2.0','mode':'offline_replay' if args.offline else 'live','previous_total':len(previous_accepted),'removed':len(previous_accepted-accepted_ids),'net_change':len(accepted_ids)-len(previous_accepted),'retained':len(previous_accepted&accepted_ids),'collection_diagnostics':diagnostics_run(items,accepted,fresh,logs,old_ids,now()),'quality':diagnostics(items,accepted,logs,fresh),'backfill':bootstrap,'backfill_complete':(previous.get('backfill_complete',False) or (bootstrap and bool(logs) and sum(l['status'] in ('ok','empty') for l in logs)/len(logs)>=0.8)), 'coverage':{'configured_markets':len(EXPANSION['markets']),'candidate_targets':len(CONFIG['sources']),'candidate_domains':len({x['domain'] for x in CONFIG['sources']}),'publishers_with_accepted_items':len({i.get('source_domain') or i.get('source') for i in accepted}),'market_countries_with_evidence':sorted({c for i in accepted for c in i.get('market_countries',[])}),'source_countries_with_items':sorted({i['source_country'] for i in accepted if i.get('source_country')})},'enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh',)) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh',)) for i in accepted),'site_url':args.site_url,'local_full_audit':(ROOT/'.offline-sandbox').is_file()}
+    if args.offline:
+        report['ru_watch'] = previous.get('ru_watch', {})
+    else:
+        report['ru_watch'] = ru_watch.run(previous.get('ru_watch', {}))
     dump(ROOT/'data/archive.json',items); publish(accepted,report); export_audit(ROOT/'site',items,accepted,fresh,report); print(json.dumps(report,ensure_ascii=False),flush=True)
     if not args.offline and not any(log['status']=='ok' for log in logs): print('WARNING: all feeds failed; previous data retained.',flush=True)
 if __name__=='__main__': main()
