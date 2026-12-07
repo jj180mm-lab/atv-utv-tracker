@@ -3,12 +3,10 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/update.yml']
+    paths: ['.github/tracker-refresh.txt']
   schedule:
-    # Primary collection: 08:41 / 14:41 / 20:41 / 02:41 Beijing.
-    - cron: '41 0,6,12,18 * * *'
-    # Retry the same six-hour slot after 70 minutes only if Pages is still stale.
-    - cron: '51 1,7,13,19 * * *'
+    # Backup only: 11:41 Beijing. The independent scheduler signals at 08:41.
+    - cron: '41 3 * * *'
 concurrency:
   group: atv-utv-tracker
   cancel-in-progress: false
@@ -29,6 +27,7 @@ jobs:
         id: freshness
         env:
           EVENT_NAME: ${{ github.event_name }}
+          TRIGGER_COMMIT: ${{ github.event.head_commit.message }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: |
           python - <<'PY'
@@ -38,11 +37,16 @@ jobs:
           import urllib.request
 
           now = dt.datetime.now(dt.timezone.utc)
-          slot = now.replace(hour=(now.hour // 6) * 6, minute=41, second=0, microsecond=0)
-          if now < slot:
-              slot -= dt.timedelta(hours=6)
-          collect = True
-          if os.environ['EVENT_NAME'] == 'schedule':
+          # 00:00 UTC is 08:00 in Beijing. Automatic runs share one daily window.
+          slot = now.replace(hour=0, minute=0, second=0, microsecond=0)
+          event = os.environ['EVENT_NAME']
+          if event == 'workflow_dispatch':
+              collect = True  # Explicit manual refresh is always available.
+          else:
+              collect = now < slot + dt.timedelta(hours=12)
+              if event == 'push':
+                  collect = collect and os.environ.get('TRIGGER_COMMIT', '').strip() == f'[tracker-daily] {slot.date()}'
+          if collect and event != 'workflow_dispatch':
               try:
                   url = os.environ['SITE_URL'] + 'items.json?freshness=' + str(now.timestamp())
                   req = urllib.request.Request(url, headers={'Cache-Control': 'no-cache'})
@@ -60,7 +64,7 @@ jobs:
                   print(f'Live freshness unavailable; collecting instead of skipping: {exc}')
           with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
               print(f'collect={str(collect).lower()}', file=out)
-          print('Collection required.' if collect else 'Already refreshed in this slot; skipping.')
+          print('Collection required.' if collect else 'Outside the daily window, invalid signal, or already refreshed today; skipping.')
           PY
       - uses: actions/checkout@v4
         if: steps.freshness.outputs.collect == 'true'
