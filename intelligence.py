@@ -59,13 +59,13 @@ def permitted(url):
     p=up.urlsplit(url); r=robots(p.scheme+'://'+p.netloc)
     return r if isinstance(r,bool) else r.can_fetch(UA,url)
 
-def get(url):
+def get(url, max_bytes=MAX_BYTES):
     public_url(url)
     if not permitted(url):raise ValueError('robots restricted or unavailable')
     req=ur.Request(url,headers={'User-Agent':UA,'Accept':'text/html,application/rss+xml,application/atom+xml,application/xml;q=0.9,*/*;q=0.5'})
     with ur.build_opener(PublicRedirect()).open(req,timeout=12) as f:
-        raw=f.read(MAX_BYTES+1)
-        if len(raw)>MAX_BYTES:raise ValueError('response too large')
+        raw=f.read(max_bytes+1)
+        if len(raw)>max_bytes:raise ValueError('response too large')
         return raw,f.geturl(),f.headers.get_content_charset() or 'utf-8'
 
 class Page(HTMLParser):
@@ -202,6 +202,12 @@ SCOPED={'acap.pt':('PT','Europe'),'quadwelt.de':('DE','Europe'),'kba.de':('DE','
 def market_fields(item,lead=''):
     # Publisher country is distinct from market. Only explicit country mentions and scoped datasets.
     cats=set(item.get('categories',[]));title=item['title'];countries=[];basis='unknown'
+    verified=item.get('verified_notice') or {}
+    c=verified.get('country')
+    if item.get('scope_basis')=='official_notice' and c in COUNTRY_MARKETS:
+        item.update(market_countries=[c],market_basis='market_scoped_source',
+                    regions=[COUNTRY_MARKETS[c][0]],region_basis='market_scoped_source')
+        return
     for c,(region,pattern) in COUNTRY_MARKETS.items():
         if re.search(pattern,title,re.I):countries.append(c);basis='title_country_mention'
     host=item.get('source_domain','') or domain(item.get('url',''))
@@ -266,6 +272,10 @@ def enrich(items, offline=False):
     now=dt.datetime.now(UTC);queue=[]
     for i in items:
         market_fields(i);role_scores(i)
+        if i.get('scope_basis')=='official_notice':
+            i['enrichment']={'status':'primary_source_linked','article_url':i['url'],
+                             'article_published':i.get('published'),'facts':[]}
+            continue
         e=i.get('enrichment',{});stamp=parse_date(e.get('checked'))
         if e.get('revision')==REV and (e.get('status')=='body_extracted' or (stamp and (now-dt.datetime.fromisoformat(stamp)).total_seconds()<86400)):
             if e.get('market_countries') and e.get('market_basis')=='body_market_context' and i['market_basis']=='unknown':

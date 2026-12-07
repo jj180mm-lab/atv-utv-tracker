@@ -8,14 +8,23 @@ from discovery import simple_feeds, probes
 from knowledge import identify
 from v2_features import extra_feeds, cached_response, CONSUMER, TECH_TERMS, search_index, translation_valid, recall_id
 from run_diagnostics import diagnostics_run, export_audit
+from coverage_plan import (ADDED_MARKETS, CORE_COUNTRIES, core_queries, local_sources, local_site_query,
+                           rotation, rotation_report, source_group, stable_key)
+import priority_watch
 NOISY_DOMAINS=set()
 ROOT=pathlib.Path(__file__).resolve().parent
 UTC=dt.timezone.utc
 CONFIG=json.loads((ROOT/'config.json').read_text(encoding='utf-8'))
 EXPANSION=json.loads((ROOT/'sources_v05.json').read_text(encoding='utf-8'))
+EXPANSION['markets'] += [m for m in ADDED_MARKETS if m['country'] not in {x['country'] for x in EXPANSION['markets']}]
+LOCAL_SOURCES=local_sources(EXPANSION['markets'])
 # Existing custom configuration takes precedence. The expansion is an additive registry.
 _source_keys={(x['domain'],x['country'],x['lang']) for x in CONFIG['sources']}
-CONFIG['sources'] += [x for x in EXPANSION['sources'] if (x['domain'],x['country'],x['lang']) not in _source_keys]
+for x in EXPANSION['sources']+LOCAL_SOURCES:
+    key=(x['domain'],x['country'],x['lang'])
+    if key not in _source_keys:
+        CONFIG['sources'].append(x)
+        _source_keys.add(key)
 MARKETING_QUERIES={
  'US':'(ATV OR UTV OR SSV OR "side-by-side") ("marketing campaign" OR "brand ambassador" OR "sponsorship agreement" OR "dealer promotion" OR "trade show" OR "test drive event")',
  'AU':'(ATV OR UTV OR "quad bike") ("marketing campaign" OR "brand ambassador" OR sponsorship OR "dealer promotion" OR "field days")',
@@ -31,21 +40,40 @@ MARKETING_QUERIES={
 def marketing_feeds():
     return [dict(m,query=MARKETING_QUERIES[m['country']],kind='marketing') for m in EXPANSION['markets'] if m['country'] in MARKETING_QUERIES]
 
-def scheduled_feeds(bootstrap=False,at=None):
-    at=at or dt.datetime.now(UTC)
-    core=[x for x in CONFIG['feeds'] if x.get('kind')!='discovery']+simple_feeds(EXPANSION['markets'],MARKETING_QUERIES,at.hour//6)
-    extra=[x for x in EXPANSION['feeds'] if x['kind']=='site']
-    # Keep a stable daily quarter per domain-edition. All markets have discovery each run.
-    if not bootstrap:
-        extra=[x for x in extra if int(hashlib.sha256((x['domain']+'|'+x['country']+'|'+x['lang']).encode()).hexdigest(),16)%4==at.hour//6]
-        # Marketplace noise is sampled weekly, not banned; editorial news discovery remains.
-        extra=[x for x in extra if not any(x['domain']==d or x['domain'].endswith('.'+d) for d in LISTING_HOSTS) or int(hashlib.sha256(x['domain'].encode()).hexdigest(),16)%7==at.weekday()]
+def feed_plan(bootstrap=False, at=None, previous=None):
+    plan = rotation(at or dt.datetime.now(UTC), previous)
+    slot = plan['primary']
+    # Normal broad search continues daily. The high-priority queries and market
+    # sources do not compete with rotating auxiliary source/edition pairs.
+    fixed = [dict(x, source_cadence='daily') for x in CONFIG['feeds'] if x.get('kind') != 'discovery']
+    fixed += [dict(x, source_cadence='daily') for x in simple_feeds(EXPANSION['markets'],MARKETING_QUERIES,slot)]
+    fixed += list(core_queries(EXPANSION['markets']))
+    site = [x for x in EXPANSION['feeds'] if x['kind'] == 'site']
+    official={(x['domain'],x['country'],x['lang']) for x in CONFIG['sources']
+              if x['country'] in CORE_COUNTRIES and x.get('tier') in {'official','data','regulator'}}
+    official.update((x['domain'],x['country'],x['lang']) for x in LOCAL_SOURCES)
+    daily=[dict(x,source_cadence='daily') for x in site if (x['domain'],x['country'],x['lang']) in official]
+    covered={(x['domain'],x['country'],x['lang']) for x in fixed+daily if x.get('domain')}
+    daily += [local_site_query(x) for x in LOCAL_SOURCES if (x['domain'],x['country'],x['lang']) not in covered]
+    mandatory={stable_key(x) for x in fixed+daily}
+    supplemental={}
+    for x in site:
+        if stable_key(x) not in mandatory:
+            supplemental.setdefault(stable_key(x),dict(x,source_cadence='rotating',source_group=source_group(x)))
+    active = [x for x in supplemental.values() if bootstrap or x['source_group'] in plan['groups']]
+    skipped = [dict(query=x['query'],domain=x['domain'],country=x['country'],lang=x['lang'],
+                    source_group=x['source_group'],source_cadence='rotating', status='not_scheduled', channel='search')
+               for x in supplemental.values() if not bootstrap and x['source_group'] not in plan['groups']]
+    specialized=probes(EXPANSION['markets'])+extra_feeds(EXPANSION['markets'],slot)+ru_watch.scoped_queries()
     seen=set();out=[]
-    for x in core+extra+probes(EXPANSION['markets'])+extra_feeds(EXPANSION['markets'],at.hour//6)+ru_watch.scoped_queries():
-        key=(x['country'],x['lang'],x.get('url') or x['query'],x.get('probe_variant',''))
+    for x in fixed+daily+active+specialized:
+        key=stable_key(x)
         if key not in seen:
             seen.add(key);out.append(dict(x,lookback_days=90 if bootstrap else CONFIG['lookback_days']))
-    return out
+    return out,plan,[x for x in skipped if stable_key(x) not in seen]
+
+def scheduled_feeds(bootstrap=False, at=None, previous=None):
+    return feed_plan(bootstrap,at,previous)[0]
 def now(): return dt.datetime.now(UTC).isoformat(timespec='seconds')
 def dump(path, obj):
     temp=path.with_suffix(path.suffix+'.tmp'); temp.write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf-8'); temp.replace(path)
@@ -74,6 +102,8 @@ def parse_feed(raw,feed):
 def fetch(feed):
     log={'region':feed['region'],'country':feed['country'],'lang':feed['lang'],'query':feed['query'],'kind':feed.get('kind','discovery'),'domain':feed.get('domain',''),'channel':'native_rss' if feed.get('url') else 'search','attempts':[]}
     if feed.get('probe_variant'):log['probe_variant']=feed['probe_variant']
+    for k in ('source_cadence','source_group'):
+        if k in feed: log[k]=feed[k]
     def attempt(q):
         f=dict(feed,query=q);url=feed_url(f);info={'query':q,'url':url}
         try:
@@ -96,11 +126,14 @@ def fetch(feed):
 def merge(old,fresh):
     byid={i['id']:i for i in old}; byurl={i['url']:i for i in old}
     for i in fresh:
-        prev=byid.get(i['id']) or byurl.get(i['url'])
+        prev=byid.get(i['id']) or (None if i.get('verified_notice') else byurl.get(i['url']))
         if prev:
             for k in ['editions','query_regions','query_kinds']:
                 prev[k]=sorted(set(prev.get(k,[])+i.get(k,[])))
             if not prev.get('source_domain'): prev['source_domain']=i.get('source_domain','')
+            if i.get('verified_notice'):
+                for k in ('verified_notice','activity_start','activity_end','notice_facts','notice_title_zh','notice_id'):
+                    if k in i: prev[k]=i[k]
             if i.get('published') and (not prev.get('published') or i.get('publisher_date_basis') in ('publisher','publisher_feed')):
                 prev['published']=i['published'];prev['publisher_date_basis']=i.get('publisher_date_basis')
             # Keep the original search link for provenance and prefer a matching publisher RSS link.
@@ -175,6 +208,8 @@ def prepare_translations(items):
         if i.get('translation_rev')!=TRANSLATION_REV:
             i['translations']={i['lang']:i['title']};i['translation_rev']=TRANSLATION_REV;i['translation_status']={}
         i.setdefault('translation_status',{})
+        if i.get('notice_title_zh'):
+            i['translations']['zh']=i['notice_title_zh'];i['translation_status']['zh']='rule_template'
         for dest in ('zh',):
             if dest in i['translations'] and dest!=i['lang'] and not translation_valid(i['translations'][dest]):
                 i['translations'].pop(dest,None);i['translation_status'].pop(dest,None)
@@ -266,6 +301,7 @@ def professional_marketing(i,vehicle,model,tier):
 
 def classify(i):
     i.pop('duplicate_of',None);i.pop('related_sources',None)
+    if priority_watch.classify_verified(i):return True
     if 'query_regions' not in i: i['query_regions']=list(i.get('regions',[]))
     text=i['title']; source=source_info(i);tier=source.get('tier','general')
     i['source_tier']=tier;i['source_search_edition']=source.get('country');i['source_country']=source.get('country') if len({x['country'] for x in CONFIG['sources'] if x['domain']==source.get('domain')})<=1 else None
@@ -392,12 +428,23 @@ def main():
     old_ids={i['id'] for i in old}
     NOISY_DOMAINS.clear();NOISY_DOMAINS.update(x['domain'] for x in previous.get('quality',{}).get('sources',[]) if x.get('review'))
     bootstrap=args.backfill or not previous.get('backfill_complete',False)
-    feeds=scheduled_feeds(bootstrap)
+    feeds,plan,skipped=feed_plan(bootstrap,previous=previous)
+    bulletin_state=previous.get('priority_bulletins',{})
     if not args.offline:
+        rows,structured_logs,bulletin_state=priority_watch.collect(bulletin_state)
+        for log in structured_logs:
+            source_rows=[x for x in rows if x['source']==log['source_name']]
+            log['candidate_keys']=[(i['id'],i['url']) for i in source_rows]
+        fresh.extend(rows);logs.extend(structured_logs)
         with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
             for rows,log in pool.map(fetch,feeds): fresh.extend(rows); log['candidate_keys']=[(i['id'],i['url']) for i in rows]; logs.append(log); print({k:v for k,v in log.items() if k!='candidate_keys'},flush=True)
-        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-            for rows,log in pool.map(fetch_direct,SOURCES): fresh.extend(rows); log['candidate_keys']=[(i['id'],i['url']) for i in rows]; logs.append(log); print({k:v for k,v in log.items() if k!='candidate_keys'},flush=True)
+        direct_priority=set(priority_watch.PUBLIC_PAGES)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+            endpoints=list(dict.fromkeys(SOURCES+priority_watch.PUBLIC_PAGES))
+            for spec,(rows,log) in zip(endpoints,pool.map(fetch_direct,endpoints)):
+                log['source_cadence']='daily'
+                if spec in direct_priority: log['priority_source']=True
+                fresh.extend(rows); log['candidate_keys']=[(i['id'],i['url']) for i in rows]; logs.append(log); print({k:v for k,v in log.items() if k!='candidate_keys'},flush=True)
     items=merge(old,fresh)
     if args.retry_translation:
         for i in items:
@@ -425,11 +472,14 @@ def main():
         key=(l.get('kind'),l.get('country'),l.get('lang'),l.get('query'))
         l['last_success']=now() if l['status'] in ('ok','empty') else previous_logs.get(key,{}).get('last_success')
     report={'updated':now(),'new':sum(i['id'] not in previous_accepted and not (set(i.get('grouped_from_ids',[])) & (old_ids|previous_accepted)) and i['id'] not in old_ids for i in accepted),'restored':len((accepted_ids&old_ids)-previous_accepted),'total':len(accepted),'raw_total':len(items),'excluded':len(items)-len(accepted),'version':'2.0','mode':'offline_replay' if args.offline else 'live','previous_total':len(previous_accepted),'removed':len(previous_accepted-accepted_ids),'net_change':len(accepted_ids)-len(previous_accepted),'retained':len(previous_accepted&accepted_ids),'collection_diagnostics':diagnostics_run(items,accepted,fresh,logs,old_ids,now()),'quality':diagnostics(items,accepted,logs,fresh),'backfill':bootstrap,'backfill_complete':(previous.get('backfill_complete',False) or (bootstrap and bool(logs) and sum(l['status'] in ('ok','empty') for l in logs)/len(logs)>=0.8)), 'coverage':{'configured_markets':len(EXPANSION['markets']),'candidate_targets':len(CONFIG['sources']),'candidate_domains':len({x['domain'] for x in CONFIG['sources']}),'publishers_with_accepted_items':len({i.get('source_domain') or i.get('source') for i in accepted}),'market_countries_with_evidence':sorted({c for i in accepted for c in i.get('market_countries',[])}),'source_countries_with_items':sorted({i['source_country'] for i in accepted if i.get('source_country')})},'enrichment':detail_status,'feeds':logs,'translation':status,'pending':sum(any(k not in i['translations'] and i['translation_status'].get(k)!='fallback_original' for k in ('zh',)) for i in accepted),'fallback':sum(any(i['translation_status'].get(k)=='fallback_original' for k in ('zh',)) for i in accepted),'site_url':args.site_url,'local_full_audit':(ROOT/'.offline-sandbox').is_file()}
+    report['source_schedule']=previous.get('source_schedule',{}) if args.offline else rotation_report(plan,logs,skipped)
+    report['priority_bulletins']=bulletin_state
     report['collection_health']=collection_health(logs,previous,report['updated'],args.offline)
     adjust_report(report,accepted)
     if not args.offline and report['collection_health']['status']=='failed' and previous_site.get('items'):
         accepted=group_and_repair(previous_site['items'])
-        report={**previous, 'collection_health':report['collection_health']}
+        report={**previous, 'collection_health':report['collection_health'], 'source_schedule':report['source_schedule'],
+                'feeds':logs, 'collection_diagnostics':report['collection_diagnostics']}
         adjust_report(report,accepted)
     if args.offline:
         report['ru_watch'] = previous.get('ru_watch', {})

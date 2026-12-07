@@ -129,7 +129,7 @@ def original_rank(i):
     u=(i.get('enrichment') or {}).get('article_url') or i.get('url')
     h=host(u)
     if not h or h=='news.google.com':h=(i.get('source_domain') or '').lower().removeprefix('www.')
-    first=(h in MARKET_ONLY_SOURCES or h.endswith('.gov.br') or h=='gov.br' or h in {'ir.brp.com','investors.brp.com','investisseurs.brp.com'})
+    first=(i.get('scope_basis')=='official_notice' or h in MARKET_ONLY_SOURCES or h.endswith('.gov.br') or h=='gov.br' or h in {'ir.brp.com','investors.brp.com','investisseurs.brp.com'})
     return (first, bool((i.get('enrichment') or {}).get('article_url')), i.get('score',0) or 0)
 
 def related_row(i):

@@ -3,7 +3,8 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/tracker-refresh.txt']
+    # Explicit release commits may deploy immediately; ordinary code edits do not collect.
+    paths: ['.github/tracker-refresh.txt', '.github/workflows/update.yml']
   schedule:
     # Backup only: 11:41 Beijing. The independent scheduler signals at 08:41.
     - cron: '41 3 * * *'
@@ -40,13 +41,16 @@ jobs:
           # 00:00 UTC is 08:00 in Beijing. Automatic runs share one daily window.
           slot = now.replace(hour=0, minute=0, second=0, microsecond=0)
           event = os.environ['EVENT_NAME']
-          if event == 'workflow_dispatch':
-              collect = True  # Explicit manual refresh is always available.
+          message = os.environ.get('TRIGGER_COMMIT', '').strip()
+          explicit_release = event == 'push' and message.startswith('[tracker-release] ')
+          manual = event == 'workflow_dispatch' or explicit_release
+          if manual:
+              collect = True  # Explicit manual refresh or intentional rollout.
           else:
               collect = now < slot + dt.timedelta(hours=12)
               if event == 'push':
-                  collect = collect and os.environ.get('TRIGGER_COMMIT', '').strip() == f'[tracker-daily] {slot.date()}'
-          if collect and event != 'workflow_dispatch':
+                  collect = collect and message == f'[tracker-daily] {slot.date()}'
+          if collect and not manual:
               try:
                   url = os.environ['SITE_URL'] + 'items.json?freshness=' + str(now.timestamp())
                   req = urllib.request.Request(url, headers={'Cache-Control': 'no-cache'})
@@ -84,6 +88,9 @@ jobs:
         run: |
           python -m pip install 'torch>=2.6,<3' --index-url https://download.pytorch.org/whl/cpu
           python -m pip install -r requirements.txt
+          if ! command -v pdftotext >/dev/null || ! command -v tesseract >/dev/null; then
+            sudo apt-get update -qq && sudo apt-get install -y poppler-utils tesseract-ocr
+          fi
       - run: python tracker.py --site-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
         if: steps.freshness.outputs.collect == 'true'
       - name: Persist history
