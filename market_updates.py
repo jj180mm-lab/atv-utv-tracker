@@ -6,7 +6,7 @@ import unicodedata
 from urllib.parse import urlsplit
 
 UTC = dt.timezone.utc
-REVISION = 1
+REVISION = 2
 REGION = {'RU':'Russia & CIS', 'DE':'Europe', 'FR':'Europe', 'PL':'Europe',
           'CA':'North America', 'US':'North America', 'MX':'Latin America', 'BR':'Latin America'}
 PLACES = {
@@ -185,6 +185,50 @@ def group_and_repair(items):
         results.append(item)
     return results
 
+def add_verified_market_notes(rows):
+    # These are individually verified references, not automated collection hits.
+    fr_id = '260a47c183b315e7d929f065'
+    fr_url = ('https://www.cf-moto.fr/quad-ssv-utv/offres/'
+              '1500e-de-prime-a-limmatriculation-pour-lachat-dun-cforce-1000-r-abs/')
+    for row in rows:
+        if row.get('id') != fr_id:
+            continue
+        row.setdefault('source_feed_published', row.get('published'))
+        if row.get('url') != fr_url:
+            row.setdefault('discovery_url', row.get('url'))
+        row.update(url=fr_url, published='', event_published='', date_basis='unknown',
+                   market_countries=['FR'], regions=['Europe'],
+                   market_basis='local_first_party_action', region_basis='local_first_party_action',
+                   market_evidence='CFMOTO France',
+                   offer_valid_from='2026-12-01', offer_valid_until='2026-12-31',
+                   facts=['2026年12月1日至31日，限参与经销商及库存',
+                          '官方活动价 €13,499（原 €14,999，含 €1,500 上牌补贴）'])
+        row.setdefault('translations', {})['zh'] = '法国春风 CFORCE 1000 R ABS：上牌补贴 €1,500，活动价 €13,499'
+        row.setdefault('enrichment', {}).update(
+            status='primary_source_linked', article_url=fr_url, article_published='')
+    pl_url = 'https://pl.linkedin.com/posts/atvradar_quady-atv-utv-activity-7534700163336994817-H8Uh'
+    pl_id = 'verified-pl-atvradar-registrations-2026-11-27'
+    if not any(row.get('id') == pl_id or '7534700163336994817' in
+               (row.get('enrichment', {}).get('article_url') or row.get('url') or '') for row in rows):
+        rows.append(dict(
+            id=pl_id, title='Polska: 30 389 nowych rejestracji ATV, UTV i SSV do 27 listopada 2026',
+            translations={'zh':'波兰 ATV／UTV／SSV 新车上牌 30,389 台，同比增长 67.4%'},
+            lang='pl', source='ATV Radar（CEPiK 登记数据）', source_domain='linkedin.com',
+            url=pl_url, first_seen='2026-12-08T04:18:46+00:00', published='', event_published='',
+            date_basis='unknown', companies=[], regions=['Europe'], categories=['Market'],
+            roles=[], score=85, source_country='PL', source_tier='industry',
+            source_search_edition='PL', reason='accepted', mixed_scope=False,
+            market_countries=['PL'], market_basis='market_scoped_source',
+            region_basis='market_scoped_source', market_evidence='Poland / CEPiK',
+            scope_basis='verified_editorial_reference', translation_status={'zh':'editorial'},
+            facts=['2026年1月1日至11月27日，去年同期 18,158 台',
+                   'ATV 29,778 台；UTV／SSV 合计 611 台',
+                   '人工核实补录：ATV Radar 对 CEPiK 的整理；新车登记量，不是终端销量'],
+            enrichment={'status':'primary_source_linked','article_url':pl_url,'facts':[]},
+            related_sources=[]))
+    return rows
+
+
 def collection_health(logs, previous, stamp, offline=False):
     prior=previous.get('collection_health') or {}
     if offline:return prior
@@ -196,8 +240,15 @@ def collection_health(logs, previous, stamp, offline=False):
             'responded':success,'errors':errors}
 
 def adjust_report(report, items):
+    from v2_features import search_index
+    add_verified_market_notes(items)
+    editorial = sum(i.get('scope_basis') == 'verified_editorial_reference' for i in items)
+    for i in items:
+        if i.get('scope_basis') == 'verified_editorial_reference' or i.get('offer_valid_from'):
+            i['search_index'] = search_index(i)
     report['total']=len(items)
-    if 'raw_total' in report:report['excluded']=max(0,report['raw_total']-len(items))
+    report['verified_editorial_records']=editorial
+    if 'raw_total' in report:report['excluded']=max(0,report['raw_total']-len(items)+editorial)
     coverage=report.setdefault('coverage',{})
     coverage['market_countries_with_evidence']=sorted({v for i in items for v in i.get('market_countries',[])})
     coverage['publishers_with_accepted_items']=len({i.get('source_domain') or i.get('source') for i in items})
