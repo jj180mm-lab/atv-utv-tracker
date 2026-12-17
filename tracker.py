@@ -48,6 +48,12 @@ def feed_plan(bootstrap=False, at=None, previous=None):
     fixed = [dict(x, source_cadence='daily') for x in CONFIG['feeds'] if x.get('kind') != 'discovery']
     fixed += [dict(x, source_cadence='daily') for x in simple_feeds(EXPANSION['markets'],MARKETING_QUERIES,slot)]
     fixed += list(core_queries(EXPANSION['markets']))
+    # A local Malaysia edition is needed; broad feeds can miss mixed launches.
+    for domain in ('mforce.my', 'news.imotorbike.com', 'paultan.org'):
+        fixed.append(dict(country='MY', lang='en', region='Asia', domain=domain,
+                          kind='my_launch_watch', source_cadence='daily',
+                          query=f'site:{domain} (CFORCE OR UFORCE OR ZFORCE OR ((CFMOTO OR MForce) (ATV OR UTV))) '
+                                '(launch OR launches OR lancar OR pelancaran OR ATV OR UTV)'))
     site = [x for x in EXPANSION['feeds'] if x['kind'] == 'site']
     official={(x['domain'],x['country'],x['lang']) for x in CONFIG['sources']
               if x['country'] in CORE_COUNTRIES and x.get('tier') in {'official','data','regulator'}}
@@ -322,6 +328,13 @@ def classify(i):
     if hits(CORP_REAL,text) and 'Company' not in cats:cats.append('Company')
     if hits(r'\b(?:flooring extensions|retail incentives)\b',text):cats=list(dict.fromkeys(cats+['Distribution','Pricing']));cats=[x for x in cats if x!='Product']
     if hits(r'\b(?:manufacturing partner|fertigungspartner)\w*',text):cats=list(dict.fromkeys(cats+['Company']))
+    if (i.get('source_domain','').lower().removeprefix('www.') in {'mforce.my','news.imotorbike.com','paultan.org'}
+        and (vehicle or model) and 'CFMOTO' in i['companies']
+        and hits(r'\b(?:lancar\w*|pelancaran|memperkenalkan)\b',text)):
+        cats=list(dict.fromkeys(cats+['Product']))
+        local_launch=True
+    else:
+        local_launch=False
     if (model or (vehicle and i['companies'])) and hits(r'\b(?:announc\w*|reveal\w*|unveil\w*|launch\w*|debut\w*|release\w*)\b',text):cats=list(dict.fromkeys(cats+['Product']))
     if hits(r'\b(?:twin-cylinder|dual-cylinder|engine|patent)\b',text) and (model or vehicle):cats=list(dict.fromkeys(cats+['Technical']))
     if hits(r'\bzulassung\w*',text) and 'Policy' in cats and not hits(r'\b(?:regulation|homologation|certification)\b',text):cats.remove('Policy')
@@ -356,7 +369,7 @@ def classify(i):
     if 'Pricing' in useful and hits(r'\b(?:black friday|accessories|aftermarket|youtube)\b',text) and not hits(r'\b(?:MSRP|whole vehicle|vehicle discount|vehicle rebate)\b',text): useful.remove('Pricing')
     if event_key(i) and i['facts'] and not useful:
         cats=list(dict.fromkeys(cats+['Technical']));i['categories']=cats;i['roles']=sorted({r for c in cats for r in ROLE_MAP.get(c,[])});useful={'Technical'}
-    if not useful or not (consumer or channel_event or marketing or hits(EVENT+'|'+LOCAL_MARKET+'|'+LOCAL_PRODUCT+'|'+LOCAL_QUALITY+'|'+LOCAL_POLICY,text) or market_signal or knowledge['categories'] or (event_key(i) and i['facts'])):i['reason']='no_professional_event';return False
+    if not useful or not (local_launch or consumer or channel_event or marketing or hits(EVENT+'|'+LOCAL_MARKET+'|'+LOCAL_PRODUCT+'|'+LOCAL_QUALITY+'|'+LOCAL_POLICY,text) or market_signal or knowledge['categories'] or (event_key(i) and i['facts'])):i['reason']='no_professional_event';return False
     if hits(LOW,text) and not marketing and not (useful & {'Market','Company','Quality','Policy','Procurement','Technical'} or ('Product' in useful and hits(r'\b(?:launch\w*|unveil\w*|lineup|new model)\b',text))):i['reason']='consumer_or_event_noise';return False
     weights={'Market':48,'Company':46,'Product':44,'Technical':44,'Quality':46,'Policy':45,'Pricing':36,'Distribution':42,'Procurement':28,'Marketing':43,'Consumer':48}
     score=20+{'official':12,'regulator':15,'data':15,'trade':12,'specialist':8,'general':0}.get(tier,0)+max(weights.get(k,0) for k in useful)+min(8,(len(useful)-1)*4)

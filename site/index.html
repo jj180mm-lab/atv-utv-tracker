@@ -43,9 +43,10 @@ let pref={}, newOnly=false, quickMessage='';
 try {const saved=JSON.parse(localStorage.getItem(APP_KEY)||'{}');if(saved&&typeof saved==='object')pref=saved;} catch {}
 function savePref(){try{localStorage.setItem(APP_KEY,JSON.stringify(pref));return true;}catch{return false;}}
 const health=r.collection_health||{}, freshStamp=health.last_success_at||(r.mode==='live'?r.updated:null), thisStamp=Date.parse(freshStamp);
-if(Number.isFinite(thisStamp)&&(!Number.isFinite(pref.seen)||thisStamp>pref.seen)){
+const snapshotStamp=Math.max(Date.parse(r.snapshot_published_at)||0, thisStamp||0, Date.parse(r.updated)||0);
+if(snapshotStamp>0&&(!Number.isFinite(pref.seen)||snapshotStamp>pref.seen)){
   pref.prior=Number.isFinite(pref.seen)?pref.seen:null;
-  pref.seen=thisStamp;
+  pref.seen=snapshotStamp;
   savePref();
 }
 const viewCutoff=Number.isFinite(pref.prior)?pref.prior:null;
@@ -72,7 +73,7 @@ function collectionNotice(){
  else if(health.status==='partial'){state='partial';text+=' · '+t('部分来源未成功，详见采集诊断。','Some sources failed; see collection diagnostics.');}
  notice.dataset.state=state;notice.textContent=text;
 }
-const date=i=>i.event_published||i.published||'', storyOrder=i=>date(i)||(i.activity_start||''),day=x=>x?String(x).slice(0,10):'—',anchor=Date.parse(r.updated)||Date.now();
+const date=i=>i.event_published||i.published||'', storyOrder=i=>date(i)||(i.activity_start||''),day=x=>x?String(x).slice(0,10):'—',anchor=snapshotStamp||Date.now();
 function select(id,vals){let o=$(id),old=o.value;o.innerHTML=vals.map(([v,k])=>`<option value="${esc(v)}">${esc(k)}</option>`).join('');if(vals.some(x=>x[0]===old))o.value=old;}
 function filters(){select('brand',[['',t('全部品牌','All brands')],...unique('companies').map(v=>[v,v])]);marketFilter();select('region',[['',t('全部区域','All regions')],...unique('regions').map(v=>[v,label(v)])]);select('days',[['0',t('全部日期','All dates')],['1',t('发布24小时','Published 24h')],['2',t('发布48小时','Published 48h')],['-7',t('发现 7 天','Discovered in the last 7 days')],['-30',t('发现 30 天','Discovered in the last 30 days')],['-1',t('发现24小时','Discovered 24h')]]);select('sort',[[defaultSort,t('最新发现','Latest discovered')],['date',t('最新发布','Latest published')]]);$('days').title=t('发布按原文日期；发现按情报台首次收录时间。','Published uses the source date; Discovered uses the first tracker capture.');$('search').placeholder=t('搜索品牌、车型、中文专业词汇、原文…','Search brands, models, terms, headlines…');$('clear').textContent=t('清除','Reset');}
 const defaultSort='seen', discoveryTime=i=>{const stamp=Date.parse(i.first_seen);return Number.isFinite(stamp)?stamp:-Infinity;};

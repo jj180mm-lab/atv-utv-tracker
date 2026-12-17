@@ -6,9 +6,9 @@ import unicodedata
 from urllib.parse import urlsplit
 
 UTC = dt.timezone.utc
-REVISION = 2
+REVISION = 3
 REGION = {'RU':'Russia & CIS', 'DE':'Europe', 'FR':'Europe', 'PL':'Europe',
-          'CA':'North America', 'US':'North America', 'MX':'Latin America', 'BR':'Latin America'}
+          'MY':'Asia', 'CA':'North America', 'US':'North America', 'MX':'Latin America', 'BR':'Latin America'}
 PLACES = {
     'RU':r'москв\w*|подмосков\w*|краснодар\w*|петербург\w*|екатеринбург\w*|новосибирск\w*|калужск\w*|Moscow|Krasnodar|Yekaterinburg|Novosibirsk',
     'DE':r'Berlin|Hamburg|München|Munich|Hannover|Cologne|Köln|Stuttgart|Bayern|Bavaria|Baden-Württemberg|Deutschland|deutschen Markt',
@@ -17,6 +17,7 @@ PLACES = {
     'CA':r'Québec|Quebec|Ontario|Alberta|Manitoba|Saskatchewan|British Columbia|au Canada|Canadian market',
     'MX':r'CDMX|Ciudad de México|Guadalajara|Monterrey|en México|mercado mexicano',
     'US':r'United States|U\.S\. market|U\.S\. dealers|US market|Missouri|Wisconsin|Minnesota|Arizona|California|Oklahoma|Iowa|Nebraska|Tennessee',
+    'MY':r'Malaysia|Malaysian market|Selangor|Sepang',
     'BR':r'Manaus|Zona Franca de Manaus|Polo Industrial de Manaus|no Brasil',
 }
 ACTION = re.compile(r'launch|available|discount|promo|price|retail|dealer|test.driv|event|ride|recall|registr|assembl|production|rally|showroom|deliv|purchase|sales|продаж|цен[аы]|тест.драйв|акци[яию]|дилер|презентац|сборк|поставк|quadro?cykl|otrzyma|sprzeda|premier|Angebot|Zulassung|Händler|Probefahrt|Preis|immatricul|essai|concession|lancement|lanzamiento|concesionari|disponib|oferta|produ[cç][aã]o|lançamento|quadriciclo|上市|促销|下订|到店|试驾|上牌|召回|投产', re.I)
@@ -185,6 +186,26 @@ def group_and_repair(items):
         results.append(item)
     return results
 
+MY_RELEASE_ID = 'verified-my-cfmoto-mforce-touring-2026-12-12'
+MY_RELEASE_URL = 'https://paultan.org/2026/12/15/mforce-launches-five-new-models-qjmotor-and-cfmoto-expand-malaysian-range/'
+MY_RELEASE_MEDIA = 'https://news.imotorbike.com/en/2026/12/mforce-launches-qjmotor-srt800rx-srt450rx-three-cfmoto-atvs/'
+MY_RELEASE_MEDIA_MS = 'https://news.imotorbike.com/ms/2026/12/mforce-lancar-qjmotor-srt800rx-srt450rx-dan-tiga-atv-cfmoto-di-malaysia/'
+
+def same_my_release(row):
+    if row.get('id') == MY_RELEASE_ID:
+        return True
+    urls=[row.get('url'), (row.get('enrichment') or {}).get('article_url')]
+    if any((u or '').split('?')[0].rstrip('/') in {MY_RELEASE_URL.rstrip('/'), MY_RELEASE_MEDIA.rstrip('/'), MY_RELEASE_MEDIA_MS.rstrip('/')} for u in urls):
+        return True
+    # Reinforce exact known URLs only with tightly scoped headline and time evidence.
+    h=(row.get('source_domain') or '').lower().removeprefix('www.')
+    t=keytext(row.get('title',''))
+    d=dates(row.get('event_published') or row.get('published'))
+    return bool(h in {'paultan.org', 'news.imotorbike.com'} and d
+                and dt.date(2026,12,12)<=d.date()<=dt.date(2026,12,20)
+                and all(w in t for w in ('mforce','qjmotor','cfmoto'))
+                and (all(w in t for w in ('srt800rx','srt450rx','atv')) or 'five new models' in t))
+
 def add_verified_market_notes(rows):
     # These are individually verified references, not automated collection hits.
     fr_id = '260a47c183b315e7d929f065'
@@ -226,6 +247,33 @@ def add_verified_market_notes(rows):
                    '人工核实补录：ATV Radar 对 CEPiK 的整理；新车登记量，不是终端销量'],
             enrichment={'status':'primary_source_linked','article_url':pl_url,'facts':[]},
             related_sources=[]))
+    known = [i for i in rows if same_my_release(i)]
+    rows[:] = [i for i in rows if not same_my_release(i)]
+    release_title = 'Malaysia: MForce launches CFMOTO CFORCE C4, C5 and C6 Pro Touring ATVs'
+    # Keep the date the story was verified and backfilled separate from event and reporting dates.
+    prior = next((i for i in known if i.get('id')==MY_RELEASE_ID),None)
+    source_day='2026-12-15'
+    related=[
+        {'title':'Paul Tan: MForce launches five new models','source':'Paul Tan','url':MY_RELEASE_URL},
+        {'title':'iMotorbike: three CFMOTO Touring ATVs','source':'iMotorbike','url':MY_RELEASE_MEDIA},
+        {'title':'MForce MotoXperience Adventure Day 2026','source':'MForce','url':'https://www.mforce.my/news/list/2026/EXPERIENCETHRILLINGOFFROADCHALLENGESNEWMOTORCYCLELAUNCHESATMFORCEMOTOXPERIENCEADVENTUREDAY2026/'},
+    ]
+    rows.append(dict(
+        id=MY_RELEASE_ID, title=release_title, source='Paul Tan / iMotorbike', source_domain='paultan.org',
+        translations={'zh':'马来西亚｜春风发布三款 CFORCE Touring ATV，RM25,888 起','en':release_title},
+        lang='en', url=MY_RELEASE_URL, published='', event_published='', source_publication_day=source_day,
+        first_seen=(prior or {}).get('first_seen','2026-12-17T02:42:00+00:00'),
+        activity_start='2026-12-12', activity_end='2026-12-13', date_basis='unknown',
+        categories=['Product','Pricing'], companies=['CFMOTO'], regions=['Asia'], roles=[], score=86,
+        source_country='MY', source_tier='trade', source_search_edition='MY', reason='accepted', mixed_scope=True,
+        market_countries=['MY'], market_basis='verified_event_location', region_basis='verified_event_location',
+        market_evidence='Sepang Bay 13 Off-Road Ranch, Selangor, Malaysia',
+        scope_basis='verified_editorial_reference', translation_status={'zh':'editorial'},
+        facts=['C4 Touring：408.8 cc／RM25,888；C5 Touring：498.6 cc／RM27,888；C6 Pro Touring：647.1 cc／RM31,888',
+               '12 月 12–13 日雪兰莪发布；12 月 15 日媒体报道。为发布报价，并非成交价。人工核实补录。'],
+        enrichment={'status':'verified_editorial_reference','article_url':MY_RELEASE_URL,'facts':[]},
+        grouped_from_ids=list(dict.fromkeys(k for i in known for k in [i.get('id'),*(i.get('grouped_from_ids') or [])] if k and k!=MY_RELEASE_ID)),
+        related_sources=related))
     return rows
 
 
@@ -241,10 +289,12 @@ def collection_health(logs, previous, stamp, offline=False):
 
 def adjust_report(report, items):
     from v2_features import search_index
+    from intelligence import role_scores
     add_verified_market_notes(items)
     editorial = sum(i.get('scope_basis') == 'verified_editorial_reference' for i in items)
     for i in items:
         if i.get('scope_basis') == 'verified_editorial_reference' or i.get('offer_valid_from'):
+            role_scores(i)
             i['search_index'] = search_index(i)
     report['total']=len(items)
     report['verified_editorial_records']=editorial
@@ -267,6 +317,7 @@ def update_embedded_snapshot():
     for i in rows:
         i['search_index']=tracker.search_index(i)
     adjust_report(report,rows)
+    report['snapshot_published_at']=tracker.now()
     tracker.publish(rows,report)
 
 if __name__=='__main__':
